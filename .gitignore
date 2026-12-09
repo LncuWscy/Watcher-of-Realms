@@ -1,4 +1,4 @@
-# ========== 游戏资源（大文件，不进 Git）===========
+﻿# ========== 游戏资源（大文件，不进 Git）===========
 *.unity3d
 *.bnk
 *.wav
@@ -95,3 +95,8 @@ _docs/compatible-extensions/skeleton-entry/config.json
 _docs/backported-tables/EnemyGrowing.bytes
 _docs/backport154/EnemyGrowing.bytes
 Watcher of Realms_Data/StreamingAssets/OfflineLogin/manifest.bytes
+
+# ========== 分卷产物 / 上传工具（已走 Release）==========
+_gitparts/
+_tools/upload_release.py
+_tools/split_game_zip.py

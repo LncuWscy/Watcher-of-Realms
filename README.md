@@ -1,7 +1,7 @@
 # WOR 单机离线端
 
 基于 Watcher of Realms 1.6.39.829.1 的本地离线服务端、启动链与配套工具。
-本仓库只含**源码、脚本与文档**；游戏资源、二进制与便携运行时通过网盘分发。
+本仓库含**源码、脚本与文档**；完整游戏本体（17.67GB）在 [Releases](https://github.com/LncuWscy/wor-offline/releases) 下载。
 
 ## 快速开始
 
@@ -22,10 +22,23 @@
 | `procedures/` | 踩坑记录 |
 | `saves/save.json` | 存档（首次启动自动创建，不入库） |
 
+
+## 下载完整游戏
+
+完整可玩的游戏本体（17.67GB）在 [Releases → v1.0-game](https://github.com/LncuWscy/wor-offline/releases/tag/v1.0-game)。
+
+- 下载全部 21 个 `game.part*` 分卷 + `game.manifest.json` + `merge_windows.cmd`（或 `merge_verify.py`）到同一文件夹
+- Windows 双击 `merge_windows.cmd`，或运行 `python merge_verify.py .` 合并并校验
+- 合并得到 `game_merged.zip` 即完整游戏包，解压即用
+- 校验 SHA256：`8ef0e52c6b06215bb49db0702ba8c27de4eaa9b143a52b12cf00ce4399c22a2a`
+
+合并脚本源码见 `_tools/merge_game.py` 与 `_tools/合并游戏分卷.cmd`。
+
 ## 开源范围
 
-- ✅ 入库：`*.py` / `*.cmd` / `*.md` / 小配置文件
-- ❌ 不入库：游戏资源（`*.unity3d` / `*.bnk` / `*.wav` 等）、`*.dll` / `*.exe` / `*.pyd`、`_portable/`、`_lang/`、`saves/`、大生成物
+- ✅ 仓库：`*.py` / `*.cmd` / `*.md` / 小配置 / 资源表 / 协议定义
+- ✅ Release：完整游戏本体（分卷）
+- ❌ 二进制运行时（`_portable/`）、`saves/`、临时日志不入库
 
 ## License
 
