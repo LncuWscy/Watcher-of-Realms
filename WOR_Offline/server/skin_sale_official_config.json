@@ -1,0 +1,181 @@
+{
+  "version": 4,
+  "reset_hour_china": 5,
+  "activity_base": 1900000000,
+  "source": "_docs\\shop\\official_activitylocalNew_20261102.temp",
+  "source_sha256": "68ac2f72eac6aba35c4151339d6acc50a9f72374229324291c225c3b40061930",
+  "events": [
+    {
+      "source_id": 2610111021,
+      "record": {
+        "iActivityId": 2610111021,
+        "iActivityType": 159,
+        "sTitle": "\u76ae\u80a4\u6298\u6263\u6d3b\u52a8",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 1793260800,
+        "iEndTime": 1793779198,
+        "iShowTimeBegin": 1793260800,
+        "iShowTimeEnd": 1793779198,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_15_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_15_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310114|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601003": {
+            "vProductItemList": [
+              {
+                "iID": 310114,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601004": {
+            "vProductItemList": [
+              {
+                "iID": 1213,
+                "iNum": 1
+              },
+              {
+                "iID": 1215,
+                "iNum": 1
+              },
+              {
+                "iID": 1303,
+                "iNum": 1
+              },
+              {
+                "iID": 1402,
+                "iNum": 1
+              }
+            ],
+            "vDefaultItemList": [
+              {
+                "iID": 30974,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount15;Panel_ActSkindiscountQuest15",
+        "mItemCDNList": {
+          "1213": "zgame/activity/SkinShop/shop_skincard_skin1213RZ_260402_all.png",
+          "1215": "zgame/activity/SkinShop/shop_skincard_skin1215RZ_260608_all.png",
+          "1303": "zgame/activity/SkinShop/shop_skincard_skin1303_260613_all.png",
+          "1402": "zgame/activity/SkinShop/shop_skincard_skin1402_260613_all.png",
+          "30974": "zgame/activity/SkinShop/shop_skincard_skin_bundle05_all.png",
+          "310114": "zgame/activity/SkinShop/shop_skincard_skin223412RZ_20261027_all.png"
+        }
+      }
+    },
+    {
+      "source_id": 2610111020,
+      "record": {
+        "iActivityId": 2610111020,
+        "iActivityType": 159,
+        "sTitle": "\u76ae\u80a4\u6298\u6263\u6d3b\u52a8",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 1794556800,
+        "iEndTime": 1794988798,
+        "iShowTimeBegin": 1794556800,
+        "iShowTimeEnd": 1794988798,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_14_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_14_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310119|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310119,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 30973,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount14;Panel_ActSkindiscountQuest14",
+        "mItemCDNList": {
+          "30973": "zgame/activity/SkinShop/shop_skincard_skin_bundle04_all.png",
+          "310119": "zgame/activity/SkinShop/shop_skincard_skin234711RZ_20261112_all.png"
+        }
+      }
+    }
+  ]
+}

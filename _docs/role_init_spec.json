@@ -1,0 +1,842 @@
+{
+ "source": "游戏内 def.Definition 实测导出 (lua_spec_all.lua, stage329)",
+ "count": 117,
+ "tag_gaps": [
+  [
+   53,
+   55,
+   2
+  ],
+  [
+   63,
+   66,
+   3
+  ],
+  [
+   67,
+   69,
+   2
+  ]
+ ],
+ "fields": [
+  {
+   "index": 1,
+   "name": "iUid",
+   "lua_tag": 0,
+   "typecode": "10",
+   "default": "s:0"
+  },
+  {
+   "index": 2,
+   "name": "sName",
+   "lua_tag": 1,
+   "typecode": "13",
+   "default": "s:"
+  },
+  {
+   "index": 3,
+   "name": "iExp",
+   "lua_tag": 2,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 4,
+   "name": "iLevel",
+   "lua_tag": 3,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 5,
+   "name": "iCoin",
+   "lua_tag": 4,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 6,
+   "name": "iDiamond",
+   "lua_tag": 5,
+   "typecode": "7",
+   "default": "number"
+  },
+  {
+   "index": 7,
+   "name": "iEnergy",
+   "lua_tag": 6,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 8,
+   "name": "iEnergyRecoverTime",
+   "lua_tag": 7,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 9,
+   "name": "stServerConfigData",
+   "lua_tag": 8,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 10,
+   "name": "iFaceId",
+   "lua_tag": 9,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 11,
+   "name": "iCountryId",
+   "lua_tag": 10,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 12,
+   "name": "iAllianceId",
+   "lua_tag": 11,
+   "typecode": "10",
+   "default": "s:0"
+  },
+  {
+   "index": 13,
+   "name": "iVipLevel",
+   "lua_tag": 12,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 14,
+   "name": "bLuaCommMD5Mismatch",
+   "lua_tag": 13,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 15,
+   "name": "bDisplayVip",
+   "lua_tag": 14,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 16,
+   "name": "iPublishTime",
+   "lua_tag": 15,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 17,
+   "name": "iRoleRegTime",
+   "lua_tag": 16,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 18,
+   "name": "sAllianceName",
+   "lua_tag": 17,
+   "typecode": "13",
+   "default": "s:"
+  },
+  {
+   "index": 19,
+   "name": "iLastLoginTime",
+   "lua_tag": 18,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 20,
+   "name": "iThisLoginTime",
+   "lua_tag": 19,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 21,
+   "name": "iTotalRecharge",
+   "lua_tag": 20,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 22,
+   "name": "iVipExpence",
+   "lua_tag": 21,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 23,
+   "name": "iTotalRechargeDiamond",
+   "lua_tag": 22,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 24,
+   "name": "mPushOption",
+   "lua_tag": 23,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 25,
+   "name": "iJoinAllianceTime",
+   "lua_tag": 24,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 26,
+   "name": "iAllianceLevel",
+   "lua_tag": 25,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 27,
+   "name": "bTurnOnClientDetailLog",
+   "lua_tag": 26,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 28,
+   "name": "mClientParseConfigStr",
+   "lua_tag": 27,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 29,
+   "name": "bHasMerge",
+   "lua_tag": 28,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 30,
+   "name": "bRoleNameChanged",
+   "lua_tag": 29,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 31,
+   "name": "bAllianceNameChanged",
+   "lua_tag": 30,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 32,
+   "name": "bZoneMergeTipRead",
+   "lua_tag": 31,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 33,
+   "name": "vMergedZone",
+   "lua_tag": 32,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 34,
+   "name": "bOnlyCanRecharge",
+   "lua_tag": 33,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 35,
+   "name": "bShowInNotice",
+   "lua_tag": 34,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 36,
+   "name": "bLuaCommSvnRevMismatch",
+   "lua_tag": 35,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 37,
+   "name": "sFacePath",
+   "lua_tag": 36,
+   "typecode": "13",
+   "default": "s:"
+  },
+  {
+   "index": 38,
+   "name": "vClientParseDataStrut",
+   "lua_tag": 37,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 39,
+   "name": "iPreviousFaceUploadTime",
+   "lua_tag": 38,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 40,
+   "name": "iBanFaceUploadTime",
+   "lua_tag": 39,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 41,
+   "name": "bNewRole",
+   "lua_tag": 40,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 42,
+   "name": "bNeedRealNameAuth",
+   "lua_tag": 41,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 43,
+   "name": "mSpecialItem",
+   "lua_tag": 42,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 44,
+   "name": "iGender",
+   "lua_tag": 43,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 45,
+   "name": "iBirthMonth",
+   "lua_tag": 44,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 46,
+   "name": "iBirthDay",
+   "lua_tag": 45,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 47,
+   "name": "bHasEvlaMessage",
+   "lua_tag": 46,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 48,
+   "name": "iDailyRMBRecharge",
+   "lua_tag": 47,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 49,
+   "name": "vMergedRole",
+   "lua_tag": 48,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 50,
+   "name": "bCrossChatOpen",
+   "lua_tag": 49,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 51,
+   "name": "bAllianceSignIn",
+   "lua_tag": 50,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 52,
+   "name": "iClaimedTimeReward",
+   "lua_tag": 51,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 53,
+   "name": "iLastClaimTimeRewardTime",
+   "lua_tag": 52,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 54,
+   "name": "bHasSetRoleName",
+   "lua_tag": 53,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 55,
+   "name": "iNextWatchAdTime",
+   "lua_tag": 55,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 56,
+   "name": "bHasMLA",
+   "lua_tag": 56,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 57,
+   "name": "sFBFaceId",
+   "lua_tag": 57,
+   "typecode": "13",
+   "default": "s:"
+  },
+  {
+   "index": 58,
+   "name": "iSetCountryTime",
+   "lua_tag": 58,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 59,
+   "name": "iLeftWatchAdNum",
+   "lua_tag": 59,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 60,
+   "name": "bGPRecommendRedPoint",
+   "lua_tag": 60,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 61,
+   "name": "iConfigId",
+   "lua_tag": 61,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 62,
+   "name": "iTotalVipLevel",
+   "lua_tag": 62,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 63,
+   "name": "iFreeVipExp",
+   "lua_tag": 63,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 64,
+   "name": "mGuide",
+   "lua_tag": 66,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 65,
+   "name": "iIncreDownloadNum",
+   "lua_tag": 67,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 66,
+   "name": "iCanSaleMyInfo",
+   "lua_tag": 69,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 67,
+   "name": "stIpinfo",
+   "lua_tag": 70,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 68,
+   "name": "iTavernRecruitCnt",
+   "lua_tag": 71,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 69,
+   "name": "iTavernRecruitTime",
+   "lua_tag": 72,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 70,
+   "name": "iFaceFrameId",
+   "lua_tag": 73,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 71,
+   "name": "stLottery",
+   "lua_tag": 74,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 72,
+   "name": "mStatusVar",
+   "lua_tag": 75,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 73,
+   "name": "iHeroExp",
+   "lua_tag": 76,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 74,
+   "name": "iAutoFightNum",
+   "lua_tag": 77,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 75,
+   "name": "iAutoFightNumRecoverTime",
+   "lua_tag": 78,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 76,
+   "name": "mSubscriptions",
+   "lua_tag": 79,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 77,
+   "name": "mSubscriptionNum",
+   "lua_tag": 80,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 78,
+   "name": "iTowerClimbTalentItem",
+   "lua_tag": 81,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 79,
+   "name": "iOnlineTotalTime",
+   "lua_tag": 82,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 80,
+   "name": "vBuffs",
+   "lua_tag": 83,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 81,
+   "name": "sCreateRoleCountry",
+   "lua_tag": 84,
+   "typecode": "13",
+   "default": "s:"
+  },
+  {
+   "index": 82,
+   "name": "vUnlockedBuildingId",
+   "lua_tag": 85,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 83,
+   "name": "mAllBeastInfo",
+   "lua_tag": 86,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 84,
+   "name": "mChapterChallengeTimes",
+   "lua_tag": 87,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 85,
+   "name": "iRegionId",
+   "lua_tag": 88,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 86,
+   "name": "bDevMode",
+   "lua_tag": 89,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 87,
+   "name": "stChampionshipWebConfig",
+   "lua_tag": 90,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 88,
+   "name": "stAllMedalInfo",
+   "lua_tag": 91,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 89,
+   "name": "sSignatureInfo",
+   "lua_tag": 92,
+   "typecode": "13",
+   "default": "s:"
+  },
+  {
+   "index": 90,
+   "name": "iFriendPoint",
+   "lua_tag": 93,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 91,
+   "name": "vNewHeroShowList",
+   "lua_tag": 94,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 92,
+   "name": "mLotteryRecord",
+   "lua_tag": 95,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 93,
+   "name": "stCampVisitInfo",
+   "lua_tag": 96,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 94,
+   "name": "iChatFrameId",
+   "lua_tag": 97,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 95,
+   "name": "iCommonFuncFlag",
+   "lua_tag": 98,
+   "typecode": "10",
+   "default": "s:0"
+  },
+  {
+   "index": 96,
+   "name": "vPlayerNickName",
+   "lua_tag": 99,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 97,
+   "name": "vFunctionControl",
+   "lua_tag": 100,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 98,
+   "name": "vSkinList",
+   "lua_tag": 101,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 99,
+   "name": "mNPCSkin",
+   "lua_tag": 102,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 100,
+   "name": "iBasicPVPMaxRankId",
+   "lua_tag": 103,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 101,
+   "name": "vTimeSwitchFunctionControl",
+   "lua_tag": 104,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 102,
+   "name": "stActNewHeroShow",
+   "lua_tag": 105,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 103,
+   "name": "ulCommonFlag",
+   "lua_tag": 106,
+   "typecode": "10",
+   "default": "s:0"
+  },
+  {
+   "index": 104,
+   "name": "uiNewActListCmdFlag",
+   "lua_tag": 107,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 105,
+   "name": "bOpenComplianceGrey",
+   "lua_tag": 108,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 106,
+   "name": "vLoginCGRecords",
+   "lua_tag": 109,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 107,
+   "name": "uiEnergyBuyTimes",
+   "lua_tag": 110,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 108,
+   "name": "uiEnergyBuyResetTime",
+   "lua_tag": 111,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 109,
+   "name": "mNegSpecialItem",
+   "lua_tag": 112,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 110,
+   "name": "vClientParseRes",
+   "lua_tag": 113,
+   "typecode": "table",
+   "default": "nil"
+  },
+  {
+   "index": 111,
+   "name": "iMaxBoss2Damage",
+   "lua_tag": 114,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 112,
+   "name": "uiArmyCumulativeCnt",
+   "lua_tag": 115,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 113,
+   "name": "uiLastArmyCumulativeRewardId",
+   "lua_tag": 116,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 114,
+   "name": "uiAge",
+   "lua_tag": 117,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 115,
+   "name": "uiBattleNetType",
+   "lua_tag": 118,
+   "typecode": "8",
+   "default": "number"
+  },
+  {
+   "index": 116,
+   "name": "bHasZendeskMessage",
+   "lua_tag": 119,
+   "typecode": "1",
+   "default": "boolean"
+  },
+  {
+   "index": 117,
+   "name": "uiBirthModifyCount",
+   "lua_tag": 120,
+   "typecode": "8",
+   "default": "number"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+[gsdk-raw] HTTPS 裸 socket 已启动 :443
+[gsdk-raw] TLS 失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)
+[gsdk-raw] ===== 请求头 ===== 对端 127.0.0.1
+[gsdk-raw]   | GET /service/settings/v3/?caller_name=cpp_downloader_config&device_platform=windows&package_name=&channel=win_usa&version_code=&app_id=watcherofrealms&os_api=0&hades_version=1.16.0.9&device_id=16319843&device_brand=&devi
+[gsdk-raw]   | Host: gsdk-va.bytegsdk.com
+[gsdk-raw]   | Connection: keep-alive
+[gsdk-raw]   | x-tt-trace-id: 00-4851e4c20106d0efd34b9d049cb70000-4851e4c20106d0ef01
+[gsdk-raw]   | User-Agent: Hades Cronet/TTNetVersion:488a55ee 2025-07-10 QuicVersion:55af8b7a 2024-11-18
+[gsdk-raw]   | Accept-Encoding: gzip, deflate, br
+[gsdk-raw] 127.0.0.1  GET /service/settings/v3/?caller_name=cpp_downloader_config&device_platform=windows&package_name=&channel=win_usa&version_code=&app_id=watcherofrealms&os_api=0&
+[gsdk-raw] 耗时 1ms（读头 0ms / 应答 1ms）
+[gsdk-raw] -> 200 1311B（已发 FIN）
+[gsdk-raw] ===== 请求头 ===== 对端 127.0.0.1
+[gsdk-raw]   | GET /service/settings/v3/?caller_name=cpp_downloader_config&device_platform=windows&package_name=&channel=win_usa&version_code=&app_id=watcherofrealms&os_api=0&hades_version=1.16.0.9&device_id=16319843&device_brand=&devi
+[gsdk-raw]   | Host: gsdk-va.bytegsdk.com
+[gsdk-raw]   | Connection: keep-alive
+[gsdk-raw]   | x-tt-trace-id: 00-4851e4e1010c9f50f7aa4aae0d830000-4851e4e1010c9f5001
+[gsdk-raw]   | User-Agent: Hades Cronet/TTNetVersion:488a55ee 2025-07-10 QuicVersion:55af8b7a 2024-11-18
+[gsdk-raw]   | Accept-Encoding: gzip, deflate, br
+[gsdk-raw] 127.0.0.1  GET /service/settings/v3/?caller_name=cpp_downloader_config&device_platform=windows&package_name=&channel=win_usa&version_code=&app_id=watcherofrealms&os_api=0&
+[gsdk-raw] 耗时 0ms（读头 0ms / 应答 0ms）
+[gsdk-raw] -> 200 1311B（已发 FIN）
+[gsdk-raw] ===== 请求头 ===== 对端 127.0.0.1
+[gsdk-raw]   | GET /service/settings/v3/?caller_name=cpp_downloader_config&device_platform=windows&package_name=&channel=win_usa&version_code=&app_id=watcherofrealms&os_api=0&hades_version=1.16.0.9&device_id=16319843&device_brand=&devi
+[gsdk-raw]   | Host: gsdk-va.bytegsdk.com
+[gsdk-raw]   | Connection: keep-alive
+[gsdk-raw]   | x-tt-trace-id: 00-4851e4e70103d5654b975a7084e30000-4851e4e70103d56501
+[gsdk-raw]   | User-Agent: Hades Cronet/TTNetVersion:488a55ee 2025-07-10 QuicVersion:55af8b7a 2024-11-18
+[gsdk-raw]   | Accept-Encoding: gzip, deflate, br
+[gsdk-raw] 127.0.0.1  GET /service/settings/v3/?caller_name=cpp_downloader_config&device_platform=windows&package_name=&channel=win_usa&version_code=&app_id=watcherofrealms&os_api=0&
+[gsdk-raw] 耗时 0ms（读头 0ms / 应答 0ms）
+[gsdk-raw] -> 200 1311B（已发 FIN）
+[gsdk-raw] ===== 请求头 ===== 对端 127.0.0.1
+[gsdk-raw]   | GET /service/settings/v3/?caller_name=cpp_downloader_config&device_platform=windows&package_name=&channel=win_usa&version_code=&app_id=watcherofrealms&os_api=0&hades_version=1.16.0.9&device_id=16319843&device_brand=&devi
+[gsdk-raw]   | Host: gsdk-va.bytegsdk.com
+[gsdk-raw]   | Connection: keep-alive
+[gsdk-raw]   | x-tt-trace-id: 00-4851e4ef010d42343f78979bf04a0000-4851e4ef010d423401
+[gsdk-raw]   | User-Agent: Hades Cronet/TTNetVersion:488a55ee 2025-07-10 QuicVersion:55af8b7a 2024-11-18
+[gsdk-raw]   | Accept-Encoding: gzip, deflate, br
+[gsdk-raw] 127.0.0.1  GET /service/settings/v3/?caller_name=cpp_downloader_config&device_platform=windows&package_name=&channel=win_usa&version_code=&app_id=watcherofrealms&os_api=0&
+[gsdk-raw] 耗时 0ms（读头 0ms / 应答 0ms）
+[gsdk-raw] -> 200 1311B（已发 FIN）
+[gsdk-raw] TLS 失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)
+[gsdk-raw] TLS 失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)

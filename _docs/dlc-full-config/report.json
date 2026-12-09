@@ -1,0 +1,188 @@
+{
+  "status": "prepared_not_installed",
+  "modules": {
+    "SLGDLC/SLGDLCEventDefine": {
+      "sha256": "109313d156be57b0c37bf69badd385496d08a433772517ea27705cd4f65e4af5"
+    },
+    "SLGDLC/SLGDLCEventManager": {
+      "sha256": "e64b3c439e8cb866b1b5c86a2d8bec21bf77b7f32b203bef7503cab7017775de"
+    },
+    "SLGDLC/EventData/SLGDLCBaseEventData": {
+      "sha256": "c00049986eb9f86704dbc46e9189afdcd6fc7c54aac655866696de662165c689"
+    },
+    "SLGDLC/SLGDLCEventChainRunner": {
+      "sha256": "d723cb11f7242b6936c72ea4563bbad473929feecfd8ea2107afce343b47c3be"
+    },
+    "SLGDLC/SLGDLCEventSession": {
+      "sha256": "9644ea6f36a7d5fd951a0b386d9f24f83df468a4bf763df1f4dd8e389ebf4c7f"
+    },
+    "GameData/DLCData/DLCData": {
+      "sha256": "45fd4788bf016a31fcdfbee3c6defe2c3e091b827ab3b73840c6a270bcb342d7"
+    },
+    "SLGDLC/EventData/SLGDLCBattleEventData": {
+      "sha256": "8f82d95d0d6987044c0ec6ec6a55869fb54165b34c706e09ff341d338d5e6f9d"
+    },
+    "SLGDLC/EventData/SLGDLCFinalBossEventData": {
+      "sha256": "4d86ee0160ee22828a3c37d8dfd0b44a3c28f465a21a0e0581afe6ca7c499e45"
+    },
+    "SLGDLC/EventData/SLGDLCSecretStageEventData": {
+      "sha256": "979cc05f681740f7acce85b8fad5173f6ab0758d488e38b90296877d2c8121a3"
+    },
+    "UI/UIDefines": {
+      "sha256": "5887ddf109b313a2c3ad72950e5c2a0f70bdba0192e0de337748723229c8e654"
+    },
+    "Doc/DocDefines": {
+      "sha256": "042bbe602870cabb137a2516435ad2afa26f094b420ee741dc2e8cd3a71fe1ec"
+    },
+    "UI/DLC/SLGDLCEventUIUtil": {
+      "sha256": "9dadb278a03478fc00f6c9cda72528bc0d7eaea38b0b17ab3e7b6874ba4a1ac9"
+    },
+    "UI/DLC/SLGDLCFlagModelDisplay": {
+      "sha256": "ed5b88dc62479eae1c1b7d90e1028ed6fe3ba498f0437f91b5b125a07afce703"
+    },
+    "UI/DLC/Wiget_DLCPlotEventItem": {
+      "sha256": "a74f5aa9d04542f4ba7f2ba5c4b41e569d876a5bd3736861c21c0c59906478e7"
+    },
+    "GameData/DLCData/DLCAdventureManualData": {
+      "sha256": "037fbaae7e3231fcaae382fe68ae30e1aefcffbf1a02085131c5b09e6c86895a"
+    },
+    "GameData/DLCData/DLCCardData": {
+      "sha256": "c79f61e50e41e588201a0b711752c5c56cb7f85271e536f635721468b29fca9a"
+    },
+    "UI/DLC/Form_DLCBattleEnd": {
+      "sha256": "0370656e5bb2950f6c94a80a5df5abb3715a48e6543fe228f87386c8513f2374"
+    },
+    "UI/DLC/Form_DLCExchangeCard": {
+      "sha256": "f6f237967825b0f6f5264dfb9edb1611ca2ce57a2aee445d7900aea9bb9b2afb"
+    },
+    "UI/DLC/Form_DLCCardLevelUpEvent": {
+      "sha256": "0905739d211265a0940399c3a694b5db06c452aacaf99fcebbb7d73c14c81c0b"
+    },
+    "UI/DLC/Form_DLCCardLevelUpSuccess": {
+      "sha256": "1dc01c9fa8349f3ff15f88b91b0edd40e9e5e5d00fadad1b4b6f625e56d27c23"
+    },
+    "UI/DLC/Form_DLCDicePopUp": {
+      "sha256": "b12a1c842782717c39c18b9cfa9c0d77948ccf304a24167eca1d02d9d6f5e1c3"
+    },
+    "UI/DLCShop/Form_DLCShop": {
+      "sha256": "67de156514c3d83db4ba4aebea28da98617cb4349c34cfef302d48e78b98763d"
+    },
+    "UI/DLCShop/Form_DLCShopBuyPopUp": {
+      "sha256": "9584baa5afd7583b4ded8f7e8e967fda4aa92e33c195da2ee3f7913cfc818771"
+    },
+    "UI/DLCCard/DLCCardItem": {
+      "sha256": "84ec32dfd5fe2b37121ea0bb66b0236b368790b44cf0f0634fa51c089e9a8821"
+    },
+    "UI/DLCCard/DLCCardDetailItem": {
+      "sha256": "11efe865a96e66be8a012d54a92be96f7bf04368e4bc7f7ec0c9893dfd1f3dc2"
+    },
+    "UI/DLCCard/DLCCardUIUtil": {
+      "sha256": "46b8c7a95f7f63a3d289f88b54c6e2581404712ce99bbfd266569cd52067799f"
+    },
+    "UI/DLC/Form_DLCHideLevelEvent": {
+      "sha256": "8f1d05fa38cc48f37baa0b2991351b188fd4d3a6a7a8f01949b4c35812b29000"
+    },
+    "UI/DLC/Form_DLCHideLevelAutoSweep": {
+      "sha256": "20177f65f283a07e8000ee5d472f87ddc88ce4efd9093c586401a5b51e92be12"
+    },
+    "UI/DLC/Form_DLCBossEvent": {
+      "sha256": "931ae571841ac8a9c77d6cb05d484fa96c054440a3028f4e91160dda9412be93"
+    },
+    "UI/DLC/Form_DLCBossEventSweep": {
+      "sha256": "c11499031d470706f493c6c12edbdb927d4fea22230c44320164e28938ec7e32"
+    },
+    "UI/DLC/Form_DLCBossChallenge": {
+      "sha256": "9f6f480b0e820914f970832b830ba053e73ed25df81ec0244010464135375ec6"
+    },
+    "UI/DLC/Form_DLCEntry": {
+      "sha256": "434a55e0c3ef579d9d1694a8c3bb1bda062d406a68acaaa4cdff5d90c696ef63"
+    },
+    "UI/DLC/Form_DLCAdventureManual": {
+      "sha256": "234dcb2676aea0e4dc067622ce9a6fbcf960a6c1b1b3b3b4eb6244e5b54481fd"
+    },
+    "UI/DLC/Wiget_DLCAdventureManualHeroPlot": {
+      "sha256": "935cedec7dbcc172ef86f0437e13046da8818330b77bb08d701795e5d10a3324"
+    },
+    "UI/DLC/Wiget_DLCAdventureManualBossPlot": {
+      "sha256": "96f30903ad744810b559c9b6fa7e108b03566b19acbbb63156c5e76c6a4f60ff"
+    },
+    "UI/DLC/Wiget_DLCAdventureManualPlotOverview": {
+      "sha256": "17e6c48b918f518b983b18ff6470cd2ab26611ca0ddf874714b91d7b82e6c3ec"
+    },
+    "SLGDLC/EventData/SLGDLCPlotEventData": {
+      "sha256": "4d9a03d077650490693fe5e8d27422a16a8df4d6f6ec5d37c8e2cf9ad31eef31"
+    },
+    "SLGDLC/EventData/SLGDLCChooseEventData": {
+      "sha256": "9e2578432403b892f90add2676972f4342b930106047f0c9008d4162a71b4810"
+    },
+    "SLGDLC/EventData/SLGDLCDiceEventData": {
+      "sha256": "9fb2f9b067d959dfaefaa3297314e86f4daa56186111aa83f403b5ca9ea9d166"
+    },
+    "SLGDLC/EventData/SLGDLCShopEventData": {
+      "sha256": "f31f566d15203e4f24750042fa4ebcbd1d91403b28b341d9cd77d15471e73a4f"
+    },
+    "SLGDLC/EventData/SLGDLCCardChoiceEventData": {
+      "sha256": "724b170ed4f82fbca0d30b749c7e3aac3012811f297411d27cbfd22a87bace47"
+    },
+    "SLGDLC/EventData/SLGDLCCardExchangeEventData": {
+      "sha256": "d32bd07ae1c98a754de6028f5ee746d8970eaa31ccb41f7f231ad23c92db855a"
+    },
+    "SLGDLC/EventData/SLGDLCCardLevelUpEventData": {
+      "sha256": "77be0fa257c72a397e9984bf9736162d3ec4fdc3455d523701cc0cdd0471f38a"
+    },
+    "SLGDLC/EventData/SLGDLCSmallBossEventData": {
+      "sha256": "cd34d0ed67a5ab37e6367615b2c5fbb9abc396b05cee882aa9916682f0cee3d2"
+    },
+    "SLGDLC/EventData/SLGDLCEnergyRewardEventData": {
+      "sha256": "ecfcea5311e8e6bcf9cf832c91754a0ba16c3961dda7815fadadb16b6f6f73ee"
+    },
+    "SLGDLC/EventData/SLGDLCResourceRewardEventData": {
+      "sha256": "3e830025cd3b07e8930a6de9ffcdd3c01bcd5b36adfbedf594509ee7164216bf"
+    },
+    "SLGDLC/EventData/SLGDLCRewardEventData": {
+      "sha256": "4caecb9f662a494d6cef7224486bf2da44efbc865344998dc3469571703edc0b"
+    },
+    "SLGDLC/EventData/SLGDLCTowerRewardEventData": {
+      "sha256": "c3043715e56c901998872001b7dfe51171b842bd8144edeb792c0f81e67a7d1e"
+    },
+    "SLGDLC/EventData/SLGDLCItemSubmitEventData": {
+      "sha256": "d64440da67ca7b2eb54ca325bce6942ba9760876252952386f57562eb63ce938"
+    },
+    "SLGDLC/EventData/SLGDLCFlagChangeEventData": {
+      "sha256": "b19415c8b19c00c7a53311c229d85771d287b002df14efe0682ef9858e3526d3"
+    },
+    "SLGDLC/EventData/SLGDLCWhackMoleEventData": {
+      "sha256": "5d898fff022e968c2a65b39bb067ab23bde5bae786b0e57bee7d9e0415934f3e"
+    },
+    "SLGDLC/EventData/SLGDLCMiniGameEventDataBase": {
+      "sha256": "4944bb66b6e6c2f5f363d8ada0b9fde7c3247fc7f6bccc75266029fca8dd6226"
+    },
+    "SLGDLC/EventData/SLGDLCBackpackEventData": {
+      "sha256": "34e4952a8298b199783f5d5155f33a356d120a2903066f48bc8acf9394f3abb4"
+    },
+    "SLGDLC/EventData/SLGDLCElementLinkEventData": {
+      "sha256": "6db7c5c78bcb64d334c6b65f41879b5696ccde824f86a71429212d3f590cee04"
+    },
+    "SLGDLC/EventData/SLGDLCDirectClaimRewardEventData": {
+      "sha256": "edeb10498db33fe5aa931054dc9531104a3f5a9b93102606f95848ff01673f80"
+    },
+    "SLGDLC/EventData/SLGDLCCameraMoveEventData": {
+      "sha256": "1c9d71e39711fd5bf9ea75168576f8fab3dd50a99d707d25e14e359516ef57af"
+    },
+    "SLGDLC/EventData/SLGDLCFogDispelEventData": {
+      "sha256": "8ffe81050c1cee37654db1388b683310982893516358c4ac231bb55965d81629"
+    },
+    "UI/Widgets/BattleEnd/DLCBattleEnd/DLCBattleEnd_ShowResult": {
+      "sha256": "c44443da1931de90e37bb15c3ad44b53404f45d2d01c353e6db1665c35ce0a61"
+    },
+    "UI/Widgets/BattleEnd/DLCBattleEnd/DLCBattleEnd_RightMoveToUp": {
+      "sha256": "9ef6938d2e01c92511dd11724e798696c8dd3b9c3d89bc3b1f414fd27185a7c5"
+    },
+    "UI/Widgets/BattleEnd/DLCBattleEnd/DLCBattleEnd_ShowReward": {
+      "sha256": "a7f768a9e72f7096518772c4e1729bdf088008de585efc8a8250aa86ea22c663"
+    },
+    "UI/Widgets/BattleEnd/DLCBattleEnd/DLCBattleEnd_ShowButton": {
+      "sha256": "c4a9631c1e63024356a231ea45ebf2453455b6a597d20d76af8c33079ccdba33"
+    }
+  }
+}

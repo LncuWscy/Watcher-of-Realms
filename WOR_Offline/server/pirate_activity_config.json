@@ -1,0 +1,624 @@
+{
+  "enabled": true,
+  "begin": 1794430800,
+  "end": 1796158800,
+  "record": {
+    "iActivityId": 2610261019,
+    "iActivityType": 77,
+    "sTitle": "\u5bfb\u5b9d\u6d77\u5cb8",
+    "sBriefDesc": "\u83ab\u96f7\u5a1c\u4ece\u81ea\u5df1\u7684\u7ebf\u4eba\u90a3\u91cc\u542c\u8bf4\uff0c\u81ed\u540d\u662d\u8457\u7684\u70bd\u9885\u8239\u957f\u53d1\u73b0\u4e86\u4e00\u5904\u85cf\u6709\u79d8\u5b9d\u7684\u5c9b\u5c7f\uff0c\u4ed6\u5df2\u51b3\u610f\u8981\u6269\u5145\u81ea\u5df1\u7684\u6218\u5229\u54c1\u8231\u2026\u2026",
+    "iBeginTime": 1793260800,
+    "iEndTime": 1794124798,
+    "iShowTimeBegin": 1793260800,
+    "iShowTimeEnd": 1794211199,
+    "bShowInList": 1,
+    "mMultiLanguage": {
+      "LANG_STRID_LotteryName_Calendar_title_04": "\u72c2\u6b22\u82f1\u7075\u53ec\u5524",
+      "LANG_STRID_LotteryName_Calendar_title_03": "\u7279\u5b9a\u8fdc\u53e4\u53ec\u5524",
+      "LANG_STRID_LotteryName_Calendar_title_01": "\u7279\u5b9a\u82f1\u7075\u53ec\u5524",
+      "LANG_STRID_LotteryName_Calendar_title_06": "\u60ca\u559c\u82f1\u7075\u53ec\u5524",
+      "LANG_STRID_LotteryName_Calendar_title_52": "\u5e7b\u5f71\u53ec\u5524"
+    },
+    "sActivityPic": "zgame/activity/activity_machine_main_logo1.png",
+    "sActBanner": "zgame/Ads/activity_warrior_pic_banner.png",
+    "iRegDayBegin": 4,
+    "iRegDayEnd": 9999,
+    "sRewardView": "218001;3411;3410;4004|zgame/activity/activity_btn_calendartips_all.png",
+    "mDownloadPictureCDN": {
+      "zgame/activity/activity_machine_main_logo1.png": "101;102;103;104;105;106;107;109;113;114;116;117",
+      "zgame/Ads/activity_warrior_pic_banner.png": "101;102;103;104;105;106;107;109;113;114;116;117"
+    }
+  },
+  "common": {
+    "iChapterTypeId": 216,
+    "vRecycleCost": [
+      {
+        "iID": 3162,
+        "iNum": 1
+      }
+    ],
+    "vRecycleReward": [
+      {
+        "iID": 1,
+        "iNum": 10
+      }
+    ],
+    "vRecycleCost2": [
+      {
+        "iID": 3163,
+        "iNum": 1
+      }
+    ],
+    "vRecycleReward2": [
+      {
+        "iID": 1,
+        "iNum": 100
+      }
+    ],
+    "iRecycleEndTime": 1796889599,
+    "vQuestIds": [
+      200401,
+      200402,
+      200403,
+      200404,
+      200405,
+      200406,
+      200407,
+      200408,
+      200409,
+      200410,
+      200411,
+      200412,
+      200413,
+      200414,
+      200415,
+      200416
+    ],
+    "iDamageChapterId": 9052,
+    "mStageDamageRewardConfig": {
+      "9052001": {
+        "stRewardConfig": {
+          "mGroupRewardConfig": {
+            "10000": {
+              "vReward": [
+                {
+                  "iID": 3162,
+                  "iNum": 200
+                }
+              ]
+            },
+            "14000": {
+              "vReward": [
+                {
+                  "iID": 3163,
+                  "iNum": 200
+                }
+              ]
+            },
+            "18000": {
+              "vReward": [
+                {
+                  "iID": 3162,
+                  "iNum": 200
+                }
+              ]
+            },
+            "22000": {
+              "vReward": [
+                {
+                  "iID": 3163,
+                  "iNum": 200
+                }
+              ]
+            },
+            "26000": {
+              "vReward": [
+                {
+                  "iID": 3162,
+                  "iNum": 200
+                }
+              ]
+            },
+            "30000": {
+              "vReward": [
+                {
+                  "iID": 3163,
+                  "iNum": 200
+                }
+              ]
+            }
+          }
+        }
+      },
+      "9052002": {
+        "stRewardConfig": {
+          "mGroupRewardConfig": {
+            "20000": {
+              "vReward": [
+                {
+                  "iID": 3162,
+                  "iNum": 300
+                }
+              ]
+            },
+            "30000": {
+              "vReward": [
+                {
+                  "iID": 3163,
+                  "iNum": 300
+                }
+              ]
+            },
+            "45000": {
+              "vReward": [
+                {
+                  "iID": 3162,
+                  "iNum": 300
+                }
+              ]
+            },
+            "60000": {
+              "vReward": [
+                {
+                  "iID": 3163,
+                  "iNum": 300
+                }
+              ]
+            },
+            "75000": {
+              "vReward": [
+                {
+                  "iID": 3162,
+                  "iNum": 300
+                }
+              ]
+            },
+            "90000": {
+              "vReward": [
+                {
+                  "iID": 3163,
+                  "iNum": 300
+                }
+              ]
+            }
+          }
+        }
+      },
+      "9052003": {
+        "stRewardConfig": {
+          "mGroupRewardConfig": {
+            "40000": {
+              "vReward": [
+                {
+                  "iID": 3162,
+                  "iNum": 450
+                }
+              ]
+            },
+            "60000": {
+              "vReward": [
+                {
+                  "iID": 3163,
+                  "iNum": 450
+                }
+              ]
+            },
+            "90000": {
+              "vReward": [
+                {
+                  "iID": 3162,
+                  "iNum": 450
+                }
+              ]
+            },
+            "120000": {
+              "vReward": [
+                {
+                  "iID": 3163,
+                  "iNum": 450
+                }
+              ]
+            },
+            "160000": {
+              "vReward": [
+                {
+                  "iID": 3162,
+                  "iNum": 450
+                }
+              ]
+            },
+            "200000": {
+              "vReward": [
+                {
+                  "iID": 3163,
+                  "iNum": 450
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mStageChooseBuff": {
+      "9052001": {
+        "uiMaxDifficultyNum": 8,
+        "uiBaseMaxScore": 10000,
+        "vDifficultyIdPool": [
+          {
+            "iID": 2100001,
+            "iNum": 20
+          },
+          {
+            "iID": 2100002,
+            "iNum": 40
+          },
+          {
+            "iID": 2100003,
+            "iNum": 70
+          },
+          {
+            "iID": 2101001,
+            "iNum": 20
+          },
+          {
+            "iID": 2101002,
+            "iNum": 40
+          },
+          {
+            "iID": 2101003,
+            "iNum": 70
+          },
+          {
+            "iID": 2112001,
+            "iNum": 35
+          },
+          {
+            "iID": 2113001,
+            "iNum": 35
+          },
+          {
+            "iID": 2114003,
+            "iNum": 35
+          },
+          {
+            "iID": 2102001,
+            "iNum": 20
+          },
+          {
+            "iID": 2102002,
+            "iNum": 40
+          },
+          {
+            "iID": 2103001,
+            "iNum": 20
+          },
+          {
+            "iID": 2103002,
+            "iNum": 40
+          },
+          {
+            "iID": 2103004,
+            "iNum": 20
+          },
+          {
+            "iID": 2103005,
+            "iNum": 50
+          },
+          {
+            "iID": 2105001,
+            "iNum": 15
+          },
+          {
+            "iID": 2105003,
+            "iNum": 35
+          },
+          {
+            "iID": 2106002,
+            "iNum": 20
+          },
+          {
+            "iID": 2106003,
+            "iNum": 50
+          },
+          {
+            "iID": 2111001,
+            "iNum": 50
+          }
+        ]
+      },
+      "9052002": {
+        "uiMaxDifficultyNum": 12,
+        "uiBaseMaxScore": 20000,
+        "vDifficultyIdPool": [
+          {
+            "iID": 2100001,
+            "iNum": 20
+          },
+          {
+            "iID": 2100002,
+            "iNum": 40
+          },
+          {
+            "iID": 2100003,
+            "iNum": 70
+          },
+          {
+            "iID": 2100004,
+            "iNum": 100
+          },
+          {
+            "iID": 2101001,
+            "iNum": 20
+          },
+          {
+            "iID": 2101002,
+            "iNum": 40
+          },
+          {
+            "iID": 2101003,
+            "iNum": 70
+          },
+          {
+            "iID": 2101004,
+            "iNum": 100
+          },
+          {
+            "iID": 2112001,
+            "iNum": 35
+          },
+          {
+            "iID": 2113001,
+            "iNum": 35
+          },
+          {
+            "iID": 2114003,
+            "iNum": 35
+          },
+          {
+            "iID": 2102001,
+            "iNum": 20
+          },
+          {
+            "iID": 2102002,
+            "iNum": 40
+          },
+          {
+            "iID": 2102003,
+            "iNum": 70
+          },
+          {
+            "iID": 2103001,
+            "iNum": 20
+          },
+          {
+            "iID": 2103002,
+            "iNum": 40
+          },
+          {
+            "iID": 2103003,
+            "iNum": 70
+          },
+          {
+            "iID": 2103004,
+            "iNum": 20
+          },
+          {
+            "iID": 2103005,
+            "iNum": 50
+          },
+          {
+            "iID": 2105001,
+            "iNum": 15
+          },
+          {
+            "iID": 2105003,
+            "iNum": 35
+          },
+          {
+            "iID": 2106002,
+            "iNum": 20
+          },
+          {
+            "iID": 2106003,
+            "iNum": 50
+          },
+          {
+            "iID": 2104001,
+            "iNum": 35
+          },
+          {
+            "iID": 2107001,
+            "iNum": 20
+          },
+          {
+            "iID": 2108003,
+            "iNum": 20
+          },
+          {
+            "iID": 2109001,
+            "iNum": 20
+          },
+          {
+            "iID": 2110001,
+            "iNum": 20
+          },
+          {
+            "iID": 2111002,
+            "iNum": 50
+          }
+        ]
+      },
+      "9052003": {
+        "uiMaxDifficultyNum": 16,
+        "uiBaseMaxScore": 40000,
+        "vDifficultyIdPool": [
+          {
+            "iID": 2100001,
+            "iNum": 20
+          },
+          {
+            "iID": 2100002,
+            "iNum": 40
+          },
+          {
+            "iID": 2100003,
+            "iNum": 70
+          },
+          {
+            "iID": 2100004,
+            "iNum": 100
+          },
+          {
+            "iID": 2101001,
+            "iNum": 20
+          },
+          {
+            "iID": 2101002,
+            "iNum": 40
+          },
+          {
+            "iID": 2101003,
+            "iNum": 70
+          },
+          {
+            "iID": 2101004,
+            "iNum": 100
+          },
+          {
+            "iID": 2112001,
+            "iNum": 35
+          },
+          {
+            "iID": 2113001,
+            "iNum": 35
+          },
+          {
+            "iID": 2114003,
+            "iNum": 35
+          },
+          {
+            "iID": 2102001,
+            "iNum": 20
+          },
+          {
+            "iID": 2102002,
+            "iNum": 40
+          },
+          {
+            "iID": 2102003,
+            "iNum": 70
+          },
+          {
+            "iID": 2103001,
+            "iNum": 20
+          },
+          {
+            "iID": 2103002,
+            "iNum": 40
+          },
+          {
+            "iID": 2103003,
+            "iNum": 70
+          },
+          {
+            "iID": 2103004,
+            "iNum": 20
+          },
+          {
+            "iID": 2103005,
+            "iNum": 50
+          },
+          {
+            "iID": 2105001,
+            "iNum": 15
+          },
+          {
+            "iID": 2105003,
+            "iNum": 35
+          },
+          {
+            "iID": 2106002,
+            "iNum": 20
+          },
+          {
+            "iID": 2106003,
+            "iNum": 50
+          },
+          {
+            "iID": 2104001,
+            "iNum": 35
+          },
+          {
+            "iID": 2107001,
+            "iNum": 20
+          },
+          {
+            "iID": 2108003,
+            "iNum": 20
+          },
+          {
+            "iID": 2109001,
+            "iNum": 20
+          },
+          {
+            "iID": 2110001,
+            "iNum": 20
+          },
+          {
+            "iID": 2111003,
+            "iNum": 50
+          }
+        ]
+      }
+    }
+  },
+  "client": {
+    "iBeginShowStage": 1004001,
+    "iIsShow": 1,
+    "vPoolId": [
+      29196,
+      29197,
+      49080,
+      29002,
+      29198,
+      29199
+    ],
+    "vLotteryPoolConfig": [
+      {
+        "iPoolId": 29196,
+        "sCDNLink": "zgame/activity/ActivityRaidPool/activity_machine_kv_pic_banner1_all.png",
+        "sPoolName": "LANG_STRID_LotteryName_Calendar_title_52"
+      },
+      {
+        "iPoolId": 29197,
+        "sCDNLink": "zgame/activity/ActivityRaidPool/activity_machine_kv_pic_banner8_all.png",
+        "sPoolName": "LANG_STRID_LotteryName_Calendar_title_01"
+      },
+      {
+        "iPoolId": 49080,
+        "sCDNLink": "zgame/activity/ActivityRaidPool/activity_machine_kv_pic_banner9_all.png",
+        "sPoolName": "LANG_STRID_LotteryName_Calendar_title_03"
+      },
+      {
+        "iPoolId": 29002,
+        "sCDNLink": "zgame/activity/ActivityRaidPool/activity_jd_pic_banner_01_all.png",
+        "sPoolName": "LANG_STRID_LotteryName_Calendar_title_04"
+      },
+      {
+        "iPoolId": 29198,
+        "sCDNLink": "zgame/activity/ActivityRaidPool/activity_wsj_kv_pic_banner2_all.png",
+        "sPoolName": "LANG_STRID_LotteryName_Calendar_title_01"
+      },
+      {
+        "iPoolId": 29199,
+        "sCDNLink": "zgame/activity/ActivityRaidPool/activity_jd_pic_banner_03_all.png",
+        "sPoolName": "LANG_STRID_LotteryName_Calendar_title_06"
+      }
+    ],
+    "vSpecialQuest": [
+      200414,
+      200415,
+      200416
+    ]
+  }
+}

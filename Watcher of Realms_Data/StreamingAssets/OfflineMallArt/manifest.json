@@ -1,0 +1,2378 @@
+[
+  {
+    "path": "zgame/activity/GrowthFund/shop_growthfund_banner1_new_title.png",
+    "file": "d1ac3212af67ab62.png",
+    "width": 576,
+    "height": 88,
+    "sha256": "333d3a038ad275dd46a06e4da2160b0e54fe68686ca083ca42cd3ad668145f36",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/GrowthFund/shop_growthfund_banner2_new_title.png",
+    "file": "537d489ae3413807.png",
+    "width": 576,
+    "height": 88,
+    "sha256": "44af77b9b14615a0936c8f6afd95f6c31bc7d9c78a1b613dcfb0aa077f1589aa",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/GrowthFund/shop_growthfund_banner3_new_title.png",
+    "file": "613029b8b3deb7af.png",
+    "width": 576,
+    "height": 88,
+    "sha256": "2fcf79f7052af4c333c7d5257ed4d3c54d81d2a7a07a738ab4b02343089ab323",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/GrowthFund/shop_growthfund_bg_2_all.png",
+    "file": "136d1677156e801c.png",
+    "width": 492,
+    "height": 360,
+    "sha256": "f749debb9d2020af6b024514a40fececdf1d9258a36153c93b18b21199289e7e",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/GrowthFund/shop_growthfund_bg_3_all.png",
+    "file": "a92bf05a0ff151f8.png",
+    "width": 492,
+    "height": 360,
+    "sha256": "3d70570f27b165406a01b352080c73a8c9cdb802e18bf42f08c4dbc1bd33999d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/GrowthFund/shop_growthfund_bg_new_all.png",
+    "file": "67eacdadce29f822.png",
+    "width": 492,
+    "height": 360,
+    "sha256": "9fb4ffa0f379eee24e4116a34259ee36855004beec75d82c0905bf231e2e810c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2004_all.png",
+    "file": "46f9bc35cbb10e00.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "d3f69e9594aea5bf58428979dc68ecf53f5de6a9ebf7ad5dafb9d2b5b22afb4e",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2004_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2024_all.png",
+    "file": "53bc7e3977be10c1.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "681742d38447f3de2f32d93554e7db8c6aeee0e7f78f7bf4537848a8f1927c07",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2024_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2026_all.png",
+    "file": "1cabcf6154fcdc17.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "9a2d05d5c3fe71503c0d5541a0cc5d6b3b32298cd6a44e73f8e4af5bb4725d07",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2026_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin203412RZ_260417_all.png",
+    "file": "23ef463e85246d4e.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "367e06ebf7764f5c6bba8f262c75670b67f0e7727377b0278c38f0c689ed1d8d",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin203412RZ_260417_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2034_all.png",
+    "file": "d54900b9f4373cd6.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "91b5e197b6074eea75f9fc5f7071cf8a51f82bbe43cd9a2d52b7c127de48740c",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2034_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2042RZ_250116_all.png",
+    "file": "d50996c5a4617415.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "6b65ec006ff334740c896b624e3aa22780d5a3083ba4b0a0cac1fe4ec512a551",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2042RZ_250116_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2047_all.png",
+    "file": "28dd8579b9633fe3.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "b18a16beedfa315df8a8d456704426158714f1a45063d56e7c332079781c97f0",
+    "source": "C:\\Users\\28748\\AppData\\LocalLow\\Watcher of Realms\\Watcher of Realms\\cacheimages\\shop_skincard_skin2047_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2054RZ_250221_all.png",
+    "file": "62b436c44e6f1242.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "c46f96de4e92b3b3283c5217a542c27bf6739babe92ced83c2d5627834ddee5e",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2054RZ_250221_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2063_all.png",
+    "file": "e6c2c21d7fdce739.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "a6b1d710f8ba3f8e2312587aa7848256f1f3065638a642f23013d5c42c489c60",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2063_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2085_all.png",
+    "file": "06f9362b0183b4cb.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "fdf2753bbea154a2cb58a3516f5b2659b50efc0b5e394da239c23cf42f4f522a",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2085_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2103_all.png",
+    "file": "a6a1baafa9423ada.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "d26ee5dafe79d3d3f1e7a9056328b257b5249b179f3e7a720dd6bd8bb807693a",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2103_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin21202RZ_all.png",
+    "file": "fbbf1e7c663f0bc8.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "dd9e6c433de8adc8e3f85362cbaeaac078ff2ddb10496075d298e0b64d3a2824",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin21202RZ_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2121_all.png",
+    "file": "7a8dcd31f976146c.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "386f17f471987393f4ad5d888c35cedd548ee683026aa6d84a946442056fc6da",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2121_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2133_all.png",
+    "file": "f429acd028578496.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "889e9a7947fd32a4b5a58a445aee6b7c7d65de684d79c9f6950030be66238e6e",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2133_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2135_all.png",
+    "file": "cbaa65066d37eab5.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "00fef0becdde2879c480a13da8e113de801b582e52da4f5234d8205f0314323a",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2135_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2163_all.png",
+    "file": "c36f5e554c4fb529.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "d56940f8b5271080ae3514700819e89720e5bb2fc538e9b358dbb1fb36b03b23",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2163_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2174_all.png",
+    "file": "6a7a0308192ea3de.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "615febc41460933aa9dbdbdc8a44e68f7a8a65d5ecd9b0bf22695f80f5b76792",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2174_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2180_all.png",
+    "file": "cdd8e1c749b112d1.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "eee4ec2e3607cce9483386e95d45c55a1782e90d888b07eda27a5da4f72a0ee3",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2180_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2183_all.png",
+    "file": "471f365a8481e382.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "be84a8fe6ddcd2ef702ae45907b6bb09843e57d21fe3c19b48f39835d0aedbc7",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2183_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2188_all.png",
+    "file": "c833e5f5041abf74.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "d1ecbc4cffc50a0aa9205b14a2f8dd15365e002e57570dee62dbc7cfb7d1bb9f",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2188_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2205_all.png",
+    "file": "d632fdce73dd0912.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "3820e4430aa556c280449c32b30f9655855a38e2bcd31f8848374e79e0a71a80",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2205_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2212_all.png",
+    "file": "d7b0458c57336205.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "ce8863db604bcb5942a0b90982751c4edbc880a03e36e277f342c6f0fdca7573",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2212_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2226RZ_250503_all.png",
+    "file": "b4c7b4fa7785620a.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "766420e8e06495129db2f8fdaa1b73947bb0738342ad9f185763877021ba4d61",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2226RZ_250503_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2230RZ_250419_all.png",
+    "file": "8c154c0bf029904c.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "877ee14dd570fce7ae0db5573fb910ce1cc59b8513816887ae116e5eca2b9c2c",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2230RZ_250419_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2233100RZ_250717_all.png",
+    "file": "eb0370a9e45adc48.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "771e4e4be888e6d44521830eff2b0955f6ac9bdfbb226c76d02818496fbc34af",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2233100RZ_250717_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2246_all.png",
+    "file": "559f874d1a8d8621.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "5c9d429e6efd27b72d36107d0e59ea7df6a514e29b4dd4293f82a7c928cd5672",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2246_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2264_all.png",
+    "file": "1d4b3fe87d25fec9.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "3281edb13aab4f8d074d452d94e78695449c2c67657d5f4c43f3d3a4a87c18ab",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2264_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2282_all.png",
+    "file": "2a2d6166bb627394.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "2b72b4bea656937971a49747bc8e3a48aeedcc624ab1e2a2f3150322a84127e0",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2282_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin228302RZ_250823_all.png",
+    "file": "bd103ee1d612e535.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "0fd23ca648e70b71eea86bedda821f3ada5b1342683e5d32e7431297eed7d7fb",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin228302RZ_250823_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2288_all.png",
+    "file": "2c115540079b945f.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "99be04ccecd3c558287130bc9e1a96feb36fcb46e906c7d8e228209e4df3fa4c",
+    "source": "C:\\Users\\28748\\AppData\\LocalLow\\Watcher of Realms\\Watcher of Realms\\cacheimages\\shop_skincard_skin2288_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2308RZ_241125_all.png",
+    "file": "f02917c6638dda6d.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "cbb17ef34b01f8583f76f00f24432477ca1e9ddd980d077ed6c2512c8efeb137",
+    "source": "C:\\Users\\28748\\AppData\\LocalLow\\Watcher of Realms\\Watcher of Realms\\cacheimages\\shop_skincard_skin2308rz_241125_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2311RZ_250802_all.png",
+    "file": "e55f8ee321a5e279.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "d7217c13b0581279b56a29843d7a9fc63772852be92440c14f84bc3a4ed77bda",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2311RZ_250802_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2320RZ_250425_all.png",
+    "file": "3a05703ec99fbb76.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "ed2e788df5922006eb0eac0a5ac2af94d41ba858802277d19d089868b003d471",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2320RZ_250425_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2320RZ_250516_all.png",
+    "file": "7b16b327e9fffa20.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "b6fe0558226863b95d091dbca7a3690eee66f2f088fe80946670043b272b7d79",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2320RZ_250516_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2320RZ_250531_all.png",
+    "file": "ebcf2d2bd0df1195.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "9a8b5bb7d4c6b62591c4a02d2d1ea476c2e104071d8b9f3a771e3450ec09fc0c",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2320RZ_250531_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2321RZ_250913_all.png",
+    "file": "bedab701538d8684.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "894c5821ee1cae8e83cae669c4c0cb0dab145a7a2e5762942ef0dfdb5b140922",
+    "source": "C:\\Users\\28748\\AppData\\LocalLow\\Watcher of Realms\\Watcher of Realms\\cacheimages\\shop_skincard_skin2321rz_250913_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin2326100RZ_250717_all.png",
+    "file": "a2537a983d394665.png",
+    "width": 204,
+    "height": 372,
+    "sha256": "9aa234070d3e78c69060a1339a6616b402f5452e27efe53d86a625355f3d6f9c",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skin2326100RZ_250717_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin236211_260617_all.png",
+    "file": "fd6474cd676b6564.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "672ddb130ce2d726f353a7009fff8e385b043817882d3beb806a2effff430e29",
+    "source": "catalogue sprite: shop_skincard_skin236211_260617_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png",
+    "file": "b194f4e6bb736b65.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "85f7f9f4a410de03f35fd22217b57a69cc84a3407ae2bb8215471a83dea594ee",
+    "source": "catalogue sprite: shop_skincard_skin_bundle02_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/activity/SkinShop/shop_skincard_skinshop_skincard_skin2211100RZ_250315_all.png",
+    "file": "8cef2076bca3ece4.png",
+    "width": 200,
+    "height": 368,
+    "sha256": "9721d6797ee2a6b7f794d6c6e2bbcdc2fb6cd055e0be81528efececea0fa30ec",
+    "source": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinShop/shop_skincard_skinshop_skincard_skin2211100RZ_250315_all.png",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/EXP_all.png",
+    "file": "51d17ee12120aa25.png",
+    "width": 100,
+    "height": 100,
+    "sha256": "3c90432987d1744803c802d7c56bbc106582d89f99465fd48a7168c32aa6a9c1",
+    "source": "catalogue sprite: exp_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/Icon_Props_Lottery_01_all.png",
+    "file": "65f393f857e56777.png",
+    "width": 100,
+    "height": 100,
+    "sha256": "0dab95a2c9d8d662e7e8ba2293b3558deb8a2138efdf3c0629f7324cefe87ed3",
+    "source": "catalogue sprite: icon_props_lottery_01_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/Item_13011.png",
+    "file": "c5d3bf5b4f9f161e.png",
+    "width": 100,
+    "height": 100,
+    "sha256": "7ca8825a26dbc91ba35e4921a5d0b9e1fffe2fb1a7e4c048a52078c09bd04a48",
+    "source": "catalogue sprite: item_13011_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/Item_13012.png",
+    "file": "c7ff9a89cfaabf12.png",
+    "width": 100,
+    "height": 100,
+    "sha256": "9f532bbde9c9840f41d7835aea9d734b16d66f080bfcff84e77dfc36429ed8f8",
+    "source": "catalogue sprite: item_13012_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/Item_13016.png",
+    "file": "76fe9194ad9ad165.png",
+    "width": 100,
+    "height": 100,
+    "sha256": "efa57e122688ee52866641dea87b87d084666c4d3e161522f14d186b351447d7",
+    "source": "catalogue sprite: item_13016_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/Item_15017_all.png",
+    "file": "9b5ce0dbfb676bb5.png",
+    "width": 100,
+    "height": 100,
+    "sha256": "bf131fbbde7ef81cddec0dba6d33660600f9e60148a72fe667f1bdc113d9ffe4",
+    "source": "catalogue sprite: item_15017_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/Item_15018_all.png",
+    "file": "65bb30fd4af80ba1.png",
+    "width": 100,
+    "height": 100,
+    "sha256": "ede70a3c3d0ed6e3ef7c1ef996d7df9cb67a4953c3a65a7791e711cb536f5bdb",
+    "source": "catalogue sprite: item_15018_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/Item_2001_all.png",
+    "file": "6f42956b8f76526d.png",
+    "width": 120,
+    "height": 120,
+    "sha256": "f0c73a389dbc958e27abc82aa66aa1c1e7fbced0ca54b983ce9f48adaffa01d5",
+    "source": "catalogue sprite: item_2001_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/Item_47_all.png",
+    "file": "745a899317ff9350.png",
+    "width": 100,
+    "height": 100,
+    "sha256": "12d6fa80d98c9b64eb32d8f2d3854feb8b5444fe7ed2471697578b02f472de18",
+    "source": "catalogue sprite: item_47_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/Item_5001_all.png",
+    "file": "1e7e5adb8c482d1b.png",
+    "width": 120,
+    "height": 120,
+    "sha256": "23a20d9d184ac0798f1d7095c4af4835fd759ba778e817fc754f0d575215dbd4",
+    "source": "catalogue sprite: item_5001_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/Shop_item_0001_all.png",
+    "file": "fdddfaee21bdbfb1.png",
+    "width": 100,
+    "height": 100,
+    "sha256": "daad1f17855b7dbda6721130ed71b1ec3a5ece6b5e3fe6bb706e0ec1cc4a850b",
+    "source": "catalogue sprite: shop_item_0001_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_01_all.png",
+    "file": "bb5f85602a6f3d57.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "e2e53176d69b44c2dcf67a62cfbf847d05f42752ef7f2c3da5682a6459b7db07",
+    "source": "catalogue sprite: events_total_banner_01_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_02_all.png",
+    "file": "e140c4c8b4bde2cb.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "e77e541dbf6aa01b0fcc22f377424050a80c8b32272e440d3cc86fd5392808cb",
+    "source": "catalogue sprite: events_total_banner_02_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_03_all.png",
+    "file": "0d26a0d479bd2808.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "e217636084cea8b09fc0f9401d9bd6285fdcc4cee1549b9ab2f2cc75e89a58ce",
+    "source": "catalogue sprite: events_total_banner_03_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_04_all.png",
+    "file": "e699e6a454e36936.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "ce33ef2f22b8395ae3be03d841cf04b11992d77f9889f1881ef19a5e4e8ba19a",
+    "source": "catalogue sprite: events_total_banner_04_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_05_all.png",
+    "file": "ad4ece06d40a76d4.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "3839d04252de2be684ae163e571e31a5db1a649f64fea83da021652f2d729f65",
+    "source": "catalogue sprite: events_total_banner_05_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_06_all.png",
+    "file": "5294d764c19b0c1f.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "e70f99dbbccf21c38f8a4524908c7ac298565f13538fd47b3b032287ab59655d",
+    "source": "catalogue sprite: events_total_banner_06_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_07_all.png",
+    "file": "3b3a0d63d70edefb.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "9e53abcf9664b07217a4de6957fbad3f8f3122b18873a3c9c58c9f8c02139be5",
+    "source": "catalogue sprite: events_total_banner_07_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_08_all.png",
+    "file": "e098656a9ed4af85.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "869251275facf32c69424f7e97d03047012467138450b438a00ad4132abdf664",
+    "source": "catalogue sprite: events_total_banner_08_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_09_all.png",
+    "file": "c83a07442b2c7dc6.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "26fc9313066172c2ea09ddbe568621497d216ebbc306c1d44700ea21380318e0",
+    "source": "catalogue sprite: events_total_banner_09_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_11_all.png",
+    "file": "d1cf1dac208d392e.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "f4c628e467eb2ee124f4cc86a8071b44a035aa8f6167c9fb74aee24c7d5bb5d2",
+    "source": "catalogue sprite: events_total_banner_11_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_12_all.png",
+    "file": "10638f8c8982cddf.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "471f6c48d2042daa461fb9473919666ed172efefdda4b38cf1054eedf5e31e7b",
+    "source": "catalogue sprite: events_total_banner_12_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_13_all.png",
+    "file": "f9a5c157172ffb74.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "d804a82346f4aec399b475a6c200cdc2caa94da8d5506b77a81e25993bfad99c",
+    "source": "catalogue sprite: events_total_banner_13_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/events_total_banner_14_all.png",
+    "file": "259d8d768b13d6ed.png",
+    "width": 188,
+    "height": 212,
+    "sha256": "d18ea20782ab962ca160f7b9d3c739066f893c078eb96bac3012c33b6e5e8bba",
+    "source": "catalogue sprite: events_total_banner_14_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/comparegift_banner_01_all.png",
+    "file": "0fe6b00844171b5c.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "9a1b66f6848814922fc7c345d1ada19f0cd03bfea4a6762aa2e30732dedae92d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/comparegift_banner_02_all.png",
+    "file": "6a5be189615bad00.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "7108a1ed36e693576bb363f82a94ec6bb1c985e9079263168539943e27701fe8",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/comparegift_banner_05_all.png",
+    "file": "d5e8d89820a3f37f.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "9fb4dbb3c89e575c6a0a6b3cbd2492cf8de04e4b548d7453c91fabe5fd8b1fea",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/comparegift_banner_06_all.png",
+    "file": "bd871f76953b534e.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "f1151375344fa46a5aa4a8636a4575a32a2edf7b5f4efa02fc88fe4be771ca28",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/comparegift_banner_07_new_all.png",
+    "file": "9afffe024f392843.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "3604cbe6c05a979e41c555e91c20b8283c9d89feb9a1ecc684ffaa1e161eb1b0",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/comparegift_banner_08_new_all.png",
+    "file": "0a54f8410061ff09.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "a129ee10f2fb3f40085e4619bd37a7f3c9557eabb4004573459d11f13e678e0b",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/comparegift_banner_09_all.png",
+    "file": "6b9f0bb4ae4377d8.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "2aadde5be852ee02cdd9ee1fdb70cb3818308aca193247accb55d10ecdb511d3",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/comparegift_banner_10_all.png",
+    "file": "a8b95439022aa7af.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "b22a841db93520b530e2a28efb622d6a23d247adbc1e9711df6aaa866bd52f40",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/comparegift_banner_11_all.png",
+    "file": "b7c331cf03da15c3.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "345e5480db6990e5a3a1a015a9b6d6f9ed587bc4dc773bcf3ef01d4dcdfd50e1",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/comparegift_banner_12_all.png",
+    "file": "fb24ec626558c3f5.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "c83fd045c7b99590d153aff650daa126e51e13f27e4738afec25207bb8a5d353",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/shop_pic_legendarycrystal_11_all.png",
+    "file": "ec49d3ab4c226b96.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "69f65940e473fdc5e82c3904df75ec139aff0ea71508efdd4b24155d3b4c0437",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift/shop_pic_legendarycrystal_12_all.png",
+    "file": "2b87e2b629641b98.png",
+    "width": 220,
+    "height": 144,
+    "sha256": "55054f3813e40e7080f31a19746a9541710d2453e335eb13203f24fccfb8275d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_2026newyear_pack_01_all.png",
+    "file": "ffa57a663ce9d8e1.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "3923a4967bd9e0d1b77ed9cd45e386fb366367a6b24553f1ba93363a2d751f30",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Chainbundle_Gold_New_all.png",
+    "file": "0d84092067ccd05b.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "bbb2a1a2331e4ef6071a0643a19ffc8577b8429a7fd054a234c864888496a5b4",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Chainbundle_Stamina_New_all.png",
+    "file": "2f33a70a0550643c.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "bc667a278a156500ee877356cc672f5ae8dccc1695265a7508e9098aa36408d3",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Gold_1_New_all.png",
+    "file": "7a7fd904b6c1d124.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "e88385fcd81bd9aa68ec994384943f3c131d02a6cb019e71b1148be33a637e39",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Ain_New_New_all.png",
+    "file": "d93a5824e9683931.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "23d2c1e719a5671bda9eda10324f3d87dae8f5b787c30d02c378cec4855ab299",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Azhor_new_New_all.png",
+    "file": "64ea479e6a5a43c6.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "3402497a1a3de5da22b85915cf26227c9f6ef35e92b5592ec3d2316edcf35358",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Caravelli_New_all.png",
+    "file": "a57ee40bcc96d30b.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "273e39389f95f551cd78496bab9d05b3a8cc12affba8c82c3e4cf7c55e5977a1",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Diamond_New_New_all.png",
+    "file": "b15f9614f4372586.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "dd152f1524d5656ab410c5115596cb3465a2de15124a40ed78ea6a771d68a3f8",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Douglas_New_all.png",
+    "file": "9d4e005e35087f17.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "642d33d2015ea6c5f8bbe6654fc1192bfb669a06e55d94db773bbcb8fb016f3e",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Equipment_New_New_all.png",
+    "file": "c8020fab040ae1c9.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "352848f1f5651d9efb3811d87c1dd6f7accef83764c3a4ee212dbc8b928d354d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_FlashLord_New_all.png",
+    "file": "5b12ccf25954478b.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "c723ad293ae9ecc1d9c7bf0fb6b7d4e28543c707400ac5adca34c8607ab26547",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Greed_New_all.png",
+    "file": "8856d031c211befd.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "fc150755d68abee7a8bbfeca1d79b4389f67e160638bcb5baa108d17aa07fc89",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Hippothoe_01_New_all.png",
+    "file": "3f646e4026795cbc.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "171e5bf6a9cbb24c54b906d73d4d2e2f3dfa13651e560bfd4ac5c475835354ee",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Hippothoe_new_New_all.png",
+    "file": "35dde5562a59ff6c.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "91349986b31e0275d0d5ae44bff6485f995e3ba999757116b527a8f219aac4eb",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Klosya_New_all.png",
+    "file": "74df02ddb003bbbc.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "a9becd123dc06e76f585eac00dfd1d4234578bd7a6975d9f784b62e06bec8da9",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Lord_01_New_all.png",
+    "file": "19efb263b7dc1888.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "6cc479f37396949dfdbbd5ccb7976914f9423d64fa20f3603063ef82e07f2881",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Lord_02_New_all.png",
+    "file": "6ec1f900ce58ad3a.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "5ae267109d0e29c1a0c9adb528a2ebb71cbd0bd83f511fcbd13662256aba2050",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Luneria_new_New_all.png",
+    "file": "8e87e09f7ba7aab0.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "8462e017175c420e8af45f6f56e1b0ba5b37835d63f02b0e2cc338c759ffccee",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Mapletendril_New_all.png",
+    "file": "61c04a0c029b0ede.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "ac16adeb70d9ecff3cdaa6efc6e08df8c9f96f003503fbd288b04d799f4a9c36",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Memory_Bundle_01_New_all.png",
+    "file": "3d79b415497338a2.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "734e8208971b3262af015e429c17f67ff9e1170ba3b39b688c19741d65126f0d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Mirena_New_all.png",
+    "file": "2fb4038b240f4cb2.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "72717a85ddeea96a2e8eccf4f5687399f9616d50ca1c8d45b40d2d9a59c1dcd4",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Najapharon_New_all.png",
+    "file": "cae74108454057d4.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "5c0104078a548e58c1880c36a6706d7453e7ded993ae31cb393bd182c73bc997",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Nauvras_New_all.png",
+    "file": "95c73b02fe6e438a.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "06273e61e1537910d090b759af088529c1007effd087aaed07f4ecb0a776c68c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_NightOwl_New_all.png",
+    "file": "76850f5ea209f0a8.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "5ab9b7cd7448b19e78ecbac6f348374fa25f245dd03a38a2162596b8db9ac97e",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Niro_New_all.png",
+    "file": "9d754cc7fbb4afe0.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "8f7b62a59e8f945faf14382efeeccbae0e9db879bc10bedb737bfadac6787bc0",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Randomartifact_all.png",
+    "file": "553957ab116b9fa7.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "0827fefc5e0f9a24c40e7c1451d1da264a25dad9228f1242bba0e7c89e06ed83",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_Valentine_New_all.png",
+    "file": "db7a3b736786fad9.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "14528e60cf4c52754f760110ad688fee073a5ecd9c55c3fa2bd9529e49c1cd1c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday0_a_all.png",
+    "file": "2892b80264f112bc.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "c1a3861d17b998118b87753ff1f50e1b090a7e349aa5a84bc891e14c52bb9a36",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday0_b_all.png",
+    "file": "63f68afd174761cd.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "3b680f6ceddd18120d8a51b4b24b1f34cceb2db72a93480b35344f80d948732e",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday0_c_all.png",
+    "file": "209ca3be5d48137c.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "68cde558c20c09f41866fb35727e1fcb5f1ea129738237b26170c75d87ccbda2",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday0_d_all.png",
+    "file": "d6db52fe7d5cbeaa.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "52cf9fe773d5e0c62be3cab36557aafc2df9a1bcd8cbc8ae754bf22cf7bfd004",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday0_e_all.png",
+    "file": "8d99a3db4946f0f4.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "10145bd2e0ce447d6f4b4c7c85f9461dc5ff0a4c8fc11ac3164dbb27db26c03d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday1_a_all.png",
+    "file": "0972b4aef370ae0a.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "77b087796f7b06c7c8655431a7285dc85adc2c65471daaf4085220fdda968bd0",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday1_b_all.png",
+    "file": "43bd07ca72a53fca.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "1c446154f7c6ca35c3fea65d0e60c58fb7f5c5bce14ffa1a2fdf93844170bc86",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday1_c_all.png",
+    "file": "6a81e3c5bf408624.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "ec0ce4feae695eebd228695bf4caacb8c54d1fe9d66301c2eb982e473f6cbe65",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday2025_01_all.png",
+    "file": "5691b569251a6d01.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "d87e29475fffd2df7ba150cd8168884f116b989c4eadc6059a7cdcf9782d33ac",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday2025_01_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday2025_02_all.png",
+    "file": "44fd0c080b2ea380.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "344855b319896daca66ae45fa43e460151940865a1be2bd8459f683a35b62aa7",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday2025_02_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday2025_03_all.png",
+    "file": "a64495f8a0e47052.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "8add98c88526d94745162ffca7c7b9ed3c5b443c25898f71bae472b2f948135d",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday2025_03_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday2025_04_all.png",
+    "file": "72f3120eb5afd835.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "3da290c51bcfb59c4764647cb89e278bb38b05b1ff37b19d2188258a2c8cd0a0",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday2025_04_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday2025_05_all.png",
+    "file": "9df22118dc7ed1bb.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "3abad10aa885458124eb32d7459fc1a1605631ae8b1141414e026635a51fc3be",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday2025_06_all.png",
+    "file": "f20636a05a7bf66d.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "71ae315ae2a573198e6865e5f2ffc44f1d04449a05d27b28732ec14917961b4e",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday2025_07_all.png",
+    "file": "fa9d31d1532521fa.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "a326198d6eaa246ba20e0694c14155ca2a591602328ac32b5a97305e47670b77",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday2_a_all.png",
+    "file": "e58f30362e716769.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "f06b48cad2e01452d1527f84562901888aec7af1d529bc6811aaa84794677694",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday2_b_all.png",
+    "file": "6672b5209c6c9701.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "2816b7f0af32dec7f10ae7d2cf65486b8c5753d8f9223a7f1169e6b285de6255",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday2_b_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday3_a_all.png",
+    "file": "c8b741d3405dd2f8.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "2770ab3ac30d31040c89289d9cbebf2dc9c616fa9231b2a9fab9152ebf297afa",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday3_a_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday3_b_all.png",
+    "file": "353890952b9930fe.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "942c2daf882af66be1fda78160f3bd671d1a46d8284bced37ced395b37d0b1a5",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday3_b_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday3_c_all.png",
+    "file": "49d5eb0c883a4b91.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "8f46589ff8b823539ce10e7b8e482a7e47a40dafef30a69719b2391015d7ccbf",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday3_c_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday3_d_all.png",
+    "file": "b704503072e102b8.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "d96cf25daaa2e2a4033da8e16070bbfb48c3cb4eb42a006923a8fdd4d4b4eca0",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday3_d_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday3_e_all.png",
+    "file": "01fbdc6cef9e1964.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "94e9fdfc6dd4529dfda53dd2cd350e4340f476a13600a0aeeb7c86333eedf711",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday3_e_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_blackfriday3_f_all.png",
+    "file": "6c54e786b6dc4047.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "7e51771518f459d9417513358ddfa1174065681f412d1012a140623a6963149a",
+    "source": "catalogue sprite: pushgift_heropack_blackfriday3_f_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Heropack_devil_New_all.png",
+    "file": "082561fee80340c2.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "8cbad1fb23ac3b2cbd7442a330c38d38fa7e1501f4b898649b05a1da4e2a63fd",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Summon_02_New_all.png",
+    "file": "c3272954333e14b8.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "b30ab324d5b89c658c8c7ec8173b3893a47bca21b79ed42a1923f387b17daa95",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Summon_04_New_all.png",
+    "file": "d4cc6b7e3ca56557.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "cd139f330f4ba38dc3f21e6376b1e7c0a64d93b5f00fc41451d25d7dea741fc4",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_Summon_1_New_all.png",
+    "file": "6299f2aeb90976ad.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "7a9ef8528230f516ca6eb30cf186646a58193eb2a413d56a4c36c406cf07b47d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_battlepack_New_New_all.png",
+    "file": "46798ac4ee79a130.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "2f0a992c9821869ef7cd685d408b27bce70e82e5aad721b7d40696a17ee5969d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_battlepack_equipment1_all.png",
+    "file": "0728a2c1b3c58e06.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "ffa4d96f567ff34d0cc42b08e216d76881965e4e17f4eddaaf02f58bba9b5eed",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_battlepack_equipment2_all.png",
+    "file": "8a5715634c590b39.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "f1bdaa6a4bbc2d944d349778cfe54c2ab86d80e674657d4b59ff4dd7e8df0c14",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_battlepack_equipment3_all.png",
+    "file": "be3202f92c1352fa.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "49406c796ec2a707989a578b5a586b489e20fd6cb5cbbe816f75401eb083ce6d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_breaking_04_all.png",
+    "file": "091f5defb5aeae9b.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "379da71f79806702c847771f84368226f1d0041245a5c691c4ecaaeff8b2de11",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_breaking_05_all.png",
+    "file": "3411e35a1961c8b2.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "f792b1f30280a2976c2f62bc9d100e3028c16d456006d9b7afebb3b2752c9a8a",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_development_bundle_1_New_all.png",
+    "file": "482934a8d1193885.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "364c888c3b5bd230199532578b766621297caf15c4825a3ee3414497f6e91dd0",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_google_1_all.png",
+    "file": "29fc832de7010268.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "60d83d724d9af41578838e2cdebd9ce735a6e28b54fba886ff2e1fa523e3c193",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_google_2_all.png",
+    "file": "0c1b5ec241f34649.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "bd33146188da34379a9dd5859f12c0f45b4609e571469a953ad9413f02fdd9e3",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2024_Christmas_Event_01_all.png",
+    "file": "d590429b705f4eb1.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "474f9e2ab5a15a206d09aad6db03cb414d5eb6fde9a8f9dd31d645c56339cd10",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2024_Christmas_Event_02_all.png",
+    "file": "2c3234c76584c33a.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "23ea41e2c9c0aeb12680bb99257e4ecff9a5e648d0c076d29e4ff55feb76e9b2",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2024_Christmas_Event_03_all.png",
+    "file": "3128278bdbd9177d.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "b08a8c11e96d6019e32335ab17ce213fc08df66b09e6dce4166264defc15700e",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2024_Christmas_Event_04_all.png",
+    "file": "211ccfee0fc3e3df.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "00604fbf0f0e6cc57b63803aebbde761dbaa7df90c0808e66ead4c70258230c2",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2024_Christmas_Event_05_all.png",
+    "file": "055b0d8871d751fc.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "54c73f0a62211a80e8798074cae5dbaba648c8ddcced6f07447bc59b1b08f4f3",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_240509_all.png",
+    "file": "3e9a09bef0571de9.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "eb371b3c86aed88383fe48d03bc45f970f9178ef7be4a33181c491c1a3ac12b2",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2ndAnniversary_Pack_01_all.png",
+    "file": "21d7f59d32c0b92f.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "64b737e6b9f956a9fbd1821b8f07f8ebe5a28342886f1134cc3f7f0af6fca171",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2ndAnniversary_Pack_02_all.png",
+    "file": "1a96517b288f4bde.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "2fedba519897681b53adf9900158f1e633b35d79c15173696ab59c542079100c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2ndAnniversary_Pack_03_all.png",
+    "file": "29171986c1ea7f95.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "8dc3ea21e0ba4415b2204a82b2c3d1bd9099d65b3b21d6e6a82e60d209405d20",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2ndAnniversary_Pack_04_all.png",
+    "file": "30c13f9ade9b9f1d.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "e820ba000c10cacab8a58b5ab7adff4ed4b9f083eab1fb9ed4496309d30973b5",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2ndAnniversary_Pack_05_all.png",
+    "file": "451560c82453714f.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "efc1a39528d2f8e33274279b9f5c66b06b3ce971c5bef1a897d652163b5899b6",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2ndAnniversary_Pack_06_all.png",
+    "file": "20af4aad55b39dab.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "fbab2cde3cacbf47a23799a58faf3fe31b272066b8c01d6988303c197c4d91a0",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_2ndAnniversary_Pack_07_all.png",
+    "file": "8abc106e27cdafbd.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "6db08f47337a3eae3b8266ee0da0496c63d49b87763ccbfc52275d8b081043d2",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_3rdAnniversary_Pack_01_all.png",
+    "file": "bb78970463123d7e.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "0a25ed45a73fdbb1505858d12899633e578fb48abf9eea4aeccb4f1a79a13dad",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_3rdAnniversary_Pack_02_all.png",
+    "file": "ed27ab24132ca701.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "70dbef04abef22694c1606fd6735ec14503a0ec4c2c1fbf313281a3955b68f4d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_3rdAnniversary_Pack_03_all.png",
+    "file": "5f357f2c16a8e9f1.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "9158a348e6db30e35af8c5117b81bce138464a2a647897148e194d31a32e70fc",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_3rdAnniversary_Pack_04_all.png",
+    "file": "22004aff95f89d0c.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "80e56716767ff3619570e31ecd3271ac8f82d9e56dc8ce1710a69a127f972c68",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_3rdAnniversary_Pack_05_all.png",
+    "file": "c23f4d3b335b62b1.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "de3be6902e345ece4e55da34bae9436669ce76144fb349aec768a3b6c5597a72",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_Ancient_Pack_01_all.png",
+    "file": "cb1772d290c98268.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "bf4e5ddb85be38458aace4f0dfbc61462760fd22dd3a2af57b2be6eb8413e298",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_Ancient_Pack_02_all.png",
+    "file": "3b8347ca7b15410a.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "19eee10b9e7dccff8ac2de849539d87fce87c5b2839fe0ae631d0701c31ef1de",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_Anniversary_Pack_01_all.png",
+    "file": "c76b7198c94b2720.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "829d790a7ce5134bb7b96ef33718cd7b71f58db55538f3046184a355e6a6570c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_Anniversary_Pack_02_all.png",
+    "file": "44673ba329b7dd85.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "ef36cc1777f2cdb7ef91f96ed1a9f256549784dd63f99b5c9e7cc3f841584fe9",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_Levelgift_01_all.png",
+    "file": "d3230f4355747035.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "d05828c4b582a931d1c5bd6c281e24a7dc190b712994db73e98f9e62292a028b",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_aiwoer_all.png",
+    "file": "205c7d82c1a2f6e1.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "1791d9f0bbaf9fc63b5aba8370f7fbd8984d99d563d73575f7a1ef9f662d9241",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_common_01_all.png",
+    "file": "5fff85134ef8d296.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "1090e750e931c3e21166eabcb63322ad1a16051a77c54639561f6583be53c3e3",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_common_04_all.png",
+    "file": "85561d463dc2c6ac.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "11fd49c3b1a9bf90b6b18c82e479410b934e4a9116d9ecee533826e1d57758da",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_common_05_all.png",
+    "file": "d744ebab9c02fad2.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "a6a05de9a55fbbcee54f6d038d0e23a92be1b8ce869c811232410ce7b3315e11",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_dice_New_all.png",
+    "file": "85050c3889972c93.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "2c00a0671976798c151f807b24d352668b6ca58f73a587915bf1e927e42476a1",
+    "source": "catalogue sprite: pushgift_pack_dice_new_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_difficulty_01_all.png",
+    "file": "7a1d18315ed74295.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "a68db6930e254e4eecedbccbc70f62d458773bc5be25e843efb672d6cdde625c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_faction_Arbiter_all.png",
+    "file": "6423bdc942b234fd.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "f12e6851b46539a8e8a53988974e677a202b1533fc6ff67abe1240180e2854ff",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_faction_chaotic_all.png",
+    "file": "91f4db58907f00ff.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "f79b86c3411c70bfd92aef5375659497facafecb55b809b774c4b3b39d597227",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_faction_lord_all.png",
+    "file": "2160f113a95aa039.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "6acec293795742c7656ea56d9759df5aaa0db5a3e2603081f8262e25d6bf0884",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_01_all.png",
+    "file": "a8bee6b52ce42979.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "a0fcf7615e825ba6e91577ad2987d096602d6cc6cdfd710ef1e4181d098f2ff7",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_02_all.png",
+    "file": "e9861aea0db3a3b5.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "8074ff27425c4d63af86b1de996f041aaf6e53595d08436078ea8c6ce4f24e96",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_03_all.png",
+    "file": "0c05e3ef0b544f4f.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "f46133e047e5f287a73a529cee4b957ae425e95eb78f66b9829dd17d7620384d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_04_all.png",
+    "file": "40e4a0bdd8c4801c.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "49a902364e99639d8d40bfd67da65a4cbeb6878e18518c418c653957bc4f06d6",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_05_all.png",
+    "file": "2434e5cedc390f87.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "16c6088a788387862d985746bdd224763717c9b8a7f25d1fe799998225e967ff",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_06_all.png",
+    "file": "721381d9c1a0f49e.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "a262a54a1efecb8b9160810eba82f0c6d7fcda73f85d4a6ba9792d5f99712277",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_11_all.png",
+    "file": "57b1d87b1eb3bdfa.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "4e864abae14259b512b6cb1e0bdefd389eda4c72d7e68b09d3c9eea50545efc6",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_14_all.png",
+    "file": "ae4b0af6c5132d19.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "6f268d2cba8b799a4cae052b265f0c385fe5a6aaf9ddb13c4655120b4f7eb497",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_15_all.png",
+    "file": "009fc498a6eadec7.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "721acc2b10ef133296d4222cfa00271a8b895fd5fe5751883bb8c8584145364c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_16_all.png",
+    "file": "698722b66c6bd204.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "218915c9a0c109576a3274d32e202edc9766c253115016848d72662e0bf46b33",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_17_all.png",
+    "file": "f822841763ba136e.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "4589f6c085b4293646c0e5e55cff85c4bcb76b44652b7be87e7fff0817aaf9b6",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_24_all.png",
+    "file": "e6a820b15a42390a.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "e453e5d836327d3599b099ad0f269d3ec810eb3c5e341472f0135465033cdf0b",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_25_all.png",
+    "file": "3bcfc9619efdfca5.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "adbb622c421eb918e744e993e5e2811b8eb0d1181acff99c22108f8b7819bcb1",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_26_all.png",
+    "file": "345e7f7fc3c216c5.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "024447540f6f2c2a8324040f7037f5c58343702a4f8723757d03ca9d284f82d6",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_27_all.png",
+    "file": "7d489db4ce96daad.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "e9162748b0b8bb54e22037fd0ce1f634ad34f311ccee95694e8edf05639c5d42",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_32_all.png",
+    "file": "6278d36be0743dc1.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "890ccdb2b3e5a66aa1a4751c624b58d0d8140c40fc1ac4a44cb74bed957f3554",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_33_all.png",
+    "file": "6ecacc731753523d.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "ecac470ab4d6a3d6104aea496e7c1af3f696fe01dd5a9555870f9972ace101f7",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_34_all.png",
+    "file": "0f485353d97475dd.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "a82d82f410cf775b8f0278612ef574fe9ee1554ea414dbc64bf68cb704e12af7",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_57_all.png",
+    "file": "4036868568489f45.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "5cd12bfaa04224838a30633c301c15cd183b276f45c2b1bfe727478d90d834c5",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_58_all.png",
+    "file": "aaac8cf27df462f0.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "2b19e5bd58a1323d63a4c57f105feca6e7716faee347dab0fb6100682e4d5b59",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_59_all.png",
+    "file": "de636159042a6360.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "265164cfad31ae1986d1466e3505a65ad33388d861c066fc27a54382b62343e3",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_60_all.png",
+    "file": "4fa759e586b325e5.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "140a99f355379df70fc8c829aec3975fb3622f8683f6e942f21333e781b7d450",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_pack_november_63_all.png",
+    "file": "9cc03ba3aeedcaea.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "acdd74badf66d817f4626f2c05dcbb640ca69e982401f935129b08dcf765feb3",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_returnpack_01_New_all.png",
+    "file": "4c78e335a2f3860f.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "10983a82ded41773f80389d65c4dd50d4ebf4aa1f3e6eec9231978e00a3b48a8",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_returnpack_02_New_all.png",
+    "file": "956095e378e15f95.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "581277d0f28124eab1309f37a2f5f29caf3157cff3d25020aabefd8936f4a892",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/Pushgift_returnpack_03_New_all.png",
+    "file": "65a294fa059dfcd2.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "06cb66e761549c92944b2c685e5ccb78bad4917226c4e49d81b754ad0d5de813",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/pushgift_lordcard_New_all.png",
+    "file": "9978375b6058bc5d.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "258be7187e38523bd38d0a929a9fa0939a707306be0d936638a762e930e9c2c7",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_01_V2_all.png",
+    "file": "9cd325781ab3e98e.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "75dd30e0ae85ab4993b8086b6ad831860c774be787c756cedd130583254fbccd",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_04_all.png",
+    "file": "01a8bb5c21a91c3a.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "f7e24a35e199eee44b1184f74b7cd703ea3d2fa08071c070b0401fafc8562ea0",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_05_all.png",
+    "file": "b65c4ada216e70b6.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "8d5e3e0c698547ff558a7fff060cf54ffbe6bcec9ad6240963832ab3d3fd544d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_06_all.png",
+    "file": "cd108646c2e43b49.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "cdc63e8232f20581aece1114380600321e4362003fc61a6dbab434fdc032d419",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_07_all.png",
+    "file": "3715d34d0365c4f5.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "a308eb6eac81550d4559ecdd572fb21db0e5e64d9785a6038b108d98f27acf49",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_08_all.png",
+    "file": "e4f15f37bb379d92.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "aaa7d58ce5fc5e742afd78010f33c8c7555bf6c9d25a83525d97d2a21a7cb2a4",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_09_all.png",
+    "file": "b370b5b14acc3a5f.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "d52498df68279ea5c02151e0da49a9e7b6e5ca7c839d2e036e08213ea8c6298a",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_10_all.png",
+    "file": "7d95fb42634e7214.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "de81877ada9be24a4e8d7173157bf5cf8c74a0cb8ab0e86d8984dfe0de0524c7",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_11_all.png",
+    "file": "b88ea6eabab16139.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "a0e88c973ad5f2292645ae3c752966a24bcaf773fc1e4d818aaee7510805382c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_13_new_all.png",
+    "file": "9ed3192caa7fdfe1.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "701623c71d90b9f8174a07cb888c3a0761d8f89cc9e68301b67e35b7e70e0b31",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_14_new_all.png",
+    "file": "e832965768085e87.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "5e536652ba3b0047111caace0a13ffa24e1e575a9302bb879b15dbdfe93179c9",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_15_all.png",
+    "file": "cf4d3f65c142d770.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "e23536a5e69e514528573841a92490aee70942078d7ad80f160980bc03371f6a",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_16_all.png",
+    "file": "cb701393f6440ca6.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "c4d204da3163c57176f1b48511b0d87a732e8b4a7c5a7ce1fefa66dbbb04a4b7",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_18_all.png",
+    "file": "ee60f9060aa8682c.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "9f1ecb6ee7f3f7f0bff71b5a736d0ce4aee928712f3664decd7486326643bb8c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_20_all.png",
+    "file": "bf68f973474b316a.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "2f9c8997c1269b6ec52bef50733afc671d99871064fe615bdff8aadd004582c1",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_21_all.png",
+    "file": "4ae76b7b7fd72c30.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "feeb15ac9ef982699a873187a4cda4224ad14a7255e5de68058fd6deaab8671c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_23_all.png",
+    "file": "b421a1bd8836a544.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "945fa5e1655d96598eda95d626af021a14f87620ae2407f5a0833ba45b7f54bd",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_24_all.png",
+    "file": "56471d3e65cb99f3.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "8df71cf1a74b4c869b6e352a37af74e797533403d72f0f6438200cb28b8a26ba",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_25_all.png",
+    "file": "6f413c57b15332da.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "71f2ad57f145361d69543121f796b45cb7b4a9b28c17d755e9132ef15752171c",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_26_all.png",
+    "file": "ef848f06fa9e04a4.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "b8e29b45ae93460c0f22e72034cb24adc14abfffa946b8c49e959126ed10e21b",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_27_all.png",
+    "file": "fe1781a938b40d42.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "34dced344df86c5f2f5dc81b8a0782490933e679458fa2f25b9ae202ac74a9fb",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_28_all.png",
+    "file": "7e69d5532ef63cd3.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "1b063752894e08e8bf31df376bd907c64ce22d98cdbbf508868c2bd2ef956035",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_29_all.png",
+    "file": "95e0c1ece39ef431.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "046860669769b13ba7726314cca3a7e0009c9b9ff4d89fb8f4ecdb9a4fead331",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_30_all.png",
+    "file": "5b465c7d6af8f2e3.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "2c9271c15eb5b29f5309d6d6e3be8ff493ac0d531bc018926773e3decc9e12e7",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_31_all.png",
+    "file": "9e33ee28ec483c59.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "ac8b0353603b77207e3cf3a38dffdb75f913912bb1f727f11e8bac9f9820baf4",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_32_V2_all.png",
+    "file": "808ccce3f4737dbe.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "5842867af4214e4bd5cc73791a5ea0f704ce6fac1d7271d4ece7296908943b90",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_33_all.png",
+    "file": "4ac5ad5c3e35eb85.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "720c9da291ac71f5d7a37f4e474fabba8f551401ba3b4ba44bc0a12c19ed084f",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_34_all.png",
+    "file": "12ad9d31be7c570d.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "427d518aee8f3decfa087fde62ba98742dcd8f0459f39ca8f00b8fed330bb46f",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_35_all.png",
+    "file": "c509200b9dbb9a11.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "c35b1f4a43fd7eee38c3bda3c689db86fe69da810baa4a76bbb67bb8ae65f243",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_36_all.png",
+    "file": "e75b910088f62a27.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "a0c5567cc52caa33f348f6147e52168cf204619b37b076dfb34e93da3f9f92f4",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_37_all.png",
+    "file": "30ad8eb4fd70f9cd.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "1147ac1328db5d29ebb5315809af5ed5a72f42409b14c5ef68763ce38ee02404",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_38_all.png",
+    "file": "998e5bc5010ca8ce.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "4ce2797a480ab5ebf4c1dac704f54ba5f0d66111654c8a3c803002a103e5b3c9",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_S_level_giftpackage_bg_39_all.png",
+    "file": "9b915aa70d95da04.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "5529bd37ea28db9631bf09d0b8c7919909ca589f6e1db1cc74ce909bd733f41b",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_bundle_pic_1_New_all.png",
+    "file": "d95397b1cdd34407.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "4f4337c479566eeff898dfacb68289e09dfca04d7ac0b832e5acaeef8ff79c44",
+    "source": "catalogue sprite: shop_bundle_pic_1_new_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_bundle_pic_2_New_all.png",
+    "file": "c8e4fdbcb8219b6d.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "99638a802cc4ed4b7d7cfeb3d35bedc2c1cc36512e25a7f0be74810a10958b1e",
+    "source": "catalogue sprite: shop_bundle_pic_2_new_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_bundle_pic_3_New_all.png",
+    "file": "768423aa7c9cd90c.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "e43faaa2bceb197e9eea05f9d6ab4156496bbfd1158aae8f336f975adbd58339",
+    "source": "catalogue sprite: shop_bundle_pic_3_new_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_chainbundle_Lord_bg_01_New_all.png",
+    "file": "3a95cd0492722519.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "2f20c08c5573bec946a5a01a200794dce7189ab300362fff0dc9c7857685200f",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_chainbundle_Lord_bg_02_New_all.png",
+    "file": "4eb048782a0fe74e.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "4f7059a93c24f8334da44e42b8a0749f039997c769e3f9c6442a7c4f250d57df",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_chainbundle_bg_01_New_all.png",
+    "file": "b0df79d95ecc8030.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "fc577b0dc02d4fea15202bf668bdbddbcf29e4eeba1bb2554c278017470ee2a9",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_chainbundle_bg_02_New_all.png",
+    "file": "cb14e61b6a43f92a.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "823ca246a29747a073073b50568987ffece0447c27323fd31b72cd545c9e89f0",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_chainbundle_bg_04_New_all.png",
+    "file": "c17d83c4b9896cff.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "fed387e7f2c92bdc438b0a86593cb61e4479282689e5883ae391552bd5f03b57",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_chainbundle_bg_05_New_all.png",
+    "file": "42fbf9559a806772.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "61e3aca0c8b71a8ea5cd14a6d33fd4e1781bd19e42ae26bb722dcdf36ad61e6f",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_growth_bg_02_no_card_New_all.png",
+    "file": "b63fa9e8a8d3a5f9.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "67f9fc16c68e435430292cc9f303ca884d76643287665b94912f590915d8d744",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_growth_bg_03_no_card_New_all.png",
+    "file": "a6ea5e40904a2254.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "71c4f86db509fea821b3d0b73a60d0a8ca407b4a2860b17e6bd0755ac66f4dcc",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_growth_bg_04_no_card_New_all.png",
+    "file": "aae890391ec14722.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "afa5b47251c060ab0cc0f225ad01ac63fceb451fbd32fc6f55e1f7bca0cd2b5d",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_growth_bg_06_no_card_all.png",
+    "file": "8eb3f68cb05ae0ab.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "bd3f79cafa2a653d0d67d4fc620189811a99ec5d733a080083e521f23fca2088",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_growth_bg_07_no_card_all.png",
+    "file": "ac718485927cfe4e.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "06a80d952fbe9577f483afe4c81ed6cf8205152ba9d76d71dcf9d4fe6e73e83e",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/pushgift_New/shop_growth_bg_08_no_card_all.png",
+    "file": "c6fcc9025604cf84.png",
+    "width": 920,
+    "height": 524,
+    "sha256": "37e67ca1811d0edea3e248ecc9e684ed1e05db46621dda0bfdf214926f8af075",
+    "source": "existing local export",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/shop_dailyvalue_gift1_all.png",
+    "file": "c0b8bee9cc719146.png",
+    "width": 240,
+    "height": 196,
+    "sha256": "a3d22d73416a80bf44d16e0e07e61f0c8a3f4a2b1f234f80f14700dc6ddd20ca",
+    "source": "catalogue sprite: shop_dailyvalue_gift1_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/shop_dailyvalue_gift2_all.png",
+    "file": "e47be9b86abdd5fc.png",
+    "width": 240,
+    "height": 196,
+    "sha256": "268cdb96fb9ae010c341a416a6eabbff389be7690366f1ca142681caf1a82d83",
+    "source": "catalogue sprite: shop_dailyvalue_gift2_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/shop_dailyvalue_gift4_all.png",
+    "file": "61a2a125577f7cb5.png",
+    "width": 240,
+    "height": 196,
+    "sha256": "70d223fc56f39bf63e885ca079e322363564653f3e69a2fa3c348adb3684092f",
+    "source": "catalogue sprite: shop_dailyvalue_gift4_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/shop_monthcard_diamond_bg_01_all.png",
+    "file": "5dbcf61610709838.png",
+    "width": 856,
+    "height": 480,
+    "sha256": "6762edea09bcb08079bf5a36ecc72a954780e26e9044de4a6a42332c3c7cccbb",
+    "source": "catalogue sprite: shop_monthcard_diamond_bg_01_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/shop_monthcard_stamina_bg_01_new_all.png",
+    "file": "bed4114a9885cd78.png",
+    "width": 856,
+    "height": 480,
+    "sha256": "033cc39865dd875b71b419e09877c1a0829384c38e4463f18221488f74c1f766",
+    "source": "catalogue sprite: shop_monthcard_stamina_bg_01_new_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/shop_monthcard_summon_bg_01_new_all.png",
+    "file": "1d5aa440e4bcf9a3.png",
+    "width": 856,
+    "height": 480,
+    "sha256": "ad9d7277fc572ffc30235e3da643bc534c50cb56b145def6316e59956f5f17be",
+    "source": "catalogue sprite: shop_monthcard_summon_bg_01_new_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/totalcard/shop_bg_combination_01_all.png",
+    "file": "78bb9faec72f020b.png",
+    "width": 244,
+    "height": 500,
+    "sha256": "3eef2c09efdb9a9021fc83c65434fe2d7539b8fb8d8cc2f3b04a1c031bd58929",
+    "source": "catalogue sprite: shop_bg_combination_01_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/totalcard/shop_bg_combination_02_all.png",
+    "file": "e0ac4422b63afd3a.png",
+    "width": 244,
+    "height": 500,
+    "sha256": "6f8f7798f23bc523ec7d265760742ef3a5e55879fc0651879c4e6e46c4fdd448",
+    "source": "catalogue sprite: shop_bg_combination_02_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/totalcard/shop_bg_combination_03_all.png",
+    "file": "c739dd73b9ab2834.png",
+    "width": 244,
+    "height": 500,
+    "sha256": "0d1b8680405e6c1e388f6588c9fb37d3addbbdfb8340d5d3679761fd46c9ded4",
+    "source": "catalogue sprite: shop_bg_combination_03_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/totalcard/shop_pic_combination_01_all.png",
+    "file": "e1f4edc500cbcd89.png",
+    "width": 228,
+    "height": 188,
+    "sha256": "04fa8b7ab2c4905fad2eaa2072427d9a9b84206f0d40b9659da5f23fe17cbf7f",
+    "source": "catalogue sprite: shop_pic_combination_01_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/totalcard/shop_pic_combination_04_all.png",
+    "file": "07c9c7614656ea23.png",
+    "width": 228,
+    "height": 188,
+    "sha256": "422b7b96c6bdb354463cdd3e6dc0ddfb6894f971e89ebdfeaca5b02f23e79841",
+    "source": "catalogue sprite: shop_pic_combination_04_all_windows.unity3d",
+    "ok": true
+  },
+  {
+    "path": "zgame/shop/totalcard/shop_pic_combination_07_all.png",
+    "file": "37464f30feab14d5.png",
+    "width": 228,
+    "height": 188,
+    "sha256": "bb8d9f5cc9a9a0e443568ca294d2ca07486246ab5e426ca0ce7e6f908d4fa42f",
+    "source": "catalogue sprite: shop_pic_combination_07_all_windows.unity3d",
+    "ok": true
+  }
+]

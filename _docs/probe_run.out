@@ -1,0 +1,26 @@
+[0/6] 网络重定向体检 ...
+    [netfix] 网络重定向 OK（13 个域名 -> 127.0.0.1，注册表 127.0.0.1:4000）
+[0.5/6] 证书信任体检 ...
+    [cert] 证书已在受信任根 (1CEBDCE1E2058CF34268A3E0415FA0CBEBE7B2A5)
+[1/6] 清理旧进程 ...
+[1.5/6] 检查神器误抽存档修复 ...
+    无需修复（artifact_count=308）
+[2/6] 启动 gsdk(443) ...
+[3/6] 启动游戏服务端 + 客户端 ...
+    配置表   : 27 张  (D:\Yx\WOR\WOR_Offline\server\cfg469.json)
+    主线     : 11 章 152 关  (1001001 .. 1011015)
+    商店     : 在售 122 件
+    存档     : D:\Yx\WOR\saves\save.json  (已存在，会接着玩)
+    新手流程 : 老档，跳过重复教程
+[4/6] 等待客户端握手 (op=10101) ...
+    10101: True
+    附着 pid=13368
+    Lua 补丁已注入
+    修复开场标题排版... timeout(title=missing ; subtitle=missing)
+    注入作者署名... off(WOR_AUTHOR_MARK!=1)
+    普通商城显示兼容实验... off(WOR_DWARF_SHOP_PATCH=0)
+    注入召唤卡池补丁... off(默认，卡池走服务端活动链路)
+    调整新手召唤页签... timeout(state=wait;reason=pool-missing)
+    注入免付费进本补丁... off(WOR_FREE_ENTRY=0)
+    注入装备特效关闭... off(WOR_EQUIP_FX=0)
+    注入永固晶核选择修复... ok(t+0.0s) patched=IsEquipCanUseGem

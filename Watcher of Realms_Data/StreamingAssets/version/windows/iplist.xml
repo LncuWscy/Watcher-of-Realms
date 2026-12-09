@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root enable="0" loginip1="127.0.0.1" loginip2="127.0.0.1" loginip3="127.0.0.1" loginip4="127.0.0.1" agaip1="127.0.0.1" agaip2="127.0.0.1">
+	<report reportip="127.0.0.1" ip1="127.0.0.1" ip2="127.0.0.1"/>
+</root>

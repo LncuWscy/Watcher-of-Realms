@@ -1,0 +1,64 @@
+[0/6] 网络重定向体检 ...
+    [netfix] !! 客户端没有指向本机，正在修复 ...
+             reg   Last_Login_Success_IP_h300546025 = '18.182.190.201'（应为 127.0.0.1）
+             * reg Last_Login_Success_IP_h300546025 '18.182.190.201'->127.0.0.1
+    [netfix] 修复后：OK
+[0.5/6] 证书信任体检 ...
+    [cert] 证书已在受信任根 (1CEBDCE1E2058CF34268A3E0415FA0CBEBE7B2A5)
+[1/6] 清理旧进程 ...
+[1.5/6] 检查神器误抽存档修复 ...
+    无需修复（artifact_count=308）
+[2/6] 启动 gsdk(443) ...
+[3/6] 启动游戏服务端 + 客户端 ...
+    配置表   : 27 张  (D:\Yx\WOR\WOR_Offline\server\cfg469.json)
+    主线     : 11 章 152 关  (1001001 .. 1011015)
+    商店     : 在售 122 件
+    存档     : D:\Yx\WOR\saves\save.json  (已存在，会接着玩)
+    新手流程 : 老档，跳过重复教程
+[4/6] 等待客户端握手 (op=10101) ...
+    10101: True
+    附着 pid=25452
+    Lua 补丁已注入
+    修复开场标题排版... timeout(title=missing ; subtitle=missing)
+    注入作者署名... off(WOR_AUTHOR_MARK!=1)
+    普通商城显示兼容实验... off(WOR_DWARF_SHOP_PATCH=0)
+    注入召唤卡池补丁... off(默认，卡池走服务端活动链路)
+    调整新手召唤页签... timeout(state=wait;reason=pool-missing)
+    注入免付费进本补丁... off(WOR_FREE_ENTRY=0)
+    注入装备特效关闭... off(WOR_EQUIP_FX=0)
+    注入永固晶核选择修复... ok(t+0.0s) patched=IsEquipCanUseGem
+    注入神器强化免费... off(WOR_FREE_ARTIFACT=0)
+    修复熔火岩板快捷分解筛选... ok(t+0.0s) patched=kind2-destroyable-levels
+    开放英雄遣散... ok(t+0.0s) patched=hero-dismiss-open
+[5/6] 运行中。等 CG 播完即可进主城（约 30-40s）。
+    150 秒后自动退出
+    t=  5s 请求=95
+    t= 10s 请求=96
+    t= 15s 请求=97
+    t= 20s 请求=98
+    t= 25s 请求=99
+    t= 30s 请求=101
+    t= 35s 请求=102
+    t= 40s 请求=103
+    t= 45s 请求=105
+    t= 50s 请求=107
+    t= 55s 请求=109
+    t= 60s 请求=110
+    t= 65s 请求=112
+    t= 70s 请求=114
+    t= 75s 请求=116
+    t= 80s 请求=119
+    t= 85s 请求=122
+    t= 90s 请求=123
+    t= 95s 请求=126
+    t=100s 请求=128
+    t=105s 请求=131
+    t=110s 请求=132
+    t=115s 请求=133
+    t=125s 请求=134
+    t=130s 请求=135
+    t=135s 请求=136
+    t=140s 请求=137
+    t=145s 请求=138
+    退出前截图: _docs/shots/w_pw_play_end.png
+已退出。

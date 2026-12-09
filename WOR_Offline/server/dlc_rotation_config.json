@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "period_days": 4,
+  "reset_hour_china": 5,
+  "maps": {
+    "1001": [
+      {"story_event": 20100601, "shop_event": 308004},
+      {"story_event": 20100602, "shop_event": 308005},
+      {"story_event": 20100603, "shop_event": 308006},
+      {"story_event": 20100604, "shop_event": 308007},
+      {"story_event": 20100605, "shop_event": 308008},
+      {"story_event": 20100606, "shop_event": 308009},
+      {"story_event": 20100607, "shop_event": 308010},
+      {"story_event": 20100608},
+      {"story_event": 20100609},
+      {"story_event": 20100610},
+      {"story_event": 20100611}
+    ]
+  }
+}

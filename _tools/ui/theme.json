@@ -1,0 +1,14 @@
+{
+  "background": "#282329",
+  "bar": "#19161A",
+  "surface": "#36272C",
+  "surfaceHover": "#4B3037",
+  "border": "#69434B",
+  "text": "#FFF1E6",
+  "muted": "#C5ABA9",
+  "accent": "#FFBC79",
+  "accentHover": "#FFCC9D",
+  "gold": "#FFBC79",
+  "red": "#FFA991",
+  "amber": "#FFBC79"
+}

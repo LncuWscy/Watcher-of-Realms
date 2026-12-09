@@ -1,0 +1,29 @@
+{
+  "mode": "screenshot_preview",
+  "enabled": true,
+  "started_at": 1796535422,
+  "baseline_pool_ids": [
+    2,
+    30,
+    40001,
+    29196,
+    29200,
+    39200,
+    49081,
+    20109,
+    40007
+  ],
+  "baseline_rotation_ids": [
+    20109,
+    40007
+  ],
+  "baseline_events_sha256": "3da377d64a2059c5e2842e2507b3d1dc8f4ab99d27e742f20caf8d32b6cac790",
+  "pool_ids": [
+    2,
+    30,
+    40001,
+    49881,
+    99001
+  ],
+  "note": "Disable this sidecar to restore unchanged normal schedules; never restore the old save."
+}

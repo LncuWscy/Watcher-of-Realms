@@ -1,0 +1,424 @@
+{
+ "2439": [
+  {
+   "name": "",
+   "name_idx": null,
+   "desc": "攻击对范围内最多<color=\"#4A9DF2\">{skm2}</color>个敌人各造成<color=\"#4A9DF2\">{skm1}%</color>的伤害。若范围内只有<color=\"#4A9DF2\">1</color>个敌人，则对其造成<color=\"#4A9DF2\">2</color>次<color=\"#4A9DF2\">{skm3}%</color>的伤害。",
+   "desc_idx": 44461
+  },
+  {
+   "name": "谢幕追偿",
+   "name_idx": 44462,
+   "desc": "开启后，<color=\"#4A9DF2\">追击伤害</color>提升<color=\"#4A9DF2\">{skm4}%</color>，<color=\"#4A9DF2\">对空伤害</color>提升<color=\"#4A9DF2\">{skm5}%</color>，持续<color=\"#4A9DF2\">{skm6}</color>秒，每有<color=\"#4A9DF2\">1</color>层<color=\"#28d37c\">[23801]</color>，持续时间额外延长<color=\"#4A9DF2\">{skm7}</color>秒。对范围内最多<color=\"#4A9DF2\">{skm2}</color>个敌人各造成<color=\"#4A9DF2\">{skm1}%</color>的<color=\"#4A9DF2\">追击伤害</color>并对其附加<color=\"#fd4540\">[323800,param11]</color>。随后开始消耗所有<color=\"#28d37c\">[23801]</color>，每消耗<color=\"#4A9DF2\">1</color>层就会额外对每个目标造成<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">{skm3}%</color>的<color=\"#4A9DF2\">追击伤害</color>，攻击期间无法再获得<color=\"#28d37c\">[23801]</color>。",
+   "desc_idx": 44463,
+   "extra": [
+    {
+     "idx": 44464,
+     "text": "伤害+{sk1}%，额外伤害+{sk2}%"
+    }
+   ]
+  },
+  {
+   "name": "暗幕合奏",
+   "name_idx": 44465,
+   "desc": "触发<color=\"#28d37c\">[23802]</color>时，获得<color=\"#4A9DF2\">{skm2}%</color>攻击力提升，持续<color=\"#4A9DF2\">{skm3}</color>秒，可叠加<color=\"#4A9DF2\">{skm4}</color>层。每次对携带<color=\"#fd4540\">[323800]</color>的目标造成伤害时，减少<color=\"#28d37c\">[23802]</color>当前冷却时间<color=\"#4A9DF2\">{skm1}</color>秒。场上有<color=\"#4A9DF2\">追击技能</color>触发时，减少<color=\"#28d37c\">[23802]</color>当前冷却时间<color=\"#4A9DF2\">{skm5}</color>秒，每<color=\"#4A9DF2\">{skm6}</color>秒最多触发<color=\"#4A9DF2\">1</color>次。",
+   "desc_idx": 44466,
+   "extra": [
+    {
+     "idx": 44467,
+     "text": "减少冷却+{sk1}秒"
+    }
+   ]
+  },
+  {
+   "name": "无声剖解",
+   "name_idx": 44468,
+   "desc": "<color=\"#28d37c\">[23802]</color>和终结技会对伤害的目标附加<color=\"#fd4540\">[200051,param11]</color>，自身对携带<color=\"#fd4540\">[323800]</color>的目标造成所有伤害额外无视其<color=\"#4A9DF2\">{skm1}%</color>的防御。",
+   "desc_idx": 44469,
+   "extra": [
+    {
+     "idx": 44470,
+     "text": "<color=\"#28d37c\">[23802]</color>和终结技会对伤害的目标附加<color=\"#fd4540\">[200053,param11]</color>，自身对携带<color=\"#fd4540\">[323800]</color>的目标造成所有伤害额外无视其<color=\"#4A9DF2\">{skm1}%</color>的防御。"
+    },
+    {
+     "idx": 44471,
+     "text": "每<color=\"#4A9DF2\">{skm1}</color>秒获得<color=\"#4A9DF2\">1</color>层<color=\"#28d37c\">[23801]</color>。每<color=\"#4A9DF2\">{skm2}</color>秒，触发1次<color=\"#28d37c\">[23802]</color>。场上友方每触发<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">追击技能</color>，或有敌人被附加或刷新<color=\"#fd4540\">[323800]</color>时，自身获得<color=\"#4A9DF2\">1</color>层<color=\"#28d37c\">[23801]</color>。"
+    },
+    {
+     "idx": 44472,
+     "text": "<color=\"#4A9DF2\">暗幕合奏</color>提供的攻击力加成提高至<color=\"#4A9DF2\">{skm1}%</color>，持续时间延长至<color=\"#4A9DF2\">{skm2}</color>秒。"
+    },
+    {
+     "idx": 44473,
+     "text": "释放终结技时，先获得<color=\"#4A9DF2\">{skm1}</color>层<color=\"#28d37c\">[23801]</color>。"
+    },
+    {
+     "idx": 44474,
+     "text": "释放终结技时，每有<color=\"#4A9DF2\">1</color>层<color=\"#28d37c\">[23801]</color>，终结技伤害提升<color=\"#4A9DF2\">{skm1}%</color>。"
+    },
+    {
+     "idx": 44475,
+     "text": "<color=\"#28d37c\">[24391,1]</color>：对范围内最多<color=\"#4A9DF2\">{skm1}</color>个目标造成<color=\"#4A9DF2\">{skm2}%</color>的<color=\"#4A9DF2\">范围伤害</color>。\n<color=\"#28d37c\">[24392,1]</color>：对范围内最多<color=\"#4A9DF2\">{skm3}</color>个目标造成<color=\"#4A9DF2\">{skm4}%</color>的伤害。"
+    }
+   ]
+  },
+  {
+   "name": "黑翼围杀",
+   "name_idx": 44476,
+   "desc": "若场上存在携带<color=\"#fd4540\">[323800]</color>的敌人，使用<color=\"#28d37c\">[24392,1]</color><color=\"#4A9DF2\">追击</color>场上最多<color=\"#4A9DF2\">{skm1}</color>个携带<color=\"#fd4540\">[323800]</color>的目标，造成<color=\"#4A9DF2\">{skm2}%</color>的无视<color=\"#4A9DF2\">{skm3}%</color>防御的伤害并附加<color=\"#fd4540\">[200104,param9]</color>。\n<color=\"#28d37c\">[322170]</color>施放时：以上效果连续发动<color=\"#4A9DF2\">2</color>次，第<color=\"#4A9DF2\">2</color>次<color=\"#28d37c\">[24392,1]</color>命中时改为附加<color=\"#fd4540\">[200104,param8]</color>并延长目标<color=\"#fd4540\">[323800]</color>的持续时间<color=\"#4A9DF2\">{skm4}</color>秒。",
+   "desc_idx": 44477
+  },
+  {
+   "name": "二重猎刑",
+   "name_idx": 44478,
+   "desc": "使用<color=\"#28d37c\">[24391,1]</color>对普攻范围内的最多<color=\"#4A9DF2\">{skm1}</color>名敌人造成<color=\"#4A9DF2\">{skm2}%</color>的<color=\"#4A9DF2\">范围伤害</color>并附加<color=\"#fd4540\">[323800,param3]</color>，然后在<color=\"#4A9DF2\">{skm3}</color>秒内提升自身造成的伤害<color=\"#4A9DF2\">{skm4}%</color>。立即不消耗怒气施放一次额外的未蓄力的<color=\"#4A9DF2\">黑翼围杀</color>（这种方式施放时不判定为终结技）。上阵时立即处于可用状态。",
+   "desc_idx": 44479,
+   "extra": [
+    {
+     "idx": 44480,
+     "text": "追猎本能"
+    },
+    {
+     "idx": 44481,
+     "text": "场上有敌人被附加或刷新<color=\"#fd4540\">[323800]</color>时，英雄自身回复<color=\"#4A9DF2\">{skm1}%</color>怒气。每<color=\"#4A9DF2\">{skm2}</color>秒最多触发一次。"
+    },
+    {
+     "idx": 44482,
+     "text": "附近存在敌人时使用<color=\"#28d37c\">[24391,1]</color>进行普攻，否则使用<color=\"#28d37c\">[24392,1]</color>。<color=\"#4A9DF2\">追击</color>后提升自身的追击伤害<color=\"#4A9DF2\">{skm1}%</color>，持续<color=\"#4A9DF2\">{skm2}</color>秒，这个效果最多叠加<color=\"#4A9DF2\">{skm3}</color>层。"
+    },
+    {
+     "idx": 44483,
+     "text": "天赋的追击增伤效果最大层数<color=\"#4A9DF2\">+1</color>。自己对携带减益状态的敌人造成额外<color=\"#4A9DF2\">{skm1}%</color>伤害。"
+    },
+    {
+     "idx": 44484,
+     "text": "<color=\"#4A9DF2\">黑翼围杀</color>命中目标后可弹射到目标附近的另一名敌人，造成原始<color=\"#4A9DF2\">{skm1}%</color>的伤害。"
+    },
+    {
+     "idx": 44485,
+     "text": "<color=\"#4A9DF2\">黑翼围杀</color>施放后<color=\"#4A9DF2\">{skm1}</color>秒内或<color=\"#28d37c\">[322170]</color>施放后<color=\"#4A9DF2\">{skm2}</color>秒内，使用任意武器攻击时同时拥有<color=\"#28d37c\">[24391,1]</color>和<color=\"#28d37c\">[24392,1]</color>的所有特性。"
+    },
+    {
+     "idx": 44486,
+     "text": "对范围内<color=\"#4A9DF2\">{skm1}</color>名敌人造成<color=\"#4A9DF2\">{skm2}%</color>物理伤害。"
+    },
+    {
+     "idx": 44487,
+     "text": "怒骨连斩"
+    },
+    {
+     "idx": 44488,
+     "text": "对范围内随机<color=\"#4A9DF2\">{skm1}</color>名敌人连续进行<color=\"#4A9DF2\">{skm2}</color>次斩击，每次攻击造成<color=\"#4A9DF2\">{skm3}%</color>的伤害。"
+    },
+    {
+     "idx": 44489,
+     "text": "当头一击"
+    },
+    {
+     "idx": 44490,
+     "text": "普通攻击造成伤害时，有<color=\"#4A9DF2\">{skm1}%</color>概率对敌人附加<color=\"#fd4540\">[200046,param1]</color>。"
+    }
+   ]
+  },
+  {
+   "name": "1（测试文本）",
+   "name_idx": 44491,
+   "desc": "普通攻击造成伤害时，有<color=\"#4A9DF2\">{skm1}%</color>概率对敌人附加<color=\"#fd4540\">[200046,param1]</color>及<color=\"#fd4540\">[200022,param2]</color>。",
+   "desc_idx": 44492,
+   "extra": [
+    {
+     "idx": 44493,
+     "text": "受到足以使自身被击败的伤害时，使自身获得<color=\"#28d37c\">[320250,param1]</color>。每次上阵最多触发<color=\"#4A9DF2\">{skm1}</color>次。"
+    },
+    {
+     "idx": 44494,
+     "text": "天赋3（测试文本）"
+    },
+    {
+     "idx": 44495,
+     "text": "对范围内随机<color=\"#4A9DF2\">{skm1}</color>名敌人连续进行<color=\"#4A9DF2\">{skm2}</color>次斩击，每次攻击造成<color=\"#4A9DF2\">{skm3}%</color>的伤害并附加<color=\"#fd4540\">[200022,param3]</color>，并对其周围最多<color=\"#4A9DF2\">5</color>名敌人造成<color=\"#4A9DF2\">{skm4}%</color>的溅射伤害。"
+    },
+    {
+     "idx": 44496,
+     "text": "当头一盾"
+    },
+    {
+     "idx": 44497,
+     "text": "普通攻击造成伤害时，有<color=\"#4A9DF2\">{skm1}%</color>概率使下一次普通攻击造成<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">{skm2}%</color>的伤害，并对敌人附加<color=\"#fd4540\">[200110,param5]</color>及<color=\"#fd4540\">[200022,param6]</color>。"
+    }
+   ]
+  },
+  {
+   "name": "骨鼓擂阵",
+   "name_idx": 44498,
+   "desc": "怒气回复效果+{sk1}%",
+   "desc_idx": 44499,
+   "extra": [
+    {
+     "idx": 44500,
+     "text": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100087]</color>。"
+    },
+    {
+     "idx": 44501,
+     "text": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100088]</color>。"
+    },
+    {
+     "idx": 44502,
+     "text": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100089]</color>。"
+    },
+    {
+     "idx": 44503,
+     "text": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100090]</color>。"
+    },
+    {
+     "idx": 44504,
+     "text": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100091]</color>。"
+    },
+    {
+     "idx": 44505,
+     "text": "受到足以使自身被击败的伤害时，使自身获得<color=\"#28d37c\">[320250,param1]</color>。每次上阵最多触发<color=\"#4A9DF2\">{skm1}</color>次。每次造成伤害、受到伤害时，叠加<color=\"#4A9DF2\">{skm2}%</color>伤害增加，上限<color=\"#4A9DF2\">{skm3}%</color>。每秒最多触发<color=\"#4A9DF2\">1</color>次。"
+    },
+    {
+     "idx": 44506,
+     "text": "终结技释放后，使自身及周围2格范围内的友方英雄获得<color=\"#28d37c\">[100118,param1]</color>和<color=\"#28d37c\">[100121,param1]</color>。"
+    },
+    {
+     "idx": 44507,
+     "text": "<color=\"#4A9DF2\">骨鼓擂阵</color>影响范围提升至周围<color=\"#4A9DF2\">2</color>格。"
+    },
+    {
+     "idx": 44508,
+     "text": "<color=\"#4A9DF2\">当头一盾</color>触发时，额外回复自身<color=\"#4A9DF2\">5%</color>怒气。"
+    },
+    {
+     "idx": 44509,
+     "text": "阵营小队成员基础属性提升<color=\"#4A9DF2\">{skm1}%</color>。\n阵营小队成员每次触发<color=\"#4A9DF2\">追击技能</color>时，提升所有小队成员<color=\"#4A9DF2\">{skm4}%</color>的<color=\"#4A9DF2\">追击伤害</color>，持续<color=\"#4A9DF2\">{skm5}</color>秒，最多叠加<color=\"#4A9DF2\">{skm6}</color>次。\n领主终结技持续期间，阵营小队成员释放<color=\"#4A9DF2\">追击技能</color>会减少对应技能<color=\"#4A9DF2\">{skm7}%</color>的冷却时间，如果是终结技则会回复<color=\"#4A9DF2\">{skm2}%</color>怒气。每个技能每<color=\"#4A9DF2\">{skm3}</color>秒最多触发<color=\"#4A9DF2\">1</color>次。"
+    }
+   ]
+  }
+ ],
+ "2377": [
+  {
+   "name": "龙炎枪",
+   "name_idx": 44546,
+   "desc": "对目标及周围1圈范围内最多5名敌人造成1次{30,num}%的范围物理伤害，并施加{31,num}%减速，持续5秒。",
+   "desc_idx": 44547,
+   "extra": [
+    {
+     "idx": 44548,
+     "text": "强化火矛（测试文本）"
+    },
+    {
+     "idx": 44549,
+     "text": "对攻击范围内最多{29,num}名敌人造成1次{30,num}%的范围物理伤害，并施加{31,num}%减速及{32,num}%防御降低，持续5秒。（测试文本）"
+    },
+    {
+     "idx": 44550,
+     "text": "每秒造成3%最大生命值的持续性魔法伤害，可以驱散"
+    },
+    {
+     "idx": 44551,
+     "text": "在试炼玩法中，每个关卡只能从指定的英雄中选择上阵，英雄战斗力会被平衡至满级满进阶，不计算装备、神器、万神殿、羁绊技和技能等级带来的提升，多多尝试不同的阵容组合，通关关卡。"
+    }
+   ]
+  }
+ ],
+ "2380": [
+  {
+   "name": "",
+   "name_idx": null,
+   "desc": "对范围内<color=\"#4A9DF2\">{skm1}</color>名敌人造成<color=\"#4A9DF2\">{skm2}%</color>物理伤害。",
+   "desc_idx": 44486,
+   "extra": [
+    {
+     "idx": 44487,
+     "text": "怒骨连斩"
+    },
+    {
+     "idx": 44488,
+     "text": "对范围内随机<color=\"#4A9DF2\">{skm1}</color>名敌人连续进行<color=\"#4A9DF2\">{skm2}</color>次斩击，每次攻击造成<color=\"#4A9DF2\">{skm3}%</color>的伤害。"
+    },
+    {
+     "idx": 44489,
+     "text": "当头一击"
+    },
+    {
+     "idx": 44490,
+     "text": "普通攻击造成伤害时，有<color=\"#4A9DF2\">{skm1}%</color>概率对敌人附加<color=\"#fd4540\">[200046,param1]</color>。"
+    }
+   ]
+  },
+  {
+   "name": "1（测试文本）",
+   "name_idx": 44491,
+   "desc": "普通攻击造成伤害时，有<color=\"#4A9DF2\">{skm1}%</color>概率对敌人附加<color=\"#fd4540\">[200046,param1]</color>及<color=\"#fd4540\">[200022,param2]</color>。",
+   "desc_idx": 44492,
+   "extra": [
+    {
+     "idx": 44493,
+     "text": "受到足以使自身被击败的伤害时，使自身获得<color=\"#28d37c\">[320250,param1]</color>。每次上阵最多触发<color=\"#4A9DF2\">{skm1}</color>次。"
+    },
+    {
+     "idx": 44494,
+     "text": "天赋3（测试文本）"
+    },
+    {
+     "idx": 44495,
+     "text": "对范围内随机<color=\"#4A9DF2\">{skm1}</color>名敌人连续进行<color=\"#4A9DF2\">{skm2}</color>次斩击，每次攻击造成<color=\"#4A9DF2\">{skm3}%</color>的伤害并附加<color=\"#fd4540\">[200022,param3]</color>，并对其周围最多<color=\"#4A9DF2\">5</color>名敌人造成<color=\"#4A9DF2\">{skm4}%</color>的溅射伤害。"
+    },
+    {
+     "idx": 44496,
+     "text": "当头一盾"
+    },
+    {
+     "idx": 44497,
+     "text": "普通攻击造成伤害时，有<color=\"#4A9DF2\">{skm1}%</color>概率使下一次普通攻击造成<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">{skm2}%</color>的伤害，并对敌人附加<color=\"#fd4540\">[200110,param5]</color>及<color=\"#fd4540\">[200022,param6]</color>。"
+    }
+   ]
+  },
+  {
+   "name": "骨鼓擂阵",
+   "name_idx": 44498,
+   "desc": "怒气回复效果+{sk1}%",
+   "desc_idx": 44499,
+   "extra": [
+    {
+     "idx": 44500,
+     "text": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100087]</color>。"
+    },
+    {
+     "idx": 44501,
+     "text": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100088]</color>。"
+    },
+    {
+     "idx": 44502,
+     "text": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100089]</color>。"
+    },
+    {
+     "idx": 44503,
+     "text": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100090]</color>。"
+    },
+    {
+     "idx": 44504,
+     "text": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100091]</color>。"
+    },
+    {
+     "idx": 44505,
+     "text": "受到足以使自身被击败的伤害时，使自身获得<color=\"#28d37c\">[320250,param1]</color>。每次上阵最多触发<color=\"#4A9DF2\">{skm1}</color>次。每次造成伤害、受到伤害时，叠加<color=\"#4A9DF2\">{skm2}%</color>伤害增加，上限<color=\"#4A9DF2\">{skm3}%</color>。每秒最多触发<color=\"#4A9DF2\">1</color>次。"
+    },
+    {
+     "idx": 44506,
+     "text": "终结技释放后，使自身及周围2格范围内的友方英雄获得<color=\"#28d37c\">[100118,param1]</color>和<color=\"#28d37c\">[100121,param1]</color>。"
+    },
+    {
+     "idx": 44507,
+     "text": "<color=\"#4A9DF2\">骨鼓擂阵</color>影响范围提升至周围<color=\"#4A9DF2\">2</color>格。"
+    },
+    {
+     "idx": 44508,
+     "text": "<color=\"#4A9DF2\">当头一盾</color>触发时，额外回复自身<color=\"#4A9DF2\">5%</color>怒气。"
+    },
+    {
+     "idx": 44509,
+     "text": "阵营小队成员基础属性提升<color=\"#4A9DF2\">{skm1}%</color>。\n阵营小队成员每次触发<color=\"#4A9DF2\">追击技能</color>时，提升所有小队成员<color=\"#4A9DF2\">{skm4}%</color>的<color=\"#4A9DF2\">追击伤害</color>，持续<color=\"#4A9DF2\">{skm5}</color>秒，最多叠加<color=\"#4A9DF2\">{skm6}</color>次。\n领主终结技持续期间，阵营小队成员释放<color=\"#4A9DF2\">追击技能</color>会减少对应技能<color=\"#4A9DF2\">{skm7}%</color>的冷却时间，如果是终结技则会回复<color=\"#4A9DF2\">{skm2}%</color>怒气。每个技能每<color=\"#4A9DF2\">{skm3}</color>秒最多触发<color=\"#4A9DF2\">1</color>次。"
+    }
+   ]
+  }
+ ],
+ "2422": [
+  {
+   "name": "",
+   "name_idx": null,
+   "desc": "对范围内<color=\"#4A9DF2\">1</color>名敌人造成<color=\"#4A9DF2\">{skm1}%</color>的伤害。",
+   "desc_idx": 44579
+  },
+  {
+   "name": "龙焰觉醒",
+   "name_idx": 44580,
+   "desc": "进入强化状态：伤害提升<color=\"#4A9DF2\">{skm1}%</color>，普通攻击范围扩大且改为对攻击范围内最多<color=\"#4A9DF2\">{skm4}</color>个目标造成<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">{skm3}%</color>的范围伤害，并附加<color=\"#fd4540\">[200034,param2]</color>及<color=\"#fd4540\">[200051,param2]</color>。强化状态持续<color=\"#4A9DF2\">{skm2}</color>秒。",
+   "desc_idx": 44581
+  },
+  {
+   "name": "灾炎余烬",
+   "name_idx": 44582,
+   "desc": "终结技期间，每次普通攻击会对攻击范围内随机敌人造成<color=\"#4A9DF2\">{skm1}</color>次<color=\"#4A9DF2\">{skm2}%</color>的伤害。",
+   "desc_idx": 44583,
+   "extra": [
+    {
+     "idx": 44584,
+     "text": "普通攻击时，有<color=\"#4A9DF2\">{skm1}%</color>概率对目标敌人投掷一根<color=\"#28d37c\">[323581]</color>。"
+    },
+    {
+     "idx": 44585,
+     "text": "普通攻击时，有<color=\"#4A9DF2\">{skm1}%</color>概率对目标敌人投掷一根<color=\"#28d37c\">[323581]</color>。当攻击范围内只有<color=\"#4A9DF2\">1</color>名敌人时，普通攻击、<color=\"#28d37c\">[323581]</color>及终结技攻击造成的的伤害倍率提升<color=\"#4A9DF2\">{skm2}%</color>。"
+    },
+    {
+     "idx": 44586,
+     "text": "当攻击范围内只有<color=\"#4A9DF2\">1</color>名敌人时，普通攻击、<color=\"#28d37c\">[323581]</color>及终结技攻击的伤害倍率提升<color=\"#4A9DF2\">{skm1}%</color>。"
+    },
+    {
+     "idx": 44587,
+     "text": "<color=\"#28d37c\">[323581]</color>及终结技攻击造成击杀时，回复自身<color=\"#4A9DF2\">{skm1}%</color>怒气。"
+    },
+    {
+     "idx": 44588,
+     "text": "终结技持续时间增加<color=\"#4A9DF2\">{skm1}</color>秒。"
+    }
+   ]
+  },
+  {
+   "name": "鹰眼狙杀",
+   "name_idx": 44589,
+   "desc": "开启后，对攻击范围内<color=\"#4A9DF2\">{skm1}</color>个目标附加<color=\"#fd4540\">[323800,param2]</color>，之后持续期间无视<color=\"#4A9DF2\">{skm2}%</color>防御，普攻改为对攻击范围<color=\"#4A9DF2\">{skm3}</color>个目标造成<color=\"#4A9DF2\">{skm4}%</color>的伤害。天赋追击会额外发射<color=\"#4A9DF2\">{skm5}</color>枚箭，每箭造成<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">{skm6}%</color>的伤害并附加<color=\"#fd4540\">[200022,param16]</color>。",
+   "desc_idx": 44590
+  },
+  {
+   "name": "致命破绽",
+   "name_idx": 44591,
+   "desc": "目标身上每有<color=\"#4A9DF2\">{skm1}</color>个减益效果，对其造成伤害增加<color=\"#4A9DF2\">{skm2}%</color>，最多叠加<color=\"#4A9DF2\">{skm3}</color>次。",
+   "desc_idx": 44592
+  },
+  {
+   "name": "叠加上限+{sk1}",
+   "name_idx": 44593,
+   "desc": "对场上被附加<color=\"#fd4540\">[323800]</color>的最多<color=\"#4A9DF2\">{skm1}</color>个目标进行1次无视距离的追击造成<color=\"#4A9DF2\">{skm2}%</color>的伤害，<color=\"#4A9DF2\">{skm3}</color>秒冷却。场上其他友方触发追击，则减少<color=\"#4A9DF2\">{skm4}</color>秒自身追击的冷却时间。",
+   "desc_idx": 44594,
+   "extra": [
+    {
+     "idx": 44595,
+     "text": "对场上被附加<color=\"#fd4540\">[323800]</color>的最多<color=\"#4A9DF2\">{skm1}</color>个目标进行1次无视距离的追击造成<color=\"#4A9DF2\">{skm2}%</color>的伤害并附加<color=\"#fd4540\">[200047,param15]</color>，<color=\"#4A9DF2\">{skm3}</color>秒冷却。场上其他友方触发追击，则减少<color=\"#4A9DF2\">{skm4}</color>秒自身追击的冷却时间。"
+    },
+    {
+     "idx": 44596,
+     "text": "追击箭命中的目标受到自身的伤害增加<color=\"#4A9DF2\">{skm1}%</color>，持续<color=\"#4A9DF2\">{skm2}</color>秒，最多叠加<color=\"#4A9DF2\">{skm3}</color>次"
+    },
+    {
+     "idx": 44597,
+     "text": "天赋追击每触发<color=\"#4A9DF2\">{skm1}</color>次，下次追击改为连续发射<color=\"#4A9DF2\">{skm2}</color>次"
+    },
+    {
+     "idx": 44598,
+     "text": "终结技持续期间的普攻目标数量增加<color=\"#4A9DF2\">{skm1}</color>"
+    }
+   ]
+  },
+  {
+   "name": "掠夺斩击",
+   "name_idx": 44599,
+   "desc": "对全体目标造成物理伤害。",
+   "desc_idx": 44600
+  },
+  {
+   "name": "猎强双斩",
+   "name_idx": 44601,
+   "desc": "对最大生命值最高的英雄，造成两段高额伤害。",
+   "desc_idx": 44602
+  },
+  {
+   "name": "嗜血斩杀",
+   "name_idx": 44603,
+   "desc": "蓄力后对所有单位造成一次物理伤害；蓄力过程中，击杀召唤的蜥蜴人士兵，可打断技能释放。",
+   "desc_idx": 44604
+  }
+ ]
+}

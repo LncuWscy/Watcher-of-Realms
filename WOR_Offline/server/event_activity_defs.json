@@ -1,0 +1,484 @@
+{
+  "CmdActOnlineReward_Status": [
+    {
+      "name": "vRewardIndex",
+      "tag": 0,
+      "tc": "vec:8"
+    },
+    {
+      "name": "iOnlineTotalTime",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iBeginTime",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "iGroupId",
+      "tag": 3,
+      "tc": "8"
+    }
+  ],
+  "ActClientIntegralRewardvRewardConfig": [
+    {
+      "name": "iProgressNum",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iProgressReward",
+      "tag": 1,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "CmdIDNum": [
+    {
+      "name": "iID",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iNum",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iParam",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "ActClientCfgIntegralReward": [
+    {
+      "name": "vConfig",
+      "tag": 0,
+      "tc": "map:8,T:ActClientIntegralRewardvConfig"
+    }
+  ],
+  "ActClientIntegralRewardvConfig": [
+    {
+      "name": "iTrailerShow",
+      "tag": 0,
+      "tc": "13"
+    },
+    {
+      "name": "iTrailerBaseShow",
+      "tag": 1,
+      "tc": "13"
+    },
+    {
+      "name": "iActIntegralShow",
+      "tag": 2,
+      "tc": "13"
+    },
+    {
+      "name": "iActIntegralBaseShow",
+      "tag": 3,
+      "tc": "13"
+    },
+    {
+      "name": "iTrailerTitle",
+      "tag": 4,
+      "tc": "13"
+    },
+    {
+      "name": "iTrailerSubtitle",
+      "tag": 5,
+      "tc": "13"
+    },
+    {
+      "name": "iActivitySubtitle",
+      "tag": 6,
+      "tc": "13"
+    },
+    {
+      "name": "iRewardSubtitle",
+      "tag": 7,
+      "tc": "13"
+    },
+    {
+      "name": "iActivityBackgroundImage",
+      "tag": 8,
+      "tc": "13"
+    },
+    {
+      "name": "iTrailerBackgroundImage",
+      "tag": 9,
+      "tc": "13"
+    },
+    {
+      "name": "iMarkTypeNewBeginTime",
+      "tag": 10,
+      "tc": "8"
+    },
+    {
+      "name": "iMarkTypeNewEndTime",
+      "tag": 11,
+      "tc": "8"
+    },
+    {
+      "name": "iMarkTypeHotBeginTime",
+      "tag": 12,
+      "tc": "8"
+    },
+    {
+      "name": "iMarkTypeHotEndTime",
+      "tag": 13,
+      "tc": "8"
+    },
+    {
+      "name": "sMarkTypeNewPic",
+      "tag": 14,
+      "tc": "13"
+    },
+    {
+      "name": "sMarkTypeHotPic",
+      "tag": 15,
+      "tc": "13"
+    },
+    {
+      "name": "sShowColour",
+      "tag": 16,
+      "tc": "13"
+    },
+    {
+      "name": "sGetConditionTitle",
+      "tag": 17,
+      "tc": "13"
+    },
+    {
+      "name": "sGetConditionContent",
+      "tag": 18,
+      "tc": "13"
+    },
+    {
+      "name": "sCalendarAddress",
+      "tag": 19,
+      "tc": "13"
+    },
+    {
+      "name": "vShowRewardConfig",
+      "tag": 20,
+      "tc": "T:ActClientIntegralRewardvShowRewardConfig"
+    },
+    {
+      "name": "vGetFormConfig",
+      "tag": 21,
+      "tc": "T:ActClientIntegralRewardvGetFormConfig"
+    },
+    {
+      "name": "iShowItemId",
+      "tag": 22,
+      "tc": "8"
+    }
+  ],
+  "ActClientIntegralRewardvShowRewardConfig": [
+    {
+      "name": "vShowReward",
+      "tag": 0,
+      "tc": "map:8,T:ActClientIntegralRewardvShowReward"
+    }
+  ],
+  "ActClientIntegralRewardvShowReward": [
+    {
+      "name": "iShowReward",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "ActClientIntegralRewardvGetFormConfig": [
+    {
+      "name": "vFormContentConfig",
+      "tag": 0,
+      "tc": "map:8,13"
+    }
+  ],
+  "Cmd_Push_IntegralRewardScoreUpdateExtraInfo": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iTotalChangeScore",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iParam",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "ActClientIntegralRewardvIntegralRewardConfig": [
+    {
+      "name": "vRewardConfig",
+      "tag": 0,
+      "tc": "map:8,T:ActClientIntegralRewardvRewardConfig"
+    }
+  ],
+  "Cmd_Act_IntegralReward_GetReward_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iActivityType",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iProgressId",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_IntegralReward_OneClick_SC": [
+    {
+      "name": "vReward",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "iActivityId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iActivityType",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "vProgressIdList",
+      "tag": 3,
+      "tc": "vec:8"
+    }
+  ],
+  "CmdActIntegralReward_Status": [
+    {
+      "name": "vProgressData",
+      "tag": 0,
+      "tc": "vec:T:CmdProgressData"
+    }
+  ],
+  "CmdProgressData": [
+    {
+      "name": "iActivityType",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "vProgressId",
+      "tag": 1,
+      "tc": "vec:8"
+    },
+    {
+      "name": "iIntegralNum",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "ActClientIntegralRewardvIntegralConfig": [
+    {
+      "name": "iRegisterBeginTime",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iRegisterEndTime",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iBeginTime",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "iCountdown",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "iTime",
+      "tag": 4,
+      "tc": "8"
+    },
+    {
+      "name": "iCurIntegral",
+      "tag": 5,
+      "tc": "8"
+    },
+    {
+      "name": "iMailTemplateId",
+      "tag": 6,
+      "tc": "8"
+    },
+    {
+      "name": "iShowCalendar",
+      "tag": 7,
+      "tc": "8"
+    },
+    {
+      "name": "vIntegralRewardConfig",
+      "tag": 8,
+      "tc": "T:ActClientIntegralRewardvIntegralRewardConfig"
+    },
+    {
+      "name": "iUnLockStage",
+      "tag": 9,
+      "tc": "8"
+    }
+  ],
+  "ActClientOnlineRewardstRewardConfig": [
+    {
+      "name": "mGroupRewardConfig",
+      "tag": 0,
+      "tc": "map:8,T:ActClientOnlineRewardmGroupRewardConfig"
+    }
+  ],
+  "ActClientOnlineRewardmGroupRewardConfig": [
+    {
+      "name": "iReward",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "iTime",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_OnlineReward_GetReward_SC": [
+    {
+      "name": "vReward",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "iGoupId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iRewardIndex",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "vRewardIndex",
+      "tag": 3,
+      "tc": "vec:8"
+    }
+  ],
+  "Cmd_Act_IntegralReward_OneClick_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iActivityType",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "ActClientCfgOnlineReward": [
+    {
+      "name": "iCountdown",
+      "tag": 0,
+      "tc": "13"
+    },
+    {
+      "name": "iGetReward",
+      "tag": 1,
+      "tc": "13"
+    }
+  ],
+  "Cmd_Act_IntegralReward_GetReward_SC": [
+    {
+      "name": "vReward",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "iActivityId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iActivityType",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "iProgressId",
+      "tag": 3,
+      "tc": "8"
+    }
+  ],
+  "ActCommonCfgIntegralReward": [
+    {
+      "name": "vIntegralConfig",
+      "tag": 0,
+      "tc": "map:8,T:ActClientIntegralRewardvIntegralConfig"
+    }
+  ],
+  "ActClientOnlineRewardmRewardConfig": [
+    {
+      "name": "iReward",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "iTime",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "ActClientOnlineRewardmGroupConfig": [
+    {
+      "name": "vGroupFlag",
+      "tag": 0,
+      "tc": "vec:8"
+    },
+    {
+      "name": "stRewardConfig",
+      "tag": 1,
+      "tc": "T:ActClientOnlineRewardstRewardConfig"
+    }
+  ],
+  "Cmd_Act_OnlineReward_GetReward_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iGroupId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iRewardIndex",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "ActCommonCfgOnlineReward": [
+    {
+      "name": "mRewardConfig",
+      "tag": 0,
+      "tc": "map:8,T:ActClientOnlineRewardmRewardConfig"
+    },
+    {
+      "name": "mGroupConfig",
+      "tag": 1,
+      "tc": "map:8,T:ActClientOnlineRewardmGroupConfig"
+    }
+  ]
+}

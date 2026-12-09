@@ -1,0 +1,386 @@
+[
+  {
+    "path": "zgame/activity/EventCalendar/activity_Event-Calendar_pic_word_new.png",
+    "bundle": "activity_event-calendar_pic_word_new_windows.unity3d",
+    "sha256": "20d1ec9e905fc826d0c833992eaebebf31a79fae9a9013f7ecd1f64af341ab8b",
+    "sprites": [
+      {
+        "asset": "activity_Event-Calendar_pic_word_new",
+        "width": 448.0,
+        "height": 68.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/EventCalendar/activity_btn_NewcomerWeek_all.png",
+    "bundle": "activity_btn_newcomerweek_all_windows.unity3d",
+    "sha256": "91a43cfb69fb5bb0311c70dc9055a0cd452ec69348b13dde16d81b18caf39a49",
+    "sprites": [
+      {
+        "asset": "activity_btn_NewcomerWeek_all",
+        "width": 244.0,
+        "height": 80.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/EventCalendar/activity_btn_Novicetrial_02_new_all.png",
+    "bundle": "activity_btn_novicetrial_02_new_all_windows.unity3d",
+    "sha256": "a40a035866fcbb679038e8b5d652b78fbfd8bcec07c7bce07cf09bc4880c19ab",
+    "sprites": [
+      {
+        "asset": "activity_btn_Novicetrial_02_new_all",
+        "width": 244.0,
+        "height": 80.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/EventCalendar/activity_btn_calendar_01_all.png",
+    "bundle": "activity_btn_calendar_01_all_windows.unity3d",
+    "sha256": "27d661c28542ba20c2aa6f105530558af958b01946cf5281ee7a79106a57e183",
+    "sprites": [
+      {
+        "asset": "activity_btn_calendar_01_all",
+        "width": 244.0,
+        "height": 80.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/EventCalendar/activity_btn_honour_01_all.png",
+    "bundle": "activity_btn_honour_01_all_windows.unity3d",
+    "sha256": "e0412c9b3c24821968f6798d224576eec1cd0cc5765e0698c44a99e322b7065a",
+    "sprites": [
+      {
+        "asset": "activity_btn_honour_01_all",
+        "width": 244.0,
+        "height": 80.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/EventCalendar/activity_btn_journey_01_all.png",
+    "bundle": "activity_btn_journey_01_all_windows.unity3d",
+    "sha256": "1bf332a28201595dc1c60c4d7858564c25979a303ebe44c3881fa25abf52ba28",
+    "sprites": [
+      {
+        "asset": "activity_btn_journey_01_all",
+        "width": 244.0,
+        "height": 80.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/EventCalendar/activity_btn_lookfor_01_all.png",
+    "bundle": "activity_btn_lookfor_01_all_windows.unity3d",
+    "sha256": "36d84aad846b7e5be960c3451bf4040916f0a3325ca9beab88c4d2f1dbba7703",
+    "sprites": [
+      {
+        "asset": "activity_btn_lookfor_01_all",
+        "width": 244.0,
+        "height": 80.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/EventCalendar/activity_btn_shrine_01_all.png",
+    "bundle": "activity_btn_shrine_01_all_windows.unity3d",
+    "sha256": "d25b8cb4c41893e6b0a1ef3623f4e7b473b63b3949e91a4a138bdbbc8338089d",
+    "sprites": [
+      {
+        "asset": "activity_btn_shrine_01_all",
+        "width": 244.0,
+        "height": 80.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/EventCalendar/main_btn_Activity1_all.png",
+    "bundle": "main_btn_activity1_all_windows.unity3d",
+    "sha256": "938d2a67d1659d1468b8b8bf56a72937d2a9a8d4954c673d58c09e2d66ce7908",
+    "sprites": [
+      {
+        "asset": "main_btn_Activity1_all",
+        "width": 68.0,
+        "height": 88.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/Integral/activity_bg_Novicetrial_01_new_all.png",
+    "bundle": "activity_bg_novicetrial_01_new_all_windows.unity3d",
+    "sha256": "a13ee5c5525cf4153143108501326a7ac799b47f13a6288f189fd1310b92c9cd",
+    "sprites": [
+      {
+        "asset": "activity_bg_Novicetrial_01_new_all",
+        "width": 1024.0,
+        "height": 436.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/Integral/activity_pic_Novicetrial_04_new_all.png",
+    "bundle": "activity_pic_novicetrial_04_new_all_windows.unity3d",
+    "sha256": "7c4e2a16129acd52b5f33cbcd4c564eb79d0b87ad11a07d66e228efa7d8a60f2",
+    "sprites": [
+      {
+        "asset": "activity_pic_Novicetrial_04_new_all",
+        "width": 1024.0,
+        "height": 568.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/Integral/activity_pic_honour_01_new_all.jpg",
+    "bundle": "activity_pic_honour_01_new_all_windows.unity3d",
+    "sha256": "af261ec6a393bd3d1acc49ff21f029ba36f49d95786521838e297409e1570ade",
+    "sprites": [
+      {
+        "asset": "activity_pic_honour_01_new_all",
+        "width": 1024.0,
+        "height": 436.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/Integral/activity_pic_honour_03_new_all.png",
+    "bundle": "activity_pic_honour_03_new_all_windows.unity3d",
+    "sha256": "06edc5390f37b930dc84dcc0b69974cb3af53212504f239bb93193f0640056a6",
+    "sprites": [
+      {
+        "asset": "activity_pic_honour_03_new_all",
+        "width": 528.0,
+        "height": 520.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/Integral/activity_pic_journey_01_new_all.jpg",
+    "bundle": "activity_pic_journey_01_new_all_windows.unity3d",
+    "sha256": "71da14056969168c807e97ab129fa9067cea70706431600c0157d65f189cd41a",
+    "sprites": [
+      {
+        "asset": "activity_pic_journey_01_new_all",
+        "width": 1024.0,
+        "height": 436.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/Integral/activity_pic_journey_02_new_all.png",
+    "bundle": "activity_pic_journey_02_new_all_windows.unity3d",
+    "sha256": "f11877c6dcc96031658f6a7b8964dc1969b3d1aae56ecf53bd76ddc8b2f7a0e8",
+    "sprites": [
+      {
+        "asset": "activity_pic_journey_02_new_all",
+        "width": 636.0,
+        "height": 552.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/Integral/activity_pic_shrine_01_new_all.jpg",
+    "bundle": "activity_pic_shrine_01_new_all_windows.unity3d",
+    "sha256": "870cc8fa9047d6ea5ade0b3fa86496bd6743291fd00e5860e9feed42be64aa1d",
+    "sprites": [
+      {
+        "asset": "activity_pic_shrine_01_new_all",
+        "width": 1024.0,
+        "height": 436.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/Integral/activity_pic_shrine_02_new_all.png",
+    "bundle": "activity_pic_shrine_02_new_all_windows.unity3d",
+    "sha256": "89891bc8c5aa29e3dfaa9a38bad2a7d4bfac27e799354deb0c7307f41594b6a6",
+    "sprites": [
+      {
+        "asset": "activity_pic_shrine_02_new_all",
+        "width": 696.0,
+        "height": 552.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/NewIntergral/activity_pic_Novicetrial_05_new_all.png",
+    "bundle": "activity_pic_novicetrial_05_new_all_windows.unity3d",
+    "sha256": "6424a5252e786667cea9ba5d311d964d02151139bb540f3aeca9bacfaee6d970",
+    "sprites": [
+      {
+        "asset": "activity_pic_Novicetrial_05_new_all",
+        "width": 928.0,
+        "height": 640.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/NewIntergral/activity_pic_honour_05_new_all.png",
+    "bundle": "activity_pic_honour_05_new_all_windows.unity3d",
+    "sha256": "15581a4572a8b3eab845dc2eac3d63c69aa20164001f5b30e2d618888755f5b2",
+    "sprites": [
+      {
+        "asset": "activity_pic_honour_05_new_all",
+        "width": 928.0,
+        "height": 640.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/NewIntergral/activity_pic_journey_04_new_all.png",
+    "bundle": "activity_pic_journey_04_new_all_windows.unity3d",
+    "sha256": "147f47b74a582c265dc9c70542aeea019501f681c0ee7b57087732b9f9982d75",
+    "sprites": [
+      {
+        "asset": "activity_pic_journey_04_new_all",
+        "width": 928.0,
+        "height": 640.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/NewIntergral/activity_pic_shrine_03_new_all.png",
+    "bundle": "activity_pic_shrine_03_new_all_windows.unity3d",
+    "sha256": "c1f28a443333ad0823886ab85fcaf63becbf1d8839398aa6b5cfec95abbd3d17",
+    "sprites": [
+      {
+        "asset": "activity_pic_shrine_03_new_all",
+        "width": 928.0,
+        "height": 640.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/SevenDaySign/activity_btn_sevendays_06_all.png",
+    "bundle": "activity_btn_sevendays_06_all_windows.unity3d",
+    "sha256": "14c80c588570c699b5a9a14fe0dcad87fec6245c6f29588adcb07df31e4cc3ca",
+    "sprites": [
+      {
+        "asset": "activity_btn_sevendays_06_all",
+        "width": 244.0,
+        "height": 80.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/SevenDaySign/activity_sevendays_title.png",
+    "bundle": "activity_sevendays_title_windows.unity3d",
+    "sha256": "9d6d5af9294909df9c37f97cb9cd6901b8212ab819a0661416ab0e4330f58261",
+    "sprites": [
+      {
+        "asset": "activity_sevendays_title",
+        "width": 432.0,
+        "height": 40.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/SevenDaySign/activity_sevendays_title_116.png",
+    "bundle": "activity_sevendays_title_116_windows.unity3d",
+    "sha256": "6347da5089a2897e8be420eb866005b0fbd7da30ab1444404434cea68c451286",
+    "sprites": [
+      {
+        "asset": "activity_sevendays_title_116",
+        "width": 228.0,
+        "height": 56.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/SevenDaySign/sevendays_content_bg_08_all.png",
+    "bundle": "sevendays_content_bg_08_all_windows.unity3d",
+    "sha256": "d91d1f9690752ee2dea03734cc89635927b1bbbb8af2c0cbee742226e64d9bb8",
+    "sprites": [
+      {
+        "asset": "sevendays_content_bg_08_all",
+        "width": 1016.0,
+        "height": 548.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/activity_btn_brush_all_9Patch_103_0_33_0.png",
+    "bundle": "activity_btn_brush_all_windows.unity3d",
+    "sha256": "7fc79ef85440405ee84f106a1a3159486472e8c73e702d034909363a4dedb390",
+    "sprites": [
+      {
+        "asset": "activity_btn_brush_all",
+        "width": 166.0,
+        "height": 64.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/activity_btn_calendartips_all.png",
+    "bundle": "activity_btn_calendartips_all_windows.unity3d",
+    "sha256": "ca6ead11ebc5053b5cd4cead8bf9fee9e362385a82e5c593f6ca54eb0e9e1f92",
+    "sprites": [
+      {
+        "asset": "activity_btn_calendartips_all",
+        "width": 286.0,
+        "height": 81.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/activity_btn_draw_all_9Patch_103_0_33_0.png",
+    "bundle": "activity_btn_draw_all_windows.unity3d",
+    "sha256": "f2d8a42d02982c8634095c10c5e8cdf7ec0d43b8a37b336d4170ad99a17f4a86",
+    "sprites": [
+      {
+        "asset": "activity_btn_draw_all",
+        "width": 166.0,
+        "height": 64.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/activity_btn_glory_all_9Patch_103_0_33_0.png",
+    "bundle": "activity_btn_glory_all_windows.unity3d",
+    "sha256": "390dd7a19560696927938b81ec8a23e97a5ba6cb20472c81227726bbd60cf96b",
+    "sprites": [
+      {
+        "asset": "activity_btn_glory_all",
+        "width": 166.0,
+        "height": 64.0
+      }
+    ]
+  },
+  {
+    "path": "zgame/activity/activity_treasuresinthedeep_pic_banner_cn.png",
+    "bundle": "activity_treasuresinthedeep_pic_banner_cn_windows.unity3d",
+    "sha256": "41c746ac5283175b5699b9553591360a50e1409eead5a7b3a29888e5ac5dbc73",
+    "sprites": [
+      {
+        "asset": "activity_treasuresinthedeep_pic_banner_cn",
+        "width": 273.0,
+        "height": 115.0
+      }
+    ]
+  },
+  {
+    "path": "zgame2048/activity/EventClander/activity_bg_calendar_redesign_all.png",
+    "bundle": "activity_bg_calendar_redesign_all_windows.unity3d",
+    "sha256": "5b248cb71e158c1997cbc61317b7c1dc0ba601c9507c89599f77e3268eadbb46",
+    "sprites": [
+      {
+        "asset": "activity_bg_calendar_redesign_all",
+        "width": 1496.0,
+        "height": 640.0
+      }
+    ]
+  },
+  {
+    "path": "zgame2048/activity/activity_NewcomerWeek_bg01_all.png",
+    "bundle": "activity_newcomerweek_bg01_all_windows.unity3d",
+    "sha256": "856dc8a3c492bdf1bcd1b607e310f01a34377c7b040073dde678ca1e77c74006",
+    "sprites": [
+      {
+        "asset": "activity_NewcomerWeek_bg01_all",
+        "width": 1496.0,
+        "height": 640.0
+      }
+    ]
+  }
+]

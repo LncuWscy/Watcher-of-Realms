@@ -1,0 +1,66 @@
+{
+ "source": "Verified from official client display screenshots: 2369 is Serenity (瑟芮妮缇), title and profile description transcribed from the hero and awakening screens. 2380 remains Amelia. 2422 uses its existing story title as a local display fallback. Text only.",
+ "tables": {
+  "Unit": {
+   "2347": {
+    "m_mName": "伊希尔卓菈",
+    "m_mHeroDesignation": "春之挽歌",
+    "m_mFeature": "漫长凛冬，始于一片飞雪。",
+    "m_mGetDesc": "时间是最古老的背叛者，而我只是让他们免遭背叛之苦。",
+    "m_mDescribe": "唯有冰冷的心，方能承载这寒冰王冠。",
+    "m_mShare": "臣服吧，我将赐予你永恒的庇护！"
+   },
+   "2377": {
+    "m_mName": "洛克什",
+    "m_mHeroDesignation": "暗巷狡龙",
+    "m_mGetDesc": "“人跟野兽有啥区别？要我说，三杯黄汤下肚，都一个样。”",
+    "m_mShare": "活儿咱包了，不过，场面估计不会太好看。"
+   },
+   "2369": {
+    "m_mName": "瑟芮妮缇",
+    "m_mHeroDesignation": "白银之歌游骑",
+    "m_mDescribe": "这世界，比看上去更温柔，也更残酷。"
+   },
+   "2380": {
+    "m_mName": "阿玫莉亚",
+    "m_mHeroDesignation": "寒银绝手",
+    "m_mGetDesc": "“世界尽可为你所用——只要你手握利刃。”",
+    "m_mShare": "世人皆难逃死亡与赋税，而我，照单全收。"
+   },
+   "2422": {
+    "m_mName": "蒙面怪客"
+   },
+   "2439": {
+    "m_mName": "迦洛克",
+    "m_mHeroDesignation": "追命苍翼",
+    "m_mGetDesc": "“拿人钱财，替人消灾。”",
+    "m_mShare": "规则写在明面上，结局握在我们手里。"
+   }
+  },
+  "Item": {
+   "20347": {
+    "m_mItemName": "伊希尔卓菈",
+    "m_mItemDesc": "英雄：伊希尔卓菈"
+   },
+   "20377": {
+    "m_mItemName": "洛克什",
+    "m_mItemDesc": "英雄：洛克什"
+   },
+   "20369": {
+    "m_mItemName": "瑟芮妮缇",
+    "m_mItemDesc": "英雄：瑟芮妮缇"
+   },
+   "20380": {
+    "m_mItemName": "阿玫莉亚",
+    "m_mItemDesc": "英雄：阿玫莉亚"
+   },
+   "20422": {
+    "m_mItemName": "蒙面怪客"
+   },
+   "20439": {
+    "m_mItemName": "迦洛克",
+    "m_mItemDesc": "英雄：迦洛克"
+   }
+  }
+ }
+}

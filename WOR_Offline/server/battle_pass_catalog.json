@@ -1,0 +1,4287 @@
+{
+  "version": 1,
+  "region": "global",
+  "catalog": [
+    {
+      "id": 2608191005,
+      "title": "回归通行证",
+      "kind": "comeback",
+      "region": "global",
+      "source_sha256": "68ac2f72eac6aba35c4151339d6acc50a9f72374229324291c225c3b40061930",
+      "record": {
+        "iActivityId": 2608191005,
+        "iActivityType": 79,
+        "sTitle": "回归通行证",
+        "bShowInList": 1
+      },
+      "common": {
+        "mLevelCfg": {
+          "1": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 10000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              }
+            ]
+          },
+          "2": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 17,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 1
+              }
+            ]
+          },
+          "3": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 100
+              }
+            ]
+          },
+          "4": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 18012,
+                "iNum": 10
+              }
+            ]
+          },
+          "5": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "6": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 15000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              }
+            ]
+          },
+          "7": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10013,
+                "iNum": 5
+              }
+            ]
+          },
+          "8": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 17,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 15002,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 1
+              }
+            ]
+          },
+          "9": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 100
+              }
+            ]
+          },
+          "10": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 15000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ]
+          },
+          "11": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 15002,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 18012,
+                "iNum": 10
+              }
+            ]
+          },
+          "12": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "13": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 17,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 17,
+                "iNum": 30
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 1
+              }
+            ]
+          },
+          "14": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 20000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              }
+            ]
+          },
+          "15": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10013,
+                "iNum": 5
+              }
+            ]
+          },
+          "16": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 100
+              }
+            ]
+          },
+          "17": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 17,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              }
+            ]
+          },
+          "18": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 1
+              }
+            ]
+          },
+          "19": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 15002,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 18012,
+                "iNum": 10
+              }
+            ]
+          },
+          "20": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 37,
+                "iNum": 1
+              }
+            ]
+          },
+          "21": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 150
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              }
+            ]
+          },
+          "22": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 22,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10014,
+                "iNum": 1
+              }
+            ]
+          },
+          "23": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "24": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 17,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 17,
+                "iNum": 30
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 1
+              }
+            ]
+          },
+          "25": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              }
+            ]
+          },
+          "26": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 30
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 18012,
+                "iNum": 10
+              }
+            ]
+          },
+          "27": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 80
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ]
+          },
+          "28": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18012,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10013,
+                "iNum": 5
+              }
+            ]
+          },
+          "29": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "30": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 37,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 37,
+                "iNum": 3
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10014,
+                "iNum": 1
+              }
+            ]
+          },
+          "31": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 17,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 17,
+                "iNum": 30
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 1
+              }
+            ]
+          },
+          "32": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              }
+            ]
+          },
+          "33": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "34": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 80
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ]
+          },
+          "35": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 18012,
+                "iNum": 10
+              }
+            ]
+          },
+          "36": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18012,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10013,
+                "iNum": 5
+              }
+            ]
+          },
+          "37": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "38": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 150
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              }
+            ]
+          },
+          "39": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 80
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ]
+          },
+          "40": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 2
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 22,
+                "iNum": 2
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10014,
+                "iNum": 1
+              }
+            ]
+          },
+          "41": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 10
+              }
+            ]
+          },
+          "42": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6057,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 15
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "43": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 1
+              }
+            ]
+          },
+          "44": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 10
+              }
+            ]
+          },
+          "45": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 150
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ]
+          },
+          "46": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 80
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ]
+          },
+          "47": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 10
+              }
+            ]
+          },
+          "48": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 18012,
+                "iNum": 10
+              }
+            ]
+          },
+          "49": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6057,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 15
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "50": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vOverLevelReward": [
+          {
+            "iID": 1,
+            "iNum": 1
+          }
+        ],
+        "vDailyQuests": [
+          610121,
+          610122,
+          610123,
+          610124,
+          610125
+        ],
+        "vProductIds": [
+          1202003,
+          1202004,
+          1202005
+        ],
+        "vChanllengeQuests": [
+          610126,
+          610127,
+          610128,
+          610223,
+          610130,
+          610131,
+          610132,
+          610133,
+          610224,
+          610231,
+          610232,
+          610233,
+          610234,
+          610235,
+          610236,
+          610237,
+          610238,
+          610239
+        ],
+        "bIsComebackAct": 1
+      },
+      "client": {
+        "iBackground": 2
+      }
+    },
+    {
+      "id": 2610181001,
+      "title": "冰灵季",
+      "kind": "equipment",
+      "region": "global",
+      "source_sha256": "68ac2f72eac6aba35c4151339d6acc50a9f72374229324291c225c3b40061930",
+      "record": {
+        "iActivityId": 2610181001,
+        "iActivityType": 79,
+        "sTitle": "冰灵季",
+        "bShowInList": 1
+      },
+      "common": {
+        "mLevelCfg": {
+          "1": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 50
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10013,
+                "iNum": 4
+              }
+            ]
+          },
+          "2": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 120
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 125
+              }
+            ]
+          },
+          "3": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 50
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 2
+              }
+            ]
+          },
+          "4": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 6060,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6060,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6060,
+                "iNum": 40
+              }
+            ]
+          },
+          "5": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10005,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 3
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10008,
+                "iNum": 2
+              }
+            ]
+          },
+          "6": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 120
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 125
+              }
+            ]
+          },
+          "7": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10013,
+                "iNum": 4
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10013,
+                "iNum": 7
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 30
+              }
+            ]
+          },
+          "8": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 6059,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6059,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6059,
+                "iNum": 40
+              }
+            ]
+          },
+          "9": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 120
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 50000
+              }
+            ]
+          },
+          "10": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10008,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10008,
+                "iNum": 2
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10014,
+                "iNum": 2
+              }
+            ]
+          },
+          "11": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 50
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 1
+              }
+            ]
+          },
+          "12": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 2001,
+                "iNum": 3
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 3
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 30
+              }
+            ]
+          },
+          "13": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 120
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 125
+              }
+            ]
+          },
+          "14": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 50
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10013,
+                "iNum": 4
+              }
+            ]
+          },
+          "15": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10005,
+                "iNum": 2
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 3
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10008,
+                "iNum": 2
+              }
+            ]
+          },
+          "16": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10013,
+                "iNum": 4
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10013,
+                "iNum": 7
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10006,
+                "iNum": 2
+              }
+            ]
+          },
+          "17": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 120
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 125
+              }
+            ]
+          },
+          "18": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 6060,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6060,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 30
+              }
+            ]
+          },
+          "19": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10006,
+                "iNum": 2
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10006,
+                "iNum": 2
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10013,
+                "iNum": 5
+              }
+            ]
+          },
+          "20": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10008,
+                "iNum": 2
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10008,
+                "iNum": 2
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10014,
+                "iNum": 2
+              }
+            ]
+          },
+          "21": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 2
+              }
+            ]
+          },
+          "22": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 120
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 125
+              }
+            ]
+          },
+          "23": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 2001,
+                "iNum": 3
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 3
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 50000
+              }
+            ]
+          },
+          "24": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10013,
+                "iNum": 7
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10014,
+                "iNum": 2
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 1
+              }
+            ]
+          },
+          "25": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10005,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 3
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10008,
+                "iNum": 3
+              }
+            ]
+          },
+          "26": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 30
+              }
+            ]
+          },
+          "27": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 6059,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6059,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 30
+              }
+            ]
+          },
+          "28": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 150
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 250
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 125
+              }
+            ]
+          },
+          "29": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 6057,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 50
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 75000
+              }
+            ]
+          },
+          "30": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10008,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 35701,
+                "iNum": 1
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 4052,
+                "iNum": 1
+              }
+            ]
+          },
+          "31": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10006,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10006,
+                "iNum": 2
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10013,
+                "iNum": 7
+              }
+            ]
+          },
+          "32": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 2
+              }
+            ]
+          },
+          "33": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 150
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 300
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 175
+              }
+            ]
+          },
+          "34": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10013,
+                "iNum": 7
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10014,
+                "iNum": 3
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 30
+              }
+            ]
+          },
+          "35": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10005,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 3
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10006,
+                "iNum": 5
+              }
+            ]
+          },
+          "36": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 75000
+              }
+            ]
+          },
+          "37": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 150
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 300
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 40
+              }
+            ]
+          },
+          "38": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 6057,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 50
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 30
+              }
+            ]
+          },
+          "39": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 2001,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 3
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 2001,
+                "iNum": 2
+              }
+            ]
+          },
+          "40": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10008,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10008,
+                "iNum": 2
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10009,
+                "iNum": 1
+              }
+            ]
+          },
+          "41": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 6057,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 50
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 40
+              }
+            ]
+          },
+          "42": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 150
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 300
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 175
+              }
+            ]
+          },
+          "43": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10013,
+                "iNum": 7
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10014,
+                "iNum": 3
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 2
+              }
+            ]
+          },
+          "44": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 75000
+              }
+            ]
+          },
+          "45": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10008,
+                "iNum": 2
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 35706,
+                "iNum": 1
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10014,
+                "iNum": 5
+              }
+            ]
+          },
+          "46": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10006,
+                "iNum": 2
+              }
+            ]
+          },
+          "47": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 6057,
+                "iNum": 35
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 75
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 40
+              }
+            ]
+          },
+          "48": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 213,
+                "iNum": 180
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 400
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 213,
+                "iNum": 200
+              }
+            ]
+          },
+          "49": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10006,
+                "iNum": 3
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10007,
+                "iNum": 3
+              }
+            ],
+            "vSuperPlusReward": [
+              {
+                "iID": 10007,
+                "iNum": 2
+              }
+            ]
+          },
+          "50": {
+            "iExp": 100,
+            "vNormalReward": [
+              {
+                "iID": 10008,
+                "iNum": 2
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10009,
+                "iNum": 2
+              }
+            ],
+            "bBigReward": 1,
+            "vSuperPlusReward": [
+              {
+                "iID": 10008,
+                "iNum": 10
+              }
+            ]
+          }
+        },
+        "vOverLevelReward": [
+          {
+            "iID": 1,
+            "iNum": 15000
+          }
+        ],
+        "vSevenDayQuests": [
+          410018,
+          410019,
+          410020,
+          410021,
+          410022,
+          410023,
+          410024,
+          410025,
+          410026
+        ],
+        "vLevelCost": [
+          {
+            "iID": 4,
+            "iNum": 150
+          }
+        ],
+        "vProductIds": [
+          1203020,
+          1203021,
+          1203022
+        ],
+        "vChanllengeQuests": [
+          410027,
+          410028,
+          410029,
+          410030,
+          410031,
+          410032,
+          410033,
+          410034
+        ],
+        "bIsEquipmentAct": 1
+      },
+      "client": {
+        "iBackground": 3,
+        "iBuyNoticeDayLimit": 20
+      }
+    },
+    {
+      "id": 2609281001,
+      "title": "魇月季",
+      "kind": "main",
+      "region": "global",
+      "source_sha256": "68ac2f72eac6aba35c4151339d6acc50a9f72374229324291c225c3b40061930",
+      "record": {
+        "iActivityId": 2609281001,
+        "iActivityType": 79,
+        "sTitle": "魇月季",
+        "bShowInList": 1
+      },
+      "common": {
+        "mLevelCfg": {
+          "1": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 100000
+              }
+            ]
+          },
+          "2": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18004,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18004,
+                "iNum": 15
+              }
+            ]
+          },
+          "3": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 13005,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 13005,
+                "iNum": 30
+              }
+            ]
+          },
+          "4": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18012,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18012,
+                "iNum": 15
+              }
+            ]
+          },
+          "5": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 37,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 37,
+                "iNum": 3
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "6": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 80
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 250
+              }
+            ]
+          },
+          "7": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 17,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 17,
+                "iNum": 15
+              }
+            ]
+          },
+          "8": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6059,
+                "iNum": 20
+              }
+            ]
+          },
+          "9": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 30807,
+                "iNum": 3
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 30807,
+                "iNum": 10
+              }
+            ]
+          },
+          "10": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 2
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "11": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18004,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18004,
+                "iNum": 15
+              }
+            ]
+          },
+          "12": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4023,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4013,
+                "iNum": 1
+              }
+            ]
+          },
+          "13": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 100000
+              }
+            ]
+          },
+          "14": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18004,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18004,
+                "iNum": 15
+              }
+            ]
+          },
+          "15": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "16": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 25000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 75000
+              }
+            ]
+          },
+          "17": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 100000
+              }
+            ]
+          },
+          "18": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18004,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18004,
+                "iNum": 15
+              }
+            ]
+          },
+          "19": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18012,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18012,
+                "iNum": 15
+              }
+            ]
+          },
+          "20": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 2
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "21": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6060,
+                "iNum": 20
+              }
+            ]
+          },
+          "22": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 25000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 75000
+              }
+            ]
+          },
+          "23": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 80
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 250
+              }
+            ]
+          },
+          "24": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 30807,
+                "iNum": 3
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 30807,
+                "iNum": 10
+              }
+            ]
+          },
+          "25": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              },
+              {
+                "iID": 15002,
+                "iNum": 1
+              }
+            ],
+            "bBigReward": 1
+          },
+          "26": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 25000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 75000
+              }
+            ]
+          },
+          "27": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18012,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18012,
+                "iNum": 15
+              }
+            ]
+          },
+          "28": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 100000
+              }
+            ]
+          },
+          "29": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18004,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18004,
+                "iNum": 15
+              }
+            ]
+          },
+          "30": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18002,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 35333,
+                "iNum": 1
+              },
+              {
+                "iID": 10006,
+                "iNum": 2
+              }
+            ],
+            "bBigReward": 1
+          },
+          "31": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6059,
+                "iNum": 20
+              }
+            ]
+          },
+          "32": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 25000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 75000
+              }
+            ]
+          },
+          "33": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18004,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18004,
+                "iNum": 15
+              }
+            ]
+          },
+          "34": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 30807,
+                "iNum": 3
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 30807,
+                "iNum": 10
+              }
+            ]
+          },
+          "35": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "36": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18004,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18004,
+                "iNum": 15
+              }
+            ]
+          },
+          "37": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 100000
+              }
+            ]
+          },
+          "38": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 13005,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 13005,
+                "iNum": 30
+              }
+            ]
+          },
+          "39": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18004,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 18004,
+                "iNum": 15
+              }
+            ]
+          },
+          "40": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 2
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "41": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 25000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 75000
+              }
+            ]
+          },
+          "42": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ]
+          },
+          "43": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 100000
+              }
+            ]
+          },
+          "44": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6060,
+                "iNum": 20
+              }
+            ]
+          },
+          "45": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18002,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 37,
+                "iNum": 2
+              },
+              {
+                "iID": 15002,
+                "iNum": 1
+              }
+            ],
+            "bBigReward": 1
+          },
+          "46": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 80
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 250
+              }
+            ]
+          },
+          "47": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18012,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 1
+              }
+            ]
+          },
+          "48": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ]
+          },
+          "49": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ]
+          },
+          "50": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 3
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 22,
+                "iNum": 3
+              },
+              {
+                "iID": 6057,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "51": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ]
+          },
+          "52": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ]
+          },
+          "53": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ]
+          },
+          "54": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ]
+          },
+          "55": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              },
+              {
+                "iID": 6059,
+                "iNum": 40
+              }
+            ],
+            "bBigReward": 1
+          },
+          "56": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ]
+          },
+          "57": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ]
+          },
+          "58": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ]
+          },
+          "59": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ]
+          },
+          "60": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              },
+              {
+                "iID": 6060,
+                "iNum": 40
+              }
+            ],
+            "bBigReward": 1
+          },
+          "61": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ]
+          },
+          "62": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ]
+          },
+          "63": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ]
+          },
+          "64": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              }
+            ]
+          },
+          "65": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3502,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3502,
+                "iNum": 15
+              },
+              {
+                "iID": 6059,
+                "iNum": 40
+              }
+            ],
+            "bBigReward": 1
+          },
+          "66": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ]
+          },
+          "67": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ]
+          },
+          "68": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ]
+          },
+          "69": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              }
+            ]
+          },
+          "70": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3508,
+                "iNum": 5
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3508,
+                "iNum": 15
+              },
+              {
+                "iID": 6060,
+                "iNum": 40
+              }
+            ],
+            "bBigReward": 1
+          }
+        },
+        "vOverLevelReward": [
+          {
+            "iID": 5,
+            "iNum": 15000
+          }
+        ],
+        "vDailyQuests": [
+          120101,
+          120102,
+          120103,
+          120104,
+          120105
+        ],
+        "vSevenDayQuests": [
+          120106,
+          120107,
+          120108,
+          120109,
+          120110,
+          120111,
+          120112,
+          120113,
+          120114,
+          120115,
+          120116
+        ],
+        "vLevelCost": [
+          {
+            "iID": 4,
+            "iNum": 150
+          }
+        ],
+        "vProductIds": [
+          1201145,
+          1201146,
+          1201147
+        ],
+        "vDiscountProductIds": [
+          1201091,
+          1201148,
+          1201147
+        ]
+      },
+      "client": {
+        "iBackground": 3,
+        "iBuyNoticeDayLimit": 20
+      }
+    },
+    {
+      "id": 2024061734,
+      "title": "回归通行证",
+      "kind": "comeback",
+      "region": "global",
+      "source_sha256": "68ac2f72eac6aba35c4151339d6acc50a9f72374229324291c225c3b40061930",
+      "record": {
+        "iActivityId": 2024061734,
+        "iActivityType": 79,
+        "sTitle": "回归通行证",
+        "bShowInList": 1
+      },
+      "common": {
+        "mLevelCfg": {
+          "1": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 10000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ]
+          },
+          "2": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 10000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 30000
+              }
+            ]
+          },
+          "3": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ]
+          },
+          "4": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 13001,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 14001,
+                "iNum": 1
+              }
+            ]
+          },
+          "5": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "6": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6055,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6056,
+                "iNum": 20
+              }
+            ]
+          },
+          "7": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 13004,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 13005,
+                "iNum": 50
+              }
+            ]
+          },
+          "8": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 30805,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 30812,
+                "iNum": 1
+              }
+            ]
+          },
+          "9": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 15000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 50000
+              }
+            ]
+          },
+          "10": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 2
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "11": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 13001,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 14001,
+                "iNum": 1
+              }
+            ]
+          },
+          "12": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 20000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 60000
+              }
+            ]
+          },
+          "13": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ]
+          },
+          "14": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 15000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 50000
+              }
+            ]
+          },
+          "15": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 15002,
+                "iNum": 1
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "16": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6055,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6056,
+                "iNum": 20
+              }
+            ]
+          },
+          "17": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 30805,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 30812,
+                "iNum": 1
+              }
+            ]
+          },
+          "18": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 20000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 60000
+              }
+            ]
+          },
+          "19": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 20000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 60000
+              }
+            ]
+          },
+          "20": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "21": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ]
+          },
+          "22": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 90000
+              }
+            ]
+          },
+          "23": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 13001,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 14001,
+                "iNum": 1
+              }
+            ]
+          },
+          "24": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 13004,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 13005,
+                "iNum": 50
+              }
+            ]
+          },
+          "25": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 25
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              },
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "bBigReward": 1
+          },
+          "26": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 30000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 90000
+              }
+            ]
+          },
+          "27": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 150
+              }
+            ]
+          },
+          "28": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 14001,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 15001,
+                "iNum": 1
+              }
+            ]
+          },
+          "29": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 200
+              }
+            ]
+          },
+          "30": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 22,
+                "iNum": 1
+              },
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ],
+            "bBigReward": 1
+          },
+          "31": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "32": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 20000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 60000
+              }
+            ]
+          },
+          "33": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18004,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 15001,
+                "iNum": 1
+              }
+            ]
+          },
+          "34": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 15000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 50000
+              }
+            ]
+          },
+          "35": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 30
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              },
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ],
+            "bBigReward": 1
+          },
+          "36": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 80
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 250
+              }
+            ]
+          },
+          "37": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18012,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 1
+              }
+            ]
+          },
+          "38": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 13005,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 13005,
+                "iNum": 30
+              }
+            ]
+          },
+          "39": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "40": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 37,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 37,
+                "iNum": 3
+              },
+              {
+                "iID": 15002,
+                "iNum": 1
+              }
+            ],
+            "bBigReward": 1
+          },
+          "41": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 5,
+                "iNum": 25000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 5,
+                "iNum": 75000
+              }
+            ]
+          },
+          "42": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18004,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 15001,
+                "iNum": 1
+              }
+            ]
+          },
+          "43": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 1,
+                "iNum": 15000
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 1,
+                "iNum": 50000
+              }
+            ]
+          },
+          "44": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "45": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 8,
+                "iNum": 1
+              },
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ],
+            "bBigReward": 1
+          },
+          "46": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 3,
+                "iNum": 80
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 3,
+                "iNum": 250
+              }
+            ]
+          },
+          "47": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 18012,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 10005,
+                "iNum": 1
+              }
+            ]
+          },
+          "48": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 6056,
+                "iNum": 10
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 6057,
+                "iNum": 10
+              }
+            ]
+          },
+          "49": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 4,
+                "iNum": 50
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 4,
+                "iNum": 100
+              }
+            ]
+          },
+          "50": {
+            "iExp": 1000,
+            "vNormalReward": [
+              {
+                "iID": 8,
+                "iNum": 2
+              }
+            ],
+            "vPlusReward": [
+              {
+                "iID": 22,
+                "iNum": 2
+              },
+              {
+                "iID": 15002,
+                "iNum": 1
+              }
+            ],
+            "bBigReward": 1
+          }
+        },
+        "vOverLevelReward": [
+          {
+            "iID": 1,
+            "iNum": 1
+          }
+        ],
+        "vDailyQuests": [
+          610121,
+          610122,
+          610123,
+          610124,
+          610125
+        ],
+        "vProductIds": [
+          1202001,
+          0,
+          0
+        ],
+        "vChanllengeQuests": [
+          610126,
+          610127,
+          610128,
+          610129,
+          610130,
+          610131,
+          610132,
+          610133,
+          610134,
+          610231,
+          610232,
+          610233,
+          610234,
+          610235,
+          610236,
+          610237,
+          610238,
+          610239
+        ],
+        "bIsComebackAct": 1
+      },
+      "client": {
+        "iBackground": 2
+      }
+    }
+  ]
+}

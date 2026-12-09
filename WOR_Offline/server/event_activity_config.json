@@ -1,0 +1,5896 @@
+{
+  "activities": {
+    "2610101009": {
+      "record": {
+        "bShowTimer": false,
+        "sJumpUI": "",
+        "bIsMajor": false,
+        "bHideJumpButton": false,
+        "sBriefDescImgLua": "",
+        "sTitle": "\u82f1\u7075\u5723\u575b",
+        "mMultiLanguage": {
+          "LANG_STRID_IntegralReward_60": "\u8fdb\u9636",
+          "LANG_STRID_skillupgrade_03": "3\u6b21",
+          "LANG_STRID_IntegralReward_45": "5\u661f\u5347\u81f36\u661f",
+          "LANG_STRID_IntegralReward_37": "21-30\u7ea7",
+          "LANG_STRID_IntegralReward_42": "2\u661f\u5347\u81f33\u661f",
+          "LANG_STRID_IntegralReward_56": "3\u9636",
+          "LANG_STRID_skillupgrade_15": "15\u6b21",
+          "LANG_STRID_skillupgrade_12": "12\u6b21",
+          "LANG_STRID_IntegralReward_23": "\u63d0\u5347\u7b49\u7ea7",
+          "LANG_STRID_skillupgrade_02": "2\u6b21",
+          "LANG_STRID_IntegralReward_31": "4\u7ea7",
+          "LANG_STRID_skillupgrade_04": "4\u6b21",
+          "LANG_STRID_skillupgrade_07": "7\u6b21",
+          "LANG_STRID_IntegralReward_59": "6\u9636",
+          "LANG_STRID_IntegralReward_28": "3\u661f",
+          "LANG_STRID_summonitem_01": "\u9053\u5177",
+          "LANG_STRID_summoncrystal_01": "\u7a00\u6709\u53ec\u5524\u6c34\u6676",
+          "LANG_STRID_IntegralReward_34": "16\u7ea7",
+          "LANG_STRID_IntegralReward_58": "5\u9636",
+          "LANG_STRID_IntegralReward_46": "\u666e\u901a",
+          "LANG_STRID_skillupgrade_08": "8\u6b21",
+          "LANG_STRID_IntegralReward_50": "\u795e\u5723",
+          "LANG_STRID_IntegralReward_29": "4\u661f",
+          "LANG_STRID_IntegralReward_30_lord": "5\u661f\u4f20\u8bf4\u9886\u4e3b",
+          "LANG_STRID_IntegralReward_7": "\u662f\u65f6\u5019\u53bb\u53ec\u5524\u66f4\u591a\u7684\u82f1\u96c4\u4e86\uff0c\u53ec\u5524\u82f1\u96c4\u8d8a\u591a\uff0c\u5956\u52b1\u8d8a\u4e30\u539a\uff01",
+          "LANG_STRID_IntegralReward_40": "51-60\u7ea7",
+          "LANG_STRID_IntegralReward_47": "\u9ad8\u7ea7",
+          "LANG_STRID_skillupgrade_09": "9\u6b21",
+          "LANG_STRID_IntegralReward_62": "\u7a00\u6709",
+          "LANG_STRID_IntegralReward_44": "4\u661f\u5347\u81f35\u661f",
+          "LANG_STRID_IntegralReward_57": "4\u9636",
+          "LANG_STRID_skillupgrade_16": "16\u6b21",
+          "LANG_STRID_IntegralReward_3": "\u82f1\u7075\u5723\u575b",
+          "LANG_STRID_IntegralReward_20": "\u901a\u8fc7\u53ec\u5524\u83b7\u5f97\u82f1\u96c4\uff0c\u8d62\u53d6\u79ef\u5206\u3002",
+          "LANG_STRID_IntegralReward_17": "\u79ef\u5206\u83b7\u5f97\u6761\u4ef6",
+          "LANG_STRID_skillupgrade_01": "1\u6b21",
+          "LANG_STRID_IntegralReward_53": "\u662f\u65f6\u5019\u5f3a\u5316\u4f60\u7684\u82f1\u96c4\u4e86\uff01\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\u5e76\u83b7\u5f97\u5de8\u989d\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_11": "\u53ec\u5524\u82f1\u96c4\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+          "LANG_STRID_summoncrystal_04": "\u94bb\u77f3",
+          "LANG_STRID_IntegralReward_52": "\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_25": "\u661f\u7ea7",
+          "LANG_STRID_IntegralReward_33": "12\u7ea7",
+          "LANG_STRID_IntegralReward_43": "3\u661f\u5347\u81f34\u661f",
+          "LANG_STRID_IntegralReward_49": "\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_35": "1-10\u7ea7",
+          "LANG_STRID_IntegralRewardnew_52": "\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\uff0c\u5347\u7ea7\u6280\u80fd\uff0c\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_64": "\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_67": "\u4e0a\u53e4\u795e\u8bdd",
+          "LANG_STRID_IntegralReward_29_lord": "4\u661f\u53f2\u8bd7\u9886\u4e3b",
+          "LANG_STRID_IntegralReward_66": "\u4e0a\u53e4\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_15": "\u5927\u5956",
+          "LANG_STRID_IntegralReward_24": "\u63d0\u5347\u661f\u7ea7",
+          "LANG_STRID_IntegralReward_39": "41-50\u7ea7",
+          "LANG_STRID_skillupgrade_05": "5\u6b21",
+          "LANG_STRID_IntegralReward_skill01": "\u6280\u80fd\u5347\u7ea7\u6b21\u6570",
+          "LANG_STRID_summoncrystal_02": "\u4f20\u8bf4\u53ec\u5524\u6c34\u6676",
+          "LANG_STRID_skillupgrade_14": "14\u6b21",
+          "LANG_STRID_IntegralReward_41": "1\u661f\u5347\u81f32\u661f",
+          "LANG_STRID_IntegralReward_61": "\u7cbe\u82f1",
+          "LANG_STRID_IntegralReward_38": "31-40\u7ea7",
+          "LANG_STRID_skillupgrade_06": "6\u6b21",
+          "LANG_STRID_IntegralReward_55": "2\u9636",
+          "LANG_STRID_IntegralReward_25;LANG_STRID_IntegralReward_27;LANG_STRID_IntegralReward_28;LANG_STRID_IntegralReward_lord3;LANG_STRID_IntegralReward_29;LANG_STRID_IntegralReward_29_lord;LANG_STRID_IntegralReward_30;LANG_STRID_IntegralReward_30_lord|LANG_STRID_IntegralReward_22;1;10;20;150;450;500;1200": "LANG_STRID_IntegralReward_25;LANG_STRID_IntegralReward_27;LANG_STRID_IntegralReward_28;LANG_STRID_IntegralReward_lord3;LANG_STRID_IntegralReward_29;LANG_STRID_IntegralReward_29_lord;LANG_STRID_IntegralReward_30;LANG_STRID_IntegralReward_30_lord|LANG_STRID_IntegralReward_22;1;10;20;150;450;500;1200",
+          "LANG_STRID_IntegralReward_22": "\u79ef\u5206",
+          "LANG_STRID_skillupgrade_11": "11\u6b21",
+          "LANG_STRID_skillupgrade_13": "13\u6b21",
+          "LANG_STRID_IntegralReward_48": "\u7a00\u6709",
+          "LANG_STRID_IntegralReward_36": "11-20\u7ea7",
+          "LANG_STRID_skillupgrade_10": "10\u6b21",
+          "LANG_STRID_IntegralReward_54": "1\u9636",
+          "LANG_STRID_IntegralReward_32": "8\u7ea7",
+          "LANG_STRID_IntegralReward_27": "2\u661f",
+          "LANG_STRID_IntegralReward_51": "\u88c5\u5907",
+          "LANG_STRID_summoncrystal_03": "\u8fdc\u53e4\u53ec\u5524\u6c34\u6676",
+          "LANG_STRID_IntegralReward_65": "\u795e\u8bdd",
+          "LANG_STRID_IntegralReward_63": "\u53f2\u8bd7",
+          "LANG_STRID_IntegralReward_30": "5\u661f",
+          "LANG_STRID_IntegralReward_lord3": "3\u661f\u7a00\u6709\u9886\u4e3b",
+          "LANG_STRID_IntegralReward_26": "1\u661f",
+          "LANG_STRID_summonitem_01;LANG_STRID_summoncrystal_01;LANG_STRID_summoncrystal_03;LANG_STRID_summoncrystal_02|LANG_STRID_IntegralReward_22;20;60;180": "LANG_STRID_summonitem_01;LANG_STRID_summoncrystal_01;LANG_STRID_summoncrystal_03;LANG_STRID_summoncrystal_02|LANG_STRID_IntegralReward_22;20;60;180"
+        },
+        "iClientShowOpenStage": 0,
+        "mDownloadPictureCDN": {},
+        "bShowOnLogin": false,
+        "iRegTimeBegin": 0,
+        "iEndTime": 1798703998,
+        "sRewardView": "37;15002|zgame/activity/activity_btn_calendartips_all.png",
+        "bIsTop": false,
+        "sCDNCountry": "",
+        "iShowActivityControl": true,
+        "iActivityPicPos": 0,
+        "bIsRecommend": false,
+        "iActivityShowOrder": 0,
+        "iActivityCategory": 0,
+        "iRegTimeEnd": 0,
+        "iMarkType": 0,
+        "iJumpType": 0,
+        "iActivitySpecialPriority": 0,
+        "iShowTimeBegin": 1716278400,
+        "bShowReddot": false,
+        "sDetailPic": "",
+        "sTabDesc": "",
+        "stMarkTypeData": {
+          "iMarkTypeNewEndTime": 0,
+          "iMarkTypeNewBeginTime": 0,
+          "sMarkTypeHotPic": "",
+          "sMarkTypeNewPic": "",
+          "iMarkTypeHotEndTime": 0,
+          "iMarkTypeHotBeginTime": 0
+        },
+        "iRegDayEnd": 0,
+        "sLoginAdvertisementParamLua": "",
+        "mSubTitle": {},
+        "sBriefDesc": "\u53ec\u5524\u82f1\u96c4\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+        "stShopParam": {
+          "sPic": "",
+          "bShowInShop": false,
+          "sDesc": ""
+        },
+        "sDetailDesc": "",
+        "iRecommendDays": 0,
+        "iBeginTime": 1716278400,
+        "iEntry": 0,
+        "iShowTimeEnd": 1798703998,
+        "sActivityPic": "",
+        "iMinLevel": 0,
+        "stMainCityIcon": {
+          "iPosType": 0,
+          "iPrior": 0,
+          "sIcon": "",
+          "sName": "",
+          "bEffect": false,
+          "iDisplayType": 0
+        },
+        "sActBanner": "",
+        "sJumpURL": "",
+        "iMaxLevel": 0,
+        "mRelativeActivityId": {},
+        "mDownloadPicture": {},
+        "bShowInList": true,
+        "iActivityPriority": 0,
+        "iActivityId": 2610101009,
+        "iCornerMarkType": 0,
+        "sIcon": "",
+        "iRegDayBegin": 4,
+        "iActivityType": 62,
+        "sBriefDescImg": ""
+      },
+      "common": {
+        "vIntegralConfig": {
+          "1": {
+            "iRegisterBeginTime": 0,
+            "iRegisterEndTime": 0,
+            "iBeginTime": 1793174400,
+            "iCountdown": 1,
+            "iTime": 5,
+            "iCurIntegral": 0,
+            "iMailTemplateId": 10210,
+            "iShowCalendar": 1,
+            "vIntegralRewardConfig": {
+              "vRewardConfig": {
+                "1": {
+                  "iProgressNum": 70,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 50000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "2": {
+                  "iProgressNum": 280,
+                  "iProgressReward": [
+                    {
+                      "iID": 13004,
+                      "iNum": 100,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "3": {
+                  "iProgressNum": 700,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 100,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "4": {
+                  "iProgressNum": 980,
+                  "iProgressReward": [
+                    {
+                      "iID": 13005,
+                      "iNum": 100,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "5": {
+                  "iProgressNum": 1330,
+                  "iProgressReward": [
+                    {
+                      "iID": 14002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "6": {
+                  "iProgressNum": 1610,
+                  "iProgressReward": [
+                    {
+                      "iID": 14001,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "7": {
+                  "iProgressNum": 2030,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 100000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "8": {
+                  "iProgressNum": 2380,
+                  "iProgressReward": [
+                    {
+                      "iID": 47,
+                      "iNum": 5,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "9": {
+                  "iProgressNum": 2800,
+                  "iProgressReward": [
+                    {
+                      "iID": 13005,
+                      "iNum": 200,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "10": {
+                  "iProgressNum": 3290,
+                  "iProgressReward": [
+                    {
+                      "iID": 10008,
+                      "iNum": 10,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "11": {
+                  "iProgressNum": 4620,
+                  "iProgressReward": [
+                    {
+                      "iID": 37,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "12": {
+                  "iProgressNum": 5040,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 200,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "13": {
+                  "iProgressNum": 5530,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 300000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "14": {
+                  "iProgressNum": 5950,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 300,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "15": {
+                  "iProgressNum": 6440,
+                  "iProgressReward": [
+                    {
+                      "iID": 10013,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "16": {
+                  "iProgressNum": 7000,
+                  "iProgressReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "17": {
+                  "iProgressNum": 7700,
+                  "iProgressReward": [
+                    {
+                      "iID": 37,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "18": {
+                  "iProgressNum": 8400,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 400,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "19": {
+                  "iProgressNum": 9100,
+                  "iProgressReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "20": {
+                  "iProgressNum": 10000,
+                  "iProgressReward": [
+                    {
+                      "iID": 37,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "21": {
+                  "iProgressNum": 11000,
+                  "iProgressReward": [
+                    {
+                      "iID": 15001,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "22": {
+                  "iProgressNum": 12000,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 500,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "23": {
+                  "iProgressNum": 13000,
+                  "iProgressReward": [
+                    {
+                      "iID": 37,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "24": {
+                  "iProgressNum": 15000,
+                  "iProgressReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "25": {
+                  "iProgressNum": 17000,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 500,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "26": {
+                  "iProgressNum": 19000,
+                  "iProgressReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "27": {
+                  "iProgressNum": 21000,
+                  "iProgressReward": [
+                    {
+                      "iID": 15001,
+                      "iNum": 3,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "28": {
+                  "iProgressNum": 24000,
+                  "iProgressReward": [
+                    {
+                      "iID": 37,
+                      "iNum": 3,
+                      "iParam": 0
+                    }
+                  ]
+                }
+              }
+            },
+            "iUnLockStage": 1001008
+          }
+        }
+      },
+      "client": {
+        "vConfig": {
+          "1": {
+            "iTrailerShow": "zgame/activity/Integral/activity_pic_shrine_02_new_all.png",
+            "iTrailerBaseShow": "zgame/activity/EventCalendar/activity_btn_shrine_01_all.png",
+            "iActIntegralShow": "zgame/activity/NewIntergral/activity_pic_shrine_03_new_all.png",
+            "iActIntegralBaseShow": "zgame/activity/EventCalendar/activity_btn_shrine_01_all.png",
+            "iTrailerTitle": "LANG_STRID_IntegralReward_3",
+            "iTrailerSubtitle": "LANG_STRID_IntegralReward_7",
+            "iActivitySubtitle": "LANG_STRID_IntegralReward_11",
+            "iRewardSubtitle": "LANG_STRID_IntegralReward_15",
+            "iActivityBackgroundImage": "zgame/activity/Integral/activity_pic_shrine_01_new_all.jpg",
+            "iTrailerBackgroundImage": "zgame/activity/Integral/activity_pic_shrine_01_new_all.jpg",
+            "iMarkTypeNewBeginTime": 0,
+            "iMarkTypeNewEndTime": 0,
+            "iMarkTypeHotBeginTime": 0,
+            "iMarkTypeHotEndTime": 0,
+            "sMarkTypeNewPic": "",
+            "sMarkTypeHotPic": "",
+            "sShowColour": "47;92;153",
+            "sGetConditionTitle": "LANG_STRID_IntegralReward_17",
+            "sGetConditionContent": "LANG_STRID_IntegralReward_20",
+            "sCalendarAddress": "zgame/activity/activity_btn_draw_all_9Patch_103_0_33_0.png",
+            "vShowRewardConfig": {
+              "vShowReward": {
+                "1": {
+                  "iShowReward": [
+                    {
+                      "iID": 37,
+                      "iNum": 3,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "2": {
+                  "iShowReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                }
+              }
+            },
+            "vGetFormConfig": {
+              "vFormContentConfig": {
+                "1": "LANG_STRID_IntegralReward_25;LANG_STRID_IntegralReward_27;LANG_STRID_IntegralReward_28;LANG_STRID_IntegralReward_lord3;LANG_STRID_IntegralReward_29;LANG_STRID_IntegralReward_29_lord;LANG_STRID_IntegralReward_30;LANG_STRID_IntegralReward_30_lord|LANG_STRID_IntegralReward_22;1;10;20;150;450;500;1200",
+                "2": "LANG_STRID_summonitem_01;LANG_STRID_summoncrystal_01;LANG_STRID_summoncrystal_03;LANG_STRID_summoncrystal_02|LANG_STRID_IntegralReward_22;20;60;180"
+              }
+            },
+            "iShowItemId": 9103
+          }
+        }
+      }
+    },
+    "2610101012": {
+      "record": {
+        "bShowTimer": false,
+        "sJumpUI": "",
+        "bIsMajor": false,
+        "bHideJumpButton": false,
+        "sBriefDescImgLua": "",
+        "sTitle": "\u8363\u8000\u957f\u5eca",
+        "mMultiLanguage": {
+          "LANG_STRID_IntegralReward_60": "\u8fdb\u9636",
+          "LANG_STRID_skillupgrade_03": "3\u6b21",
+          "LANG_STRID_IntegralReward_45": "5\u661f\u5347\u81f36\u661f",
+          "LANG_STRID_IntegralReward_15": "\u5927\u5956",
+          "LANG_STRID_IntegralReward_42": "2\u661f\u5347\u81f33\u661f",
+          "LANG_STRID_IntegralReward_56": "3\u9636",
+          "LANG_STRID_skillupgrade_15": "15\u6b21",
+          "LANG_STRID_skillupgrade_12": "12\u6b21",
+          "LANG_STRID_IntegralReward_23": "\u63d0\u5347\u7b49\u7ea7",
+          "LANG_STRID_skillupgrade_02": "2\u6b21",
+          "LANG_STRID_IntegralReward_31": "4\u7ea7",
+          "LANG_STRID_IntegralReward_23;LANG_STRID_IntegralReward_35;LANG_STRID_IntegralReward_36;LANG_STRID_IntegralReward_37;LANG_STRID_IntegralReward_38;LANG_STRID_IntegralReward_39;LANG_STRID_IntegralReward_40|LANG_STRID_IntegralReward_22;1;1;2;3;6;8": "LANG_STRID_IntegralReward_23;LANG_STRID_IntegralReward_35;LANG_STRID_IntegralReward_36;LANG_STRID_IntegralReward_37;LANG_STRID_IntegralReward_38;LANG_STRID_IntegralReward_39;LANG_STRID_IntegralReward_40|LANG_STRID_IntegralReward_22;1;1;2;3;6;8",
+          "LANG_STRID_skillupgrade_04": "4\u6b21",
+          "LANG_STRID_skillupgrade_07": "7\u6b21",
+          "LANG_STRID_IntegralReward_59": "6\u9636",
+          "LANG_STRID_IntegralReward_28": "3\u661f",
+          "LANG_STRID_summonitem_01": "\u9053\u5177",
+          "LANG_STRID_summoncrystal_01": "\u7a00\u6709\u53ec\u5524\u6c34\u6676",
+          "LANG_STRID_IntegralReward_34": "16\u7ea7",
+          "LANG_STRID_IntegralReward_58": "5\u9636",
+          "LANG_STRID_IntegralReward_46": "\u666e\u901a",
+          "LANG_STRID_skillupgrade_08": "8\u6b21",
+          "LANG_STRID_IntegralReward_50": "\u795e\u5723",
+          "LANG_STRID_IntegralReward_29": "4\u661f",
+          "LANG_STRID_skillupgrade_13": "13\u6b21",
+          "LANG_STRID_IntegralReward_40": "51-60\u7ea7",
+          "LANG_STRID_IntegralReward_47": "\u9ad8\u7ea7",
+          "LANG_STRID_skillupgrade_09": "9\u6b21",
+          "LANG_STRID_IntegralReward_62": "\u7a00\u6709",
+          "LANG_STRID_IntegralReward_44": "4\u661f\u5347\u81f35\u661f",
+          "LANG_STRID_IntegralReward_57": "4\u9636",
+          "LANG_STRID_skillupgrade_16": "16\u6b21",
+          "LANG_STRID_IntegralReward_24;LANG_STRID_IntegralReward_41;LANG_STRID_IntegralReward_42;LANG_STRID_IntegralReward_43;LANG_STRID_IntegralReward_44;LANG_STRID_IntegralReward_45|LANG_STRID_IntegralReward_22;5;15;50;100;300": "LANG_STRID_IntegralReward_24;LANG_STRID_IntegralReward_41;LANG_STRID_IntegralReward_42;LANG_STRID_IntegralReward_43;LANG_STRID_IntegralReward_44;LANG_STRID_IntegralReward_45|LANG_STRID_IntegralReward_22;5;15;50;100;300",
+          "LANG_STRID_IntegralReward_17": "\u79ef\u5206\u83b7\u5f97\u6761\u4ef6",
+          "LANG_STRID_skillupgrade_01": "1\u6b21",
+          "LANG_STRID_IntegralReward_53": "\u662f\u65f6\u5019\u5f3a\u5316\u4f60\u7684\u82f1\u96c4\u4e86\uff01\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\u5e76\u83b7\u5f97\u5de8\u989d\u5956\u52b1\uff01",
+          "LANG_STRID_summoncrystal_04": "\u94bb\u77f3",
+          "LANG_STRID_IntegralReward_52": "\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_54": "1\u9636",
+          "LANG_STRID_IntegralReward_43": "3\u661f\u5347\u81f34\u661f",
+          "LANG_STRID_IntegralReward_37": "21-30\u7ea7",
+          "LANG_STRID_IntegralReward_35": "1-10\u7ea7",
+          "LANG_STRID_IntegralReward_5": "\u8363\u8000\u957f\u5eca",
+          "LANG_STRID_IntegralReward_64": "\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_49": "\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_38": "31-40\u7ea7",
+          "LANG_STRID_IntegralReward_66": "\u4e0a\u53e4\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_60;LANG_STRID_IntegralReward_54;LANG_STRID_IntegralReward_55;LANG_STRID_IntegralReward_56;LANG_STRID_IntegralReward_57;LANG_STRID_IntegralReward_58;LANG_STRID_IntegralReward_59|LANG_STRID_IntegralReward_61;1;1;4;7;10;14;LANG_STRID_IntegralReward_62;1;3;6;8;22;45;LANG_STRID_IntegralReward_63;2;6;11;16;36;80;LANG_STRID_IntegralReward_64;3;10;15;25;60;135;": "LANG_STRID_IntegralReward_60;LANG_STRID_IntegralReward_54;LANG_STRID_IntegralReward_55;LANG_STRID_IntegralReward_56;LANG_STRID_IntegralReward_57;LANG_STRID_IntegralReward_58;LANG_STRID_IntegralReward_59|LANG_STRID_IntegralReward_61;1;1;4;7;10;14;LANG_STRID_IntegralReward_62;1;3;6;8;22;45;LANG_STRID_IntegralReward_63;2;6;11;16;36;80;LANG_STRID_IntegralReward_64;3;10;15;25;60;135;",
+          "LANG_STRID_IntegralReward_24": "\u63d0\u5347\u661f\u7ea7",
+          "LANG_STRID_IntegralReward_63": "\u53f2\u8bd7",
+          "LANG_STRID_IntegralReward_25": "\u661f\u7ea7",
+          "LANG_STRID_IntegralReward_65": "\u795e\u8bdd",
+          "LANG_STRID_summoncrystal_02": "\u4f20\u8bf4\u53ec\u5524\u6c34\u6676",
+          "LANG_STRID_skillupgrade_14": "14\u6b21",
+          "LANG_STRID_IntegralReward_41": "1\u661f\u5347\u81f32\u661f",
+          "LANG_STRID_IntegralReward_61": "\u7cbe\u82f1",
+          "LANG_STRID_IntegralRewardnew_52": "\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\uff0c\u5347\u7ea7\u6280\u80fd\uff0c\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_39": "41-50\u7ea7",
+          "LANG_STRID_IntegralReward_55": "2\u9636",
+          "LANG_STRID_IntegralReward_33": "12\u7ea7",
+          "LANG_STRID_IntegralReward_22": "\u79ef\u5206",
+          "LANG_STRID_skillupgrade_05": "5\u6b21",
+          "LANG_STRID_skillupgrade_06": "6\u6b21",
+          "LANG_STRID_IntegralReward_48": "\u7a00\u6709",
+          "LANG_STRID_IntegralReward_36": "11-20\u7ea7",
+          "LANG_STRID_skillupgrade_10": "10\u6b21",
+          "LANG_STRID_IntegralReward_skill01;LANG_STRID_IntegralReward_48;LANG_STRID_IntegralReward_63;LANG_STRID_IntegralReward_64|LANG_STRID_skillupgrade_01;1;1;2;LANG_STRID_skillupgrade_02;1;1;2;LANG_STRID_skillupgrade_03;2;3;5;LANG_STRID_skillupgrade_04;2;5;5;LANG_STRID_skillupgrade_05;8;60;7;LANG_STRID_skillupgrade_06;8;60;10;LANG_STRID_skillupgrade_07;10;65;140;LANG_STRID_skillupgrade_08;12;65;145;LANG_STRID_skillupgrade_09;-;65;150;LANG_STRID_skillupgrade_10;-;70;150;LANG_STRID_skillupgrade_11;-;-;155;LANG_STRID_skillupgrade_12;-;-;155;LANG_STRID_skillupgrade_13;-;-;155;LANG_STRID_skillupgrade_14;-;-;160;LANG_STRID_skillupgrade_15;-;-;160;LANG_STRID_skillupgrade_16;-;-;170": "LANG_STRID_IntegralReward_skill01;LANG_STRID_IntegralReward_48;LANG_STRID_IntegralReward_63;LANG_STRID_IntegralReward_64|LANG_STRID_skillupgrade_01;1;1;2;LANG_STRID_skillupgrade_02;1;1;2;LANG_STRID_skillupgrade_03;2;3;5;LANG_STRID_skillupgrade_04;2;5;5;LANG_STRID_skillupgrade_05;8;60;7;LANG_STRID_skillupgrade_06;8;60;10;LANG_STRID_skillupgrade_07;10;65;140;LANG_STRID_skillupgrade_08;12;65;145;LANG_STRID_skillupgrade_09;-;65;150;LANG_STRID_skillupgrade_10;-;70;150;LANG_STRID_skillupgrade_11;-;-;155;LANG_STRID_skillupgrade_12;-;-;155;LANG_STRID_skillupgrade_13;-;-;155;LANG_STRID_skillupgrade_14;-;-;160;LANG_STRID_skillupgrade_15;-;-;160;LANG_STRID_skillupgrade_16;-;-;170",
+          "LANG_STRID_IntegralReward_27": "2\u661f",
+          "LANG_STRID_IntegralReward_51": "\u88c5\u5907",
+          "LANG_STRID_IntegralRewardnew_53": "\u662f\u65f6\u5019\u5f3a\u5316\u4f60\u7684\u82f1\u96c4\u4e86\uff01\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\uff0c\u5347\u7ea7\u6280\u80fd\u5e76\u83b7\u5f97\u5de8\u989d\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_32": "8\u7ea7",
+          "LANG_STRID_IntegralReward_skill01": "\u6280\u80fd\u5347\u7ea7\u6b21\u6570",
+          "LANG_STRID_summoncrystal_03": "\u8fdc\u53e4\u53ec\u5524\u6c34\u6676",
+          "LANG_STRID_skillupgrade_11": "11\u6b21",
+          "LANG_STRID_IntegralReward_30": "5\u661f",
+          "LANG_STRID_IntegralReward_26": "1\u661f",
+          "LANG_STRID_IntegralReward_67": "\u4e0a\u53e4\u795e\u8bdd"
+        },
+        "iClientShowOpenStage": 0,
+        "mDownloadPictureCDN": {},
+        "bShowOnLogin": false,
+        "iRegTimeBegin": 0,
+        "iEndTime": 1798703998,
+        "sRewardView": "15002;8|zgame/activity/activity_btn_calendartips_all.png",
+        "bIsTop": false,
+        "sCDNCountry": "",
+        "iShowActivityControl": true,
+        "iActivityPicPos": 0,
+        "bIsRecommend": false,
+        "iActivityShowOrder": 0,
+        "iActivityCategory": 0,
+        "iRegTimeEnd": 0,
+        "iMarkType": 0,
+        "iJumpType": 0,
+        "iActivitySpecialPriority": 0,
+        "iShowTimeBegin": 1716278400,
+        "bShowReddot": false,
+        "sDetailPic": "",
+        "sTabDesc": "",
+        "stMarkTypeData": {
+          "iMarkTypeNewEndTime": 0,
+          "iMarkTypeNewBeginTime": 0,
+          "sMarkTypeHotPic": "",
+          "sMarkTypeNewPic": "",
+          "iMarkTypeHotEndTime": 0,
+          "iMarkTypeHotBeginTime": 0
+        },
+        "iRegDayEnd": 0,
+        "sLoginAdvertisementParamLua": "",
+        "mSubTitle": {},
+        "sBriefDesc": "\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\uff0c\u5347\u7ea7\u6280\u80fd\uff0c\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+        "stShopParam": {
+          "sPic": "",
+          "bShowInShop": false,
+          "sDesc": ""
+        },
+        "sDetailDesc": "",
+        "iRecommendDays": 0,
+        "iBeginTime": 1716278400,
+        "iEntry": 0,
+        "iShowTimeEnd": 1798703998,
+        "sActivityPic": "",
+        "iMinLevel": 0,
+        "stMainCityIcon": {
+          "iPosType": 0,
+          "iPrior": 0,
+          "sIcon": "",
+          "sName": "",
+          "bEffect": false,
+          "iDisplayType": 0
+        },
+        "sActBanner": "",
+        "sJumpURL": "",
+        "iMaxLevel": 0,
+        "mRelativeActivityId": {},
+        "mDownloadPicture": {},
+        "bShowInList": true,
+        "iActivityPriority": 0,
+        "iActivityId": 2610101012,
+        "iCornerMarkType": 0,
+        "sIcon": "",
+        "iRegDayBegin": 4,
+        "iActivityType": 62,
+        "sBriefDescImg": ""
+      },
+      "common": {
+        "vIntegralConfig": {
+          "3": {
+            "iRegisterBeginTime": 0,
+            "iRegisterEndTime": 0,
+            "iBeginTime": 1793865600,
+            "iCountdown": 1,
+            "iTime": 11,
+            "iCurIntegral": 0,
+            "iMailTemplateId": 10207,
+            "iShowCalendar": 1,
+            "vIntegralRewardConfig": {
+              "vRewardConfig": {
+                "1": {
+                  "iProgressNum": 100,
+                  "iProgressReward": [
+                    {
+                      "iID": 13004,
+                      "iNum": 100,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "2": {
+                  "iProgressNum": 300,
+                  "iProgressReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "3": {
+                  "iProgressNum": 700,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 40000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "4": {
+                  "iProgressNum": 1200,
+                  "iProgressReward": [
+                    {
+                      "iID": 13005,
+                      "iNum": 100,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "5": {
+                  "iProgressNum": 1800,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 80000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "6": {
+                  "iProgressNum": 2600,
+                  "iProgressReward": [
+                    {
+                      "iID": 2001,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "7": {
+                  "iProgressNum": 3400,
+                  "iProgressReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "8": {
+                  "iProgressNum": 4400,
+                  "iProgressReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "9": {
+                  "iProgressNum": 5500,
+                  "iProgressReward": [
+                    {
+                      "iID": 18006,
+                      "iNum": 5,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "10": {
+                  "iProgressNum": 6800,
+                  "iProgressReward": [
+                    {
+                      "iID": 17,
+                      "iNum": 50,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "11": {
+                  "iProgressNum": 8100,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 100,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "12": {
+                  "iProgressNum": 10000,
+                  "iProgressReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "13": {
+                  "iProgressNum": 12500,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 100000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "14": {
+                  "iProgressNum": 15000,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 100,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "15": {
+                  "iProgressNum": 17500,
+                  "iProgressReward": [
+                    {
+                      "iID": 2001,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "16": {
+                  "iProgressNum": 20000,
+                  "iProgressReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                }
+              }
+            },
+            "iUnLockStage": 1002002
+          }
+        }
+      },
+      "client": {
+        "vConfig": {
+          "3": {
+            "iTrailerShow": "zgame/activity/Integral/activity_pic_honour_03_new_all.png",
+            "iTrailerBaseShow": "zgame/activity/EventCalendar/activity_btn_honour_01_all.png",
+            "iActIntegralShow": "zgame/activity/NewIntergral/activity_pic_honour_05_new_all.png",
+            "iActIntegralBaseShow": "zgame/activity/EventCalendar/activity_btn_honour_01_all.png",
+            "iTrailerTitle": "LANG_STRID_IntegralReward_5",
+            "iTrailerSubtitle": "LANG_STRID_IntegralRewardnew_53",
+            "iActivitySubtitle": "LANG_STRID_IntegralRewardnew_52",
+            "iRewardSubtitle": "LANG_STRID_IntegralReward_15",
+            "iActivityBackgroundImage": "zgame/activity/Integral/activity_pic_honour_01_new_all.jpg",
+            "iTrailerBackgroundImage": "zgame/activity/Integral/activity_pic_honour_01_new_all.jpg",
+            "iMarkTypeNewBeginTime": 0,
+            "iMarkTypeNewEndTime": 0,
+            "iMarkTypeHotBeginTime": 0,
+            "iMarkTypeHotEndTime": 0,
+            "sMarkTypeNewPic": "",
+            "sMarkTypeHotPic": "",
+            "sShowColour": "187;145;0",
+            "sGetConditionTitle": "LANG_STRID_IntegralReward_17",
+            "sGetConditionContent": "LANG_STRID_IntegralRewardnew_52",
+            "sCalendarAddress": "zgame/activity/activity_btn_glory_all_9Patch_103_0_33_0.png",
+            "vShowRewardConfig": {
+              "vShowReward": {
+                "1": {
+                  "iShowReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "2": {
+                  "iShowReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                }
+              }
+            },
+            "vGetFormConfig": {
+              "vFormContentConfig": {
+                "1": "LANG_STRID_IntegralReward_23;LANG_STRID_IntegralReward_35;LANG_STRID_IntegralReward_36;LANG_STRID_IntegralReward_37;LANG_STRID_IntegralReward_38;LANG_STRID_IntegralReward_39;LANG_STRID_IntegralReward_40|LANG_STRID_IntegralReward_22;1;1;2;3;6;8",
+                "2": "LANG_STRID_IntegralReward_24;LANG_STRID_IntegralReward_41;LANG_STRID_IntegralReward_42;LANG_STRID_IntegralReward_43;LANG_STRID_IntegralReward_44;LANG_STRID_IntegralReward_45|LANG_STRID_IntegralReward_22;5;15;50;100;300",
+                "3": "LANG_STRID_IntegralReward_60;LANG_STRID_IntegralReward_54;LANG_STRID_IntegralReward_55;LANG_STRID_IntegralReward_56;LANG_STRID_IntegralReward_57;LANG_STRID_IntegralReward_58;LANG_STRID_IntegralReward_59|LANG_STRID_IntegralReward_61;1;1;4;7;10;14;LANG_STRID_IntegralReward_62;1;3;6;8;22;45;LANG_STRID_IntegralReward_63;2;6;11;16;36;80;LANG_STRID_IntegralReward_64;3;10;15;25;60;135;",
+                "4": "LANG_STRID_IntegralReward_skill01;LANG_STRID_IntegralReward_48;LANG_STRID_IntegralReward_63;LANG_STRID_IntegralReward_64|LANG_STRID_skillupgrade_01;1;1;2;LANG_STRID_skillupgrade_02;1;1;2;LANG_STRID_skillupgrade_03;2;3;5;LANG_STRID_skillupgrade_04;2;5;5;LANG_STRID_skillupgrade_05;8;60;7;LANG_STRID_skillupgrade_06;8;60;10;LANG_STRID_skillupgrade_07;10;65;140;LANG_STRID_skillupgrade_08;12;65;145;LANG_STRID_skillupgrade_09;-;65;150;LANG_STRID_skillupgrade_10;-;70;150;LANG_STRID_skillupgrade_11;-;-;155;LANG_STRID_skillupgrade_12;-;-;155;LANG_STRID_skillupgrade_13;-;-;155;LANG_STRID_skillupgrade_14;-;-;160;LANG_STRID_skillupgrade_15;-;-;160;LANG_STRID_skillupgrade_16;-;-;170"
+              }
+            },
+            "iShowItemId": 9101
+          }
+        }
+      }
+    },
+    "2610101004": {
+      "record": {
+        "bShowTimer": false,
+        "sJumpUI": "",
+        "bIsMajor": false,
+        "bHideJumpButton": false,
+        "sBriefDescImgLua": "",
+        "sTitle": "\u52c7\u8005\u5f81\u9014",
+        "mMultiLanguage": {
+          "LANG_STRID_IntegralReward_72": "\u662f\u65f6\u5019\u53bb\u83b7\u53d6\u66f4\u591a\u7684\u88c5\u5907\u548c\u795e\u5668\u4e86\uff01\u5728\u88c5\u5907\u526f\u672c\u548c\u795e\u5668\u6750\u6599\u526f\u672c\u5185\u641c\u5bfb\u88c5\u5907\u548c\u795e\u5668\u6253\u9020\u6750\u6599\uff0c\u8d62\u5f97\u4e0d\u53ef\u601d\u8bae\u7684\u5927\u5956\uff01\u8bf7\u5148\u901a\u8fc74-6\u624d\u53ef\u5f00\u542f\u88c5\u5907\u526f\u672c\u3002",
+          "LANG_STRID_IntegralReward_71": "\u5728\u88c5\u5907\u526f\u672c\u548c\u795e\u5668\u6750\u6599\u526f\u672c\u5185\u641c\u5bfb\u88c5\u5907\u548c\u795e\u5668\u6253\u9020\u6750\u6599\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_38": "31-40\u7ea7",
+          "LANG_STRID_IntegralReward_51;LANG_STRID_IntegralReward_48;LANG_STRID_IntegralReward_63;LANG_STRID_IntegralReward_64;LANG_STRID_IntegralReward_65;LANG_STRID_IntegralReward_66;LANG_STRID_IntegralReward_67|LANG_STRID_IntegralReward_22;3;7;15;20;20;20": "LANG_STRID_IntegralReward_51;LANG_STRID_IntegralReward_48;LANG_STRID_IntegralReward_63;LANG_STRID_IntegralReward_64;LANG_STRID_IntegralReward_65;LANG_STRID_IntegralReward_66;LANG_STRID_IntegralReward_67|LANG_STRID_IntegralReward_22;3;7;15;20;20;20",
+          "LANG_STRID_IntegralReward_62": "\u7a00\u6709",
+          "LANG_STRID_IntegralReward_44": "4\u661f\u5347\u81f35\u661f",
+          "LANG_STRID_IntegralReward_45": "5\u661f\u5347\u81f36\u661f",
+          "LANG_STRID_IntegralReward_57": "4\u9636",
+          "LANG_STRID_IntegralReward_42": "2\u661f\u5347\u81f33\u661f",
+          "LANG_STRID_IntegralReward_56": "3\u9636",
+          "LANG_STRID_IntegralReward_49": "\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_53": "\u662f\u65f6\u5019\u5f3a\u5316\u4f60\u7684\u82f1\u96c4\u4e86\uff01\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\u5e76\u83b7\u5f97\u5de8\u989d\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_23": "\u63d0\u5347\u7b49\u7ea7",
+          "LANG_STRID_IntegralReward_31": "4\u7ea7",
+          "LANG_STRID_IntegralReward_17": "\u79ef\u5206\u83b7\u5f97\u6761\u4ef6",
+          "LANG_STRID_IntegralReward_52": "\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_25": "\u661f\u7ea7",
+          "LANG_STRID_IntegralReward_59": "6\u9636",
+          "LANG_STRID_IntegralReward_43": "3\u661f\u5347\u81f34\u661f",
+          "LANG_STRID_IntegralReward_28": "3\u661f",
+          "LANG_STRID_IntegralReward_35": "1-10\u7ea7",
+          "LANG_STRID_IntegralReward_47": "\u9ad8\u7ea7",
+          "LANG_STRID_Meteorite_01": "\u9668\u661f",
+          "LANG_STRID_IntegralReward_64": "\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_48": "\u7a00\u6709",
+          "LANG_STRID_IntegralReward_66": "\u4e0a\u53e4\u4f20\u8bf4",
+          "LANG_STRID_Meteorite_01;LANG_STRID_IntegralReward_63;LANG_STRID_IntegralReward_64;LANG_STRID_IntegralReward_65|LANG_STRID_IntegralReward_22;2;4;6": "LANG_STRID_Meteorite_01;LANG_STRID_IntegralReward_63;LANG_STRID_IntegralReward_64;LANG_STRID_IntegralReward_65|LANG_STRID_IntegralReward_22;2;4;6",
+          "LANG_STRID_IntegralReward_34": "16\u7ea7",
+          "LANG_STRID_IntegralReward_24": "\u63d0\u5347\u661f\u7ea7",
+          "LANG_STRID_IntegralReward_27": "2\u661f",
+          "LANG_STRID_IntegralReward_65": "\u795e\u8bdd",
+          "LANG_STRID_IntegralReward_58": "5\u9636",
+          "LANG_STRID_IntegralReward_46": "\u666e\u901a",
+          "LANG_STRID_IntegralReward_41": "1\u661f\u5347\u81f32\u661f",
+          "LANG_STRID_IntegralReward_61": "\u7cbe\u82f1",
+          "LANG_STRID_IntegralReward_50": "\u795e\u5723",
+          "LANG_STRID_IntegralReward_39": "41-50\u7ea7",
+          "LANG_STRID_IntegralReward_55": "2\u9636",
+          "LANG_STRID_IntegralReward_15": "\u5927\u5956",
+          "LANG_STRID_IntegralReward_22": "\u79ef\u5206",
+          "LANG_STRID_IntegralReward_37": "21-30\u7ea7",
+          "LANG_STRID_IntegralReward_33": "12\u7ea7",
+          "LANG_STRID_IntegralReward_69": "\u795e\u5668",
+          "LANG_STRID_IntegralReward_36": "11-20\u7ea7",
+          "LANG_STRID_IntegralReward_29": "4\u661f",
+          "LANG_STRID_IntegralReward_54": "1\u9636",
+          "LANG_STRID_IntegralReward_26": "1\u661f",
+          "LANG_STRID_IntegralReward_70": "\u901a\u8fc7\u88c5\u5907\u526f\u672cI\uff0c\u88c5\u5907\u526f\u672cII\uff0c\u88c5\u5907\u526f\u672cIII\uff0c\u795e\u5668\u6750\u6599\u526f\u672c\u83b7\u5f97\u88c5\u5907\u548c\u795e\u5668\u6253\u9020\u6750\u6599\uff0c\u8d62\u53d6\u79ef\u5206\u3002\u79ef\u5206\u8d8a\u591a\uff0c\u8d62\u53d6\u7684\u5956\u52b1\u8d8a\u591a\uff01",
+          "LANG_STRID_IntegralReward_6": "\u52c7\u8005\u5f81\u9014",
+          "LANG_STRID_IntegralReward_60": "\u8fdb\u9636",
+          "LANG_STRID_IntegralReward_51": "\u88c5\u5907",
+          "LANG_STRID_IntegralReward_40": "51-60\u7ea7",
+          "LANG_STRID_IntegralReward_32": "8\u7ea7",
+          "LANG_STRID_IntegralReward_30": "5\u661f",
+          "LANG_STRID_IntegralReward_63": "\u53f2\u8bd7",
+          "LANG_STRID_IntegralReward_67": "\u4e0a\u53e4\u795e\u8bdd"
+        },
+        "iClientShowOpenStage": 0,
+        "mDownloadPictureCDN": {},
+        "bShowOnLogin": false,
+        "iRegTimeBegin": 0,
+        "iEndTime": 1798703998,
+        "sRewardView": "37;8|zgame/activity/activity_btn_calendartips_all.png",
+        "bIsTop": false,
+        "sCDNCountry": "",
+        "iShowActivityControl": true,
+        "iActivityPicPos": 0,
+        "bIsRecommend": false,
+        "iActivityShowOrder": 0,
+        "iActivityCategory": 0,
+        "iRegTimeEnd": 0,
+        "iMarkType": 0,
+        "iJumpType": 0,
+        "iActivitySpecialPriority": 0,
+        "iShowTimeBegin": 1716278400,
+        "bShowReddot": false,
+        "sDetailPic": "",
+        "sTabDesc": "",
+        "stMarkTypeData": {
+          "iMarkTypeNewEndTime": 0,
+          "iMarkTypeNewBeginTime": 0,
+          "sMarkTypeHotPic": "",
+          "sMarkTypeNewPic": "",
+          "iMarkTypeHotEndTime": 0,
+          "iMarkTypeHotBeginTime": 0
+        },
+        "iRegDayEnd": 0,
+        "sLoginAdvertisementParamLua": "",
+        "mSubTitle": {},
+        "sBriefDesc": "\u5728\u88c5\u5907\u526f\u672c\u548c\u795e\u5668\u6750\u6599\u526f\u672c\u5185\u641c\u5bfb\u88c5\u5907\u548c\u795e\u5668\u6253\u9020\u6750\u6599\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+        "stShopParam": {
+          "sPic": "",
+          "bShowInShop": false,
+          "sDesc": ""
+        },
+        "sDetailDesc": "",
+        "iRecommendDays": 0,
+        "iBeginTime": 1716278400,
+        "iEntry": 0,
+        "iShowTimeEnd": 1798703998,
+        "sActivityPic": "",
+        "iMinLevel": 0,
+        "stMainCityIcon": {
+          "iPosType": 0,
+          "iPrior": 0,
+          "sIcon": "",
+          "sName": "",
+          "bEffect": false,
+          "iDisplayType": 0
+        },
+        "sActBanner": "",
+        "sJumpURL": "",
+        "iMaxLevel": 0,
+        "mRelativeActivityId": {},
+        "mDownloadPicture": {},
+        "bShowInList": true,
+        "iActivityPriority": 0,
+        "iActivityId": 2610101004,
+        "iCornerMarkType": 0,
+        "sIcon": "",
+        "iRegDayBegin": 4,
+        "iActivityType": 62,
+        "sBriefDescImg": ""
+      },
+      "common": {
+        "vIntegralConfig": {
+          "4": {
+            "iRegisterBeginTime": 0,
+            "iRegisterEndTime": 0,
+            "iBeginTime": 1793260800,
+            "iCountdown": 1,
+            "iTime": 4,
+            "iCurIntegral": 0,
+            "iMailTemplateId": 10208,
+            "iShowCalendar": 1,
+            "vIntegralRewardConfig": {
+              "vRewardConfig": {
+                "1": {
+                  "iProgressNum": 150,
+                  "iProgressReward": [
+                    {
+                      "iID": 13001,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "2": {
+                  "iProgressNum": 350,
+                  "iProgressReward": [
+                    {
+                      "iID": 1001,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "3": {
+                  "iProgressNum": 600,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 20,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "4": {
+                  "iProgressNum": 900,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 50000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "5": {
+                  "iProgressNum": 1300,
+                  "iProgressReward": [
+                    {
+                      "iID": 2001,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "6": {
+                  "iProgressNum": 1700,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 40,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "7": {
+                  "iProgressNum": 2200,
+                  "iProgressReward": [
+                    {
+                      "iID": 18006,
+                      "iNum": 5,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "8": {
+                  "iProgressNum": 2750,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 80000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "9": {
+                  "iProgressNum": 3400,
+                  "iProgressReward": [
+                    {
+                      "iID": 2001,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "10": {
+                  "iProgressNum": 4100,
+                  "iProgressReward": [
+                    {
+                      "iID": 2001,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "11": {
+                  "iProgressNum": 5000,
+                  "iProgressReward": [
+                    {
+                      "iID": 17,
+                      "iNum": 50,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "12": {
+                  "iProgressNum": 6000,
+                  "iProgressReward": [
+                    {
+                      "iID": 37,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "13": {
+                  "iProgressNum": 7200,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 100000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "14": {
+                  "iProgressNum": 8600,
+                  "iProgressReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "15": {
+                  "iProgressNum": 9000,
+                  "iProgressReward": [
+                    {
+                      "iID": 18006,
+                      "iNum": 5,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "16": {
+                  "iProgressNum": 12000,
+                  "iProgressReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "17": {
+                  "iProgressNum": 13500,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 100000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "18": {
+                  "iProgressNum": 15000,
+                  "iProgressReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 40,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "19": {
+                  "iProgressNum": 16500,
+                  "iProgressReward": [
+                    {
+                      "iID": 2001,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "20": {
+                  "iProgressNum": 18000,
+                  "iProgressReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                }
+              }
+            },
+            "iUnLockStage": 1001008
+          }
+        }
+      },
+      "client": {
+        "vConfig": {
+          "4": {
+            "iTrailerShow": "zgame/activity/Integral/activity_pic_journey_02_new_all.png",
+            "iTrailerBaseShow": "zgame/activity/EventCalendar/activity_btn_journey_01_all.png",
+            "iActIntegralShow": "zgame/activity/NewIntergral/activity_pic_journey_04_new_all.png",
+            "iActIntegralBaseShow": "zgame/activity/EventCalendar/activity_btn_journey_01_all.png",
+            "iTrailerTitle": "LANG_STRID_IntegralReward_6",
+            "iTrailerSubtitle": "LANG_STRID_IntegralReward_72",
+            "iActivitySubtitle": "LANG_STRID_IntegralReward_71",
+            "iRewardSubtitle": "LANG_STRID_IntegralReward_15",
+            "iActivityBackgroundImage": "zgame/activity/Integral/activity_pic_journey_01_new_all.jpg",
+            "iTrailerBackgroundImage": "zgame/activity/Integral/activity_pic_journey_01_new_all.jpg",
+            "iMarkTypeNewBeginTime": 0,
+            "iMarkTypeNewEndTime": 0,
+            "iMarkTypeHotBeginTime": 0,
+            "iMarkTypeHotEndTime": 0,
+            "sMarkTypeNewPic": "",
+            "sMarkTypeHotPic": "",
+            "sShowColour": "36;128;73",
+            "sGetConditionTitle": "LANG_STRID_IntegralReward_17",
+            "sGetConditionContent": "LANG_STRID_IntegralReward_70",
+            "sCalendarAddress": "zgame/activity/activity_btn_brush_all_9Patch_103_0_33_0.png",
+            "vShowRewardConfig": {
+              "vShowReward": {
+                "1": {
+                  "iShowReward": [
+                    {
+                      "iID": 37,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "2": {
+                  "iShowReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                }
+              }
+            },
+            "vGetFormConfig": {
+              "vFormContentConfig": {
+                "1": "LANG_STRID_IntegralReward_51;LANG_STRID_IntegralReward_48;LANG_STRID_IntegralReward_63;LANG_STRID_IntegralReward_64;LANG_STRID_IntegralReward_65;LANG_STRID_IntegralReward_66;LANG_STRID_IntegralReward_67|LANG_STRID_IntegralReward_22;3;7;15;20;20;20",
+                "2": "LANG_STRID_Meteorite_01;LANG_STRID_IntegralReward_63;LANG_STRID_IntegralReward_64;LANG_STRID_IntegralReward_65|LANG_STRID_IntegralReward_22;2;4;6"
+              }
+            },
+            "iShowItemId": 9102
+          }
+        }
+      }
+    },
+    "2024030103": {
+      "record": {
+        "bShowTimer": false,
+        "sJumpUI": "",
+        "bIsMajor": false,
+        "bHideJumpButton": false,
+        "sBriefDescImgLua": "",
+        "sTitle": "\u6bcf\u65e5\u5728\u7ebf\u5956\u52b1",
+        "mMultiLanguage": {
+          "LANG_STRID_DailyOnlineReward_countdown": "\u8ddd\u79bb\u5956\u52b1\u5237\u65b0",
+          "LANG_STRID_Claimed": "\u5df2\u9886\u53d6"
+        },
+        "iClientShowOpenStage": 0,
+        "mDownloadPictureCDN": {},
+        "bShowOnLogin": false,
+        "iRegTimeBegin": 0,
+        "iEndTime": 1906358399,
+        "sRewardView": "",
+        "bIsTop": false,
+        "sCDNCountry": "",
+        "iShowActivityControl": false,
+        "iActivityPicPos": 0,
+        "bIsRecommend": false,
+        "iActivityShowOrder": 0,
+        "iActivityCategory": 0,
+        "iRegTimeEnd": 0,
+        "iMarkType": 0,
+        "iJumpType": 0,
+        "iActivitySpecialPriority": 0,
+        "iShowTimeBegin": 1622361600,
+        "bShowReddot": false,
+        "sDetailPic": "",
+        "sTabDesc": "",
+        "stMarkTypeData": {
+          "iMarkTypeNewEndTime": 0,
+          "iMarkTypeNewBeginTime": 0,
+          "sMarkTypeHotPic": "",
+          "sMarkTypeNewPic": "",
+          "iMarkTypeHotEndTime": 0,
+          "iMarkTypeHotBeginTime": 0
+        },
+        "iRegDayEnd": 0,
+        "sLoginAdvertisementParamLua": "",
+        "mSubTitle": {},
+        "sBriefDesc": "\u65f6\u95f4\u5c31\u662f\u91d1\u94b1\uff0c\u6211\u7684\u670b\u53cb\uff01",
+        "stShopParam": {
+          "sPic": "",
+          "bShowInShop": false,
+          "sDesc": ""
+        },
+        "sDetailDesc": "",
+        "iRecommendDays": 0,
+        "iBeginTime": 1622361600,
+        "iEntry": 0,
+        "iShowTimeEnd": 1906358399,
+        "sActivityPic": "",
+        "iMinLevel": 0,
+        "stMainCityIcon": {
+          "iPosType": 0,
+          "iPrior": 0,
+          "sIcon": "",
+          "sName": "",
+          "bEffect": false,
+          "iDisplayType": 0
+        },
+        "sActBanner": "common_pic_DailyOnlineRewards",
+        "sJumpURL": "",
+        "iMaxLevel": 0,
+        "mRelativeActivityId": {},
+        "mDownloadPicture": {},
+        "bShowInList": false,
+        "iActivityPriority": 0,
+        "iActivityId": 2024030103,
+        "iCornerMarkType": 0,
+        "sIcon": "",
+        "iRegDayBegin": 0,
+        "iActivityType": 56,
+        "sBriefDescImg": ""
+      },
+      "common": {
+        "mRewardConfig": {},
+        "mGroupConfig": {
+          "1": {
+            "vGroupFlag": [
+              1,
+              10
+            ],
+            "stRewardConfig": {
+              "mGroupRewardConfig": {
+                "1": {
+                  "iReward": [
+                    {
+                      "iID": 47,
+                      "iNum": 12,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 300
+                },
+                "2": {
+                  "iReward": [
+                    {
+                      "iID": 32002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 1200
+                },
+                "3": {
+                  "iReward": [
+                    {
+                      "iID": 30801,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 2400
+                },
+                "4": {
+                  "iReward": [
+                    {
+                      "iID": 1001,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 3600
+                },
+                "5": {
+                  "iReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 8000,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 5400
+                }
+              }
+            }
+          },
+          "2": {
+            "vGroupFlag": [
+              11,
+              20
+            ],
+            "stRewardConfig": {
+              "mGroupRewardConfig": {
+                "1": {
+                  "iReward": [
+                    {
+                      "iID": 47,
+                      "iNum": 16,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 300
+                },
+                "2": {
+                  "iReward": [
+                    {
+                      "iID": 32002,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 1200
+                },
+                "3": {
+                  "iReward": [
+                    {
+                      "iID": 30801,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 2400
+                },
+                "4": {
+                  "iReward": [
+                    {
+                      "iID": 1001,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 3600
+                },
+                "5": {
+                  "iReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 12000,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 5400
+                }
+              }
+            }
+          },
+          "3": {
+            "vGroupFlag": [
+              21,
+              40
+            ],
+            "stRewardConfig": {
+              "mGroupRewardConfig": {
+                "1": {
+                  "iReward": [
+                    {
+                      "iID": 47,
+                      "iNum": 20,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 300
+                },
+                "2": {
+                  "iReward": [
+                    {
+                      "iID": 32002,
+                      "iNum": 3,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 1200
+                },
+                "3": {
+                  "iReward": [
+                    {
+                      "iID": 30802,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 2400
+                },
+                "4": {
+                  "iReward": [
+                    {
+                      "iID": 1001,
+                      "iNum": 3,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 3600
+                },
+                "5": {
+                  "iReward": [
+                    {
+                      "iID": 14,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 5400
+                }
+              }
+            }
+          },
+          "4": {
+            "vGroupFlag": [
+              41,
+              120
+            ],
+            "stRewardConfig": {
+              "mGroupRewardConfig": {
+                "1": {
+                  "iReward": [
+                    {
+                      "iID": 47,
+                      "iNum": 20,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 300
+                },
+                "2": {
+                  "iReward": [
+                    {
+                      "iID": 30913,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 1200
+                },
+                "3": {
+                  "iReward": [
+                    {
+                      "iID": 2001,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 2400
+                },
+                "4": {
+                  "iReward": [
+                    {
+                      "iID": 17,
+                      "iNum": 3,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 3600
+                },
+                "5": {
+                  "iReward": [
+                    {
+                      "iID": 14,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ],
+                  "iTime": 5400
+                }
+              }
+            }
+          }
+        }
+      },
+      "client": {
+        "iCountdown": "LANG_STRID_DailyOnlineReward_countdown",
+        "iGetReward": "LANG_STRID_Claimed"
+      }
+    },
+    "2024030109": {
+      "record": {
+        "bShowTimer": false,
+        "sJumpUI": "",
+        "bIsMajor": false,
+        "bHideJumpButton": false,
+        "sBriefDescImgLua": "",
+        "sTitle": "\u65b0\u4eba\u4fee\u884c",
+        "mMultiLanguage": {
+          "LANG_STRID_IntegralReward_47": "\u9ad8\u7ea7",
+          "LANG_STRID_IntegralReward_60": "\u8fdb\u9636",
+          "LANG_STRID_IntegralReward_39": "41-50\u7ea7",
+          "LANG_STRID_NewbieEvent_Des_02": "\u53ec\u5524\u3001\u5347\u7ea7\u3001\u5347\u661f\u3001\u8fdb\u9636\u82f1\u96c4\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1",
+          "LANG_STRID_IntegralReward_62": "\u7a00\u6709",
+          "LANG_STRID_IntegralReward_44": "4\u661f\u5347\u81f35\u661f",
+          "LANG_STRID_IntegralReward_45": "5\u661f\u5347\u81f36\u661f",
+          "LANG_STRID_IntegralReward_57": "4\u9636",
+          "LANG_STRID_IntegralReward_60;LANG_STRID_IntegralReward_54;LANG_STRID_IntegralReward_55;LANG_STRID_IntegralReward_56;LANG_STRID_IntegralReward_57;LANG_STRID_IntegralReward_58;LANG_STRID_IntegralReward_59|LANG_STRID_IntegralReward_61;1;1;4;7;10;14;LANG_STRID_IntegralReward_62;1;3;6;8;22;45;LANG_STRID_IntegralReward_63;2;6;11;16;36;80;LANG_STRID_IntegralReward_64;3;10;15;25;60;135;": "LANG_STRID_IntegralReward_60;LANG_STRID_IntegralReward_54;LANG_STRID_IntegralReward_55;LANG_STRID_IntegralReward_56;LANG_STRID_IntegralReward_57;LANG_STRID_IntegralReward_58;LANG_STRID_IntegralReward_59|LANG_STRID_IntegralReward_61;1;1;4;7;10;14;LANG_STRID_IntegralReward_62;1;3;6;8;22;45;LANG_STRID_IntegralReward_63;2;6;11;16;36;80;LANG_STRID_IntegralReward_64;3;10;15;25;60;135;",
+          "LANG_STRID_IntegralReward_17": "\u79ef\u5206\u83b7\u5f97\u6761\u4ef6",
+          "LANG_STRID_IntegralReward_42": "2\u661f\u5347\u81f33\u661f",
+          "LANG_STRID_IntegralReward_3": "\u82f1\u7075\u5723\u575b",
+          "LANG_STRID_IntegralReward_24;LANG_STRID_IntegralReward_41;LANG_STRID_IntegralReward_42;LANG_STRID_IntegralReward_43;LANG_STRID_IntegralReward_44;LANG_STRID_IntegralReward_45|LANG_STRID_IntegralReward_22;5;15;50;100;300": "LANG_STRID_IntegralReward_24;LANG_STRID_IntegralReward_41;LANG_STRID_IntegralReward_42;LANG_STRID_IntegralReward_43;LANG_STRID_IntegralReward_44;LANG_STRID_IntegralReward_45|LANG_STRID_IntegralReward_22;5;15;50;100;300",
+          "LANG_STRID_IntegralReward_20": "\u901a\u8fc7\u53ec\u5524\u83b7\u5f97\u82f1\u96c4\uff0c\u8d62\u53d6\u79ef\u5206\u3002",
+          "LANG_STRID_IntegralReward_49": "\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_37": "21-30\u7ea7",
+          "LANG_STRID_IntegralReward_53": "\u662f\u65f6\u5019\u5f3a\u5316\u4f60\u7684\u82f1\u96c4\u4e86\uff01\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\u5e76\u83b7\u5f97\u5de8\u989d\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_23": "\u63d0\u5347\u7b49\u7ea7",
+          "LANG_STRID_IntegralReward_25;LANG_STRID_IntegralReward_27;LANG_STRID_IntegralReward_28;LANG_STRID_IntegralReward_lord3;LANG_STRID_IntegralReward_29;LANG_STRID_IntegralReward_29_lord;LANG_STRID_IntegralReward_30;LANG_STRID_IntegralReward_30_lord|LANG_STRID_IntegralReward_22;1;10;20;150;450;500;1200": "LANG_STRID_IntegralReward_25;LANG_STRID_IntegralReward_27;LANG_STRID_IntegralReward_28;LANG_STRID_IntegralReward_lord3;LANG_STRID_IntegralReward_29;LANG_STRID_IntegralReward_29_lord;LANG_STRID_IntegralReward_30;LANG_STRID_IntegralReward_30_lord|LANG_STRID_IntegralReward_22;1;10;20;150;450;500;1200",
+          "LANG_STRID_IntegralReward_11": "\u53ec\u5524\u82f1\u96c4\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_29_lord": "4\u661f\u53f2\u8bd7\u9886\u4e3b",
+          "LANG_STRID_IntegralReward_23;LANG_STRID_IntegralReward_35;LANG_STRID_IntegralReward_36;LANG_STRID_IntegralReward_37;LANG_STRID_IntegralReward_38;LANG_STRID_IntegralReward_39;LANG_STRID_IntegralReward_40|LANG_STRID_IntegralReward_22;1;1;2;3;6;8": "LANG_STRID_IntegralReward_23;LANG_STRID_IntegralReward_35;LANG_STRID_IntegralReward_36;LANG_STRID_IntegralReward_37;LANG_STRID_IntegralReward_38;LANG_STRID_IntegralReward_39;LANG_STRID_IntegralReward_40|LANG_STRID_IntegralReward_22;1;1;2;3;6;8",
+          "LANG_STRID_IntegralReward_52": "\u5347\u7ea7\uff0c\u5347\u661f\uff0c\u8fdb\u9636\u4f60\u7684\u82f1\u96c4\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1\uff01",
+          "LANG_STRID_IntegralReward_25": "\u661f\u7ea7",
+          "LANG_STRID_IntegralReward_59": "6\u9636",
+          "LANG_STRID_IntegralReward_43": "3\u661f\u5347\u81f34\u661f",
+          "LANG_STRID_IntegralReward_28": "3\u661f",
+          "LANG_STRID_IntegralReward_35": "1-10\u7ea7",
+          "LANG_STRID_IntegralReward_30": "5\u661f",
+          "LANG_STRID_IntegralReward_64": "\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_48": "\u7a00\u6709",
+          "LANG_STRID_IntegralReward_24": "\u63d0\u5347\u661f\u7ea7",
+          "LANG_STRID_IntegralReward_66": "\u4e0a\u53e4\u4f20\u8bf4",
+          "LANG_STRID_IntegralReward_33": "12\u7ea7",
+          "LANG_STRID_IntegralReward_34": "16\u7ea7",
+          "LANG_STRID_IntegralReward_27": "2\u661f",
+          "LANG_STRID_IntegralReward_15": "\u5927\u5956",
+          "LANG_STRID_IntegralReward_65": "\u795e\u8bdd",
+          "LANG_STRID_IntegralReward_58": "5\u9636",
+          "LANG_STRID_IntegralReward_46": "\u666e\u901a",
+          "LANG_STRID_IntegralReward_41": "1\u661f\u5347\u81f32\u661f",
+          "LANG_STRID_IntegralReward_61": "\u7cbe\u82f1",
+          "LANG_STRID_IntegralReward_50": "\u795e\u5723",
+          "LANG_STRID_IntegralReward_38": "31-40\u7ea7",
+          "LANG_STRID_IntegralReward_55": "2\u9636",
+          "LANG_STRID_IntegralReward_31": "4\u7ea7",
+          "LANG_STRID_IntegralReward_22": "\u79ef\u5206",
+          "LANG_STRID_IntegralReward_54": "1\u9636",
+          "LANG_STRID_IntegralReward_26": "1\u661f",
+          "LANG_STRID_IntegralReward_29": "4\u661f",
+          "LANG_STRID_IntegralReward_36": "11-20\u7ea7",
+          "LANG_STRID_IntegralReward_56": "3\u9636",
+          "LANG_STRID_IntegralReward_51": "\u88c5\u5907",
+          "LANG_STRID_NewbieEvent_Des_01": "\u53ec\u5524\u5e76\u517b\u6210\u5c5e\u4e8e\u4f60\u7684\u82f1\u96c4\uff0c\u8e0f\u4e0a\u4fee\u884c\u9053\u8def\uff0c\u83b7\u5f97\u79ef\u5206\u5151\u6362\u5956\u52b1",
+          "LANG_STRID_IntegralReward_32": "8\u7ea7",
+          "LANG_STRID_IntegralReward_30_lord": "5\u661f\u4f20\u8bf4\u9886\u4e3b",
+          "LANG_STRID_NewbieEvent_Title_01": "\u65b0\u4eba\u4fee\u884c",
+          "LANG_STRID_IntegralReward_7": "\u662f\u65f6\u5019\u53bb\u53ec\u5524\u66f4\u591a\u7684\u82f1\u96c4\u4e86\uff0c\u53ec\u5524\u82f1\u96c4\u8d8a\u591a\uff0c\u5956\u52b1\u8d8a\u4e30\u539a\uff01",
+          "LANG_STRID_NewbieEvent_Title_02": "\u65b0\u624b\u82f1\u7075\u5723\u575b",
+          "LANG_STRID_IntegralReward_40": "51-60\u7ea7",
+          "LANG_STRID_IntegralReward_lord3": "3\u661f\u7a00\u6709\u9886\u4e3b",
+          "LANG_STRID_IntegralReward_63": "\u53f2\u8bd7",
+          "LANG_STRID_IntegralReward_67": "\u4e0a\u53e4\u795e\u8bdd"
+        },
+        "iClientShowOpenStage": 0,
+        "mDownloadPictureCDN": {},
+        "bShowOnLogin": false,
+        "iRegTimeBegin": 1646294400,
+        "iEndTime": 0,
+        "sRewardView": "15002;15001|zgame/activity/activity_btn_calendartips_all.png",
+        "bIsTop": false,
+        "sCDNCountry": "",
+        "iShowActivityControl": true,
+        "iActivityPicPos": 0,
+        "bIsRecommend": false,
+        "iActivityShowOrder": 0,
+        "iActivityCategory": 0,
+        "iRegTimeEnd": 1782806399,
+        "iMarkType": 0,
+        "iJumpType": 0,
+        "iActivitySpecialPriority": 0,
+        "iShowTimeBegin": 0,
+        "bShowReddot": false,
+        "sDetailPic": "",
+        "sTabDesc": "",
+        "stMarkTypeData": {
+          "iMarkTypeNewEndTime": 0,
+          "iMarkTypeNewBeginTime": 0,
+          "sMarkTypeHotPic": "",
+          "sMarkTypeNewPic": "",
+          "iMarkTypeHotEndTime": 0,
+          "iMarkTypeHotBeginTime": 0
+        },
+        "iRegDayEnd": 0,
+        "sLoginAdvertisementParamLua": "",
+        "mSubTitle": {},
+        "sBriefDesc": "\u53ec\u5524\u3001\u5347\u7ea7\u3001\u5347\u661f\u3001\u8fdb\u9636\u82f1\u96c4\u83b7\u53d6\u79ef\u5206\uff0c\u7d2f\u8ba1\u79ef\u5206\u83b7\u5f97\u4e30\u539a\u5956\u52b1",
+        "stShopParam": {
+          "sPic": "",
+          "bShowInShop": false,
+          "sDesc": ""
+        },
+        "sDetailDesc": "",
+        "iRecommendDays": 0,
+        "iBeginTime": 0,
+        "iEntry": 0,
+        "iShowTimeEnd": 0,
+        "sActivityPic": "",
+        "iMinLevel": 0,
+        "stMainCityIcon": {
+          "iPosType": 0,
+          "iPrior": 0,
+          "sIcon": "",
+          "sName": "",
+          "bEffect": false,
+          "iDisplayType": 0
+        },
+        "sActBanner": "",
+        "sJumpURL": "",
+        "iMaxLevel": 0,
+        "mRelativeActivityId": {},
+        "mDownloadPicture": {},
+        "bShowInList": true,
+        "iActivityPriority": 0,
+        "iActivityId": 2024030109,
+        "iCornerMarkType": 0,
+        "sIcon": "",
+        "iRegDayBegin": 0,
+        "iActivityType": 62,
+        "sBriefDescImg": ""
+      },
+      "common": {
+        "vIntegralConfig": {
+          "6": {
+            "iRegisterBeginTime": 1,
+            "iRegisterEndTime": 5,
+            "iBeginTime": 1307433600,
+            "iCountdown": 0,
+            "iTime": 5,
+            "iCurIntegral": 0,
+            "iMailTemplateId": 10242,
+            "iShowCalendar": 1,
+            "vIntegralRewardConfig": {
+              "vRewardConfig": {
+                "1": {
+                  "iProgressNum": 20,
+                  "iProgressReward": [
+                    {
+                      "iID": 5,
+                      "iNum": 2000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "2": {
+                  "iProgressNum": 90,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 30000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "3": {
+                  "iProgressNum": 220,
+                  "iProgressReward": [
+                    {
+                      "iID": 13003,
+                      "iNum": 30,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "4": {
+                  "iProgressNum": 400,
+                  "iProgressReward": [
+                    {
+                      "iID": 13004,
+                      "iNum": 50,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "5": {
+                  "iProgressNum": 670,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 100000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "6": {
+                  "iProgressNum": 980,
+                  "iProgressReward": [
+                    {
+                      "iID": 13001,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "7": {
+                  "iProgressNum": 1360,
+                  "iProgressReward": [
+                    {
+                      "iID": 13004,
+                      "iNum": 50,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "8": {
+                  "iProgressNum": 1820,
+                  "iProgressReward": [
+                    {
+                      "iID": 13001,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "9": {
+                  "iProgressNum": 2320,
+                  "iProgressReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 200000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "10": {
+                  "iProgressNum": 2900,
+                  "iProgressReward": [
+                    {
+                      "iID": 14002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "11": {
+                  "iProgressNum": 3550,
+                  "iProgressReward": [
+                    {
+                      "iID": 13005,
+                      "iNum": 50,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "12": {
+                  "iProgressNum": 4250,
+                  "iProgressReward": [
+                    {
+                      "iID": 14001,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "13": {
+                  "iProgressNum": 5020,
+                  "iProgressReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 3,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "14": {
+                  "iProgressNum": 5850,
+                  "iProgressReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 3,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "15": {
+                  "iProgressNum": 6745,
+                  "iProgressReward": [
+                    {
+                      "iID": 15001,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "16": {
+                  "iProgressNum": 8000,
+                  "iProgressReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                }
+              }
+            },
+            "iUnLockStage": 1001009
+          }
+        }
+      },
+      "client": {
+        "vConfig": {
+          "6": {
+            "iTrailerShow": "zgame/activity/Integral/activity_pic_Novicetrial_04_new_all.png",
+            "iTrailerBaseShow": "zgame/activity/EventCalendar/activity_btn_Novicetrial_02_new_all.png",
+            "iActIntegralShow": "zgame/activity/NewIntergral/activity_pic_Novicetrial_05_new_all.png",
+            "iActIntegralBaseShow": "zgame/activity/EventCalendar/activity_btn_Novicetrial_02_new_all.png",
+            "iTrailerTitle": "LANG_STRID_NewbieEvent_Title_01",
+            "iTrailerSubtitle": "LANG_STRID_NewbieEvent_Des_01",
+            "iActivitySubtitle": "LANG_STRID_NewbieEvent_Des_02",
+            "iRewardSubtitle": "LANG_STRID_IntegralReward_15",
+            "iActivityBackgroundImage": "zgame/activity/Integral/activity_bg_Novicetrial_01_new_all.png",
+            "iTrailerBackgroundImage": "zgame/activity/Integral/activity_bg_Novicetrial_01_new_all.png",
+            "iMarkTypeNewBeginTime": 0,
+            "iMarkTypeNewEndTime": 0,
+            "iMarkTypeHotBeginTime": 0,
+            "iMarkTypeHotEndTime": 0,
+            "sMarkTypeNewPic": "",
+            "sMarkTypeHotPic": "",
+            "sShowColour": "47;92;153",
+            "sGetConditionTitle": "LANG_STRID_IntegralReward_17",
+            "sGetConditionContent": "LANG_STRID_NewbieEvent_Des_02",
+            "sCalendarAddress": "zgame/activity/activity_btn_draw_all_9Patch_103_0_33_0.png",
+            "vShowRewardConfig": {
+              "vShowReward": {
+                "1": {
+                  "iShowReward": [
+                    {
+                      "iID": 15002,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                }
+              }
+            },
+            "vGetFormConfig": {
+              "vFormContentConfig": {
+                "1": "LANG_STRID_IntegralReward_25;LANG_STRID_IntegralReward_27;LANG_STRID_IntegralReward_28;LANG_STRID_IntegralReward_lord3;LANG_STRID_IntegralReward_29;LANG_STRID_IntegralReward_29_lord;LANG_STRID_IntegralReward_30;LANG_STRID_IntegralReward_30_lord|LANG_STRID_IntegralReward_22;1;10;20;150;450;500;1200",
+                "2": "LANG_STRID_IntegralReward_23;LANG_STRID_IntegralReward_35;LANG_STRID_IntegralReward_36;LANG_STRID_IntegralReward_37;LANG_STRID_IntegralReward_38;LANG_STRID_IntegralReward_39;LANG_STRID_IntegralReward_40|LANG_STRID_IntegralReward_22;1;1;2;3;6;8",
+                "3": "LANG_STRID_IntegralReward_24;LANG_STRID_IntegralReward_41;LANG_STRID_IntegralReward_42;LANG_STRID_IntegralReward_43;LANG_STRID_IntegralReward_44;LANG_STRID_IntegralReward_45|LANG_STRID_IntegralReward_22;5;15;50;100;300",
+                "4": "LANG_STRID_IntegralReward_60;LANG_STRID_IntegralReward_54;LANG_STRID_IntegralReward_55;LANG_STRID_IntegralReward_56;LANG_STRID_IntegralReward_57;LANG_STRID_IntegralReward_58;LANG_STRID_IntegralReward_59|LANG_STRID_IntegralReward_61;1;1;4;7;10;14;LANG_STRID_IntegralReward_62;1;3;6;8;22;45;LANG_STRID_IntegralReward_63;2;6;11;16;36;80;LANG_STRID_IntegralReward_64;3;10;15;25;60;135;"
+              }
+            },
+            "iShowItemId": 9106
+          }
+        }
+      }
+    }
+  },
+  "championship": {
+    "ChampionshipPlan": [
+      {
+        "m_ChampionshipId": 1,
+        "m_mChampionshipName": null,
+        "m_ChampionshipType": 1,
+        "m_ChampionshipGo": 0,
+        "m_mChampionshipDesc": null,
+        "m_RegistrationCondition": 15,
+        "m_StageId": 0,
+        "m_GroupTypeId": 0,
+        "m_GroupLimit": [
+          2001,
+          2002,
+          2003,
+          2004,
+          3001,
+          3002,
+          3003
+        ],
+        "m_HistoryGroupType": 0,
+        "m_RegistrationDays": 0,
+        "m_RegistrationDaysTop": 0,
+        "m_ActStartTime": "2021-01-01 08:00:00",
+        "m_RegistrationPeriod": 0,
+        "m_GroupPeriod": 0,
+        "m_ActPeriod": 72,
+        "m_RewardPeriod": 48,
+        "m_ActStartPopUp": 1,
+        "m_ActEndPopUP": 1,
+        "m_ActDesc1": [
+          "STR_Championship_Title_1",
+          " ",
+          " ",
+          "STR_Championship_Title_2",
+          "STR_Championship_Title_3"
+        ],
+        "m_ActDesc2": [
+          "STR_Championship_Content_1_1",
+          "4",
+          "5",
+          "STR_Championship_Content_2",
+          "STR_Championship_Content_3"
+        ],
+        "m_ActDesc3": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "m_ScoreItem": "9001",
+        "m_BannerPic": "Atlas_ChampionshipEntry/contest_portal_pic_06",
+        "m_BannerPicUp": "contest_pic_giftbag_01",
+        "m_GreatRewardShow": "8,1;4,1;14001,1/8,1;4,1;14001,1",
+        "m_CalendarPic": "zgame/activity/activity_btn_calendartips_all.png",
+        "m_mChampionshipGlobalName": null,
+        "m_GlobalBannerPic": "",
+        "m_GlobalBannerPicUp": "",
+        "m_GlobalGreatRewardShow": "",
+        "m_AvailableRegion": [],
+        "m_AvailableRegiongm": [],
+        "m_BattleResultDisplay": 0,
+        "m_ChampionshipAvailableRegion": [
+          5,
+          6,
+          9002,
+          9004,
+          7
+        ],
+        "m_ServerTask": 0
+      },
+      {
+        "m_ChampionshipId": 301,
+        "m_mChampionshipName": null,
+        "m_ChampionshipType": 3,
+        "m_ChampionshipGo": 7,
+        "m_mChampionshipDesc": null,
+        "m_RegistrationCondition": 0,
+        "m_StageId": 1102012,
+        "m_GroupTypeId": 3,
+        "m_GroupLimit": [
+          3004
+        ],
+        "m_HistoryGroupType": 304,
+        "m_RegistrationDays": 1,
+        "m_RegistrationDaysTop": 0,
+        "m_ActStartTime": "2023-11-24 00:00:00",
+        "m_RegistrationPeriod": 23,
+        "m_GroupPeriod": 1,
+        "m_ActPeriod": 96,
+        "m_RewardPeriod": 48,
+        "m_ActStartPopUp": 1,
+        "m_ActEndPopUP": 1,
+        "m_ActDesc1": [
+          "STR_Championship_Title_1",
+          " ",
+          "STR_Championship_Title_2",
+          "STR_Championship_Title_3"
+        ],
+        "m_ActDesc2": [
+          "STR_Championship_Content_1_10",
+          "10",
+          "STR_Championship_Content_2",
+          "STR_Championship_Content_3"
+        ],
+        "m_ActDesc3": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "m_ScoreItem": "9008",
+        "m_BannerPic": "Atlas_ChampionshipEntry/contest_portal_pic_05",
+        "m_BannerPicUp": "contest_pic_giftbag_04",
+        "m_GreatRewardShow": "4,1;7012,1;8,1;3105,1",
+        "m_CalendarPic": "zgame/activity/activity_btn_calendartips_all.png",
+        "m_mChampionshipGlobalName": null,
+        "m_GlobalBannerPic": "",
+        "m_GlobalBannerPicUp": "",
+        "m_GlobalGreatRewardShow": "",
+        "m_AvailableRegion": [],
+        "m_AvailableRegiongm": [],
+        "m_BattleResultDisplay": 0,
+        "m_ChampionshipAvailableRegion": [
+          5,
+          6
+        ],
+        "m_ServerTask": 0
+      },
+      {
+        "m_ChampionshipId": 302,
+        "m_mChampionshipName": null,
+        "m_ChampionshipType": 3,
+        "m_ChampionshipGo": 8,
+        "m_mChampionshipDesc": null,
+        "m_RegistrationCondition": 0,
+        "m_StageId": 1004006,
+        "m_GroupTypeId": 3,
+        "m_GroupLimit": [
+          3001
+        ],
+        "m_HistoryGroupType": 301,
+        "m_RegistrationDays": 1,
+        "m_RegistrationDaysTop": 0,
+        "m_ActStartTime": "2023-11-28 00:00:00",
+        "m_RegistrationPeriod": 23,
+        "m_GroupPeriod": 1,
+        "m_ActPeriod": 96,
+        "m_RewardPeriod": 48,
+        "m_ActStartPopUp": 1,
+        "m_ActEndPopUP": 1,
+        "m_ActDesc1": [
+          "STR_Championship_Title_1",
+          " ",
+          "STR_Championship_Title_2",
+          "STR_Championship_Title_3"
+        ],
+        "m_ActDesc2": [
+          "STR_Championship_Content_1_3",
+          "6",
+          "STR_Championship_Content_2",
+          "STR_Championship_Content_3"
+        ],
+        "m_ActDesc3": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "m_ScoreItem": "9009",
+        "m_BannerPic": "Atlas_ChampionshipEntry/contest_portal_pic_02",
+        "m_BannerPicUp": "contest_pic_giftbag_04",
+        "m_GreatRewardShow": "4,1;7012,1;8,1",
+        "m_CalendarPic": "zgame/activity/activity_btn_calendartips_all.png",
+        "m_mChampionshipGlobalName": null,
+        "m_GlobalBannerPic": "",
+        "m_GlobalBannerPicUp": "",
+        "m_GlobalGreatRewardShow": "",
+        "m_AvailableRegion": [],
+        "m_AvailableRegiongm": [],
+        "m_BattleResultDisplay": 0,
+        "m_ChampionshipAvailableRegion": [
+          5,
+          6
+        ],
+        "m_ServerTask": 0
+      },
+      {
+        "m_ChampionshipId": 303,
+        "m_mChampionshipName": null,
+        "m_ChampionshipType": 3,
+        "m_ChampionshipGo": 1,
+        "m_mChampionshipDesc": null,
+        "m_RegistrationCondition": 0,
+        "m_StageId": 1002001,
+        "m_GroupTypeId": 1,
+        "m_GroupLimit": [],
+        "m_HistoryGroupType": 100,
+        "m_RegistrationDays": 1,
+        "m_RegistrationDaysTop": 0,
+        "m_ActStartTime": "2023-11-29 00:00:00",
+        "m_RegistrationPeriod": 23,
+        "m_GroupPeriod": 1,
+        "m_ActPeriod": 96,
+        "m_RewardPeriod": 48,
+        "m_ActStartPopUp": 1,
+        "m_ActEndPopUP": 1,
+        "m_ActDesc1": [
+          "STR_Championship_Title_1",
+          " ",
+          " ",
+          " ",
+          "STR_Championship_Title_2",
+          "STR_Championship_Title_3"
+        ],
+        "m_ActDesc2": [
+          "STR_Championship_Content_1_2",
+          "2",
+          "3",
+          "7",
+          "STR_Championship_Content_2",
+          "STR_Championship_Content_3"
+        ],
+        "m_ActDesc3": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "m_ScoreItem": "9003",
+        "m_BannerPic": "Atlas_ChampionshipEntry/contest_portal_pic_06",
+        "m_BannerPicUp": "contest_pic_giftbag_04",
+        "m_GreatRewardShow": "4,1;7012,1;8,1",
+        "m_CalendarPic": "zgame/activity/activity_btn_calendartips_all.png",
+        "m_mChampionshipGlobalName": null,
+        "m_GlobalBannerPic": "",
+        "m_GlobalBannerPicUp": "",
+        "m_GlobalGreatRewardShow": "",
+        "m_AvailableRegion": [],
+        "m_AvailableRegiongm": [],
+        "m_BattleResultDisplay": 0,
+        "m_ChampionshipAvailableRegion": [
+          5,
+          6
+        ],
+        "m_ServerTask": 0
+      },
+      {
+        "m_ChampionshipId": 304,
+        "m_mChampionshipName": null,
+        "m_ChampionshipType": 3,
+        "m_ChampionshipGo": 8,
+        "m_mChampionshipDesc": null,
+        "m_RegistrationCondition": 0,
+        "m_StageId": 1005015,
+        "m_GroupTypeId": 3,
+        "m_GroupLimit": [
+          3002
+        ],
+        "m_HistoryGroupType": 302,
+        "m_RegistrationDays": 1,
+        "m_RegistrationDaysTop": 0,
+        "m_ActStartTime": "2023-12-02 00:00:00",
+        "m_RegistrationPeriod": 23,
+        "m_GroupPeriod": 1,
+        "m_ActPeriod": 96,
+        "m_RewardPeriod": 48,
+        "m_ActStartPopUp": 1,
+        "m_ActEndPopUP": 1,
+        "m_ActDesc1": [
+          "STR_Championship_Title_1",
+          " ",
+          "STR_Championship_Title_2",
+          "STR_Championship_Title_3"
+        ],
+        "m_ActDesc2": [
+          "STR_Championship_Content_1_8",
+          "6",
+          "STR_Championship_Content_2",
+          "STR_Championship_Content_3"
+        ],
+        "m_ActDesc3": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "m_ScoreItem": "9010",
+        "m_BannerPic": "Atlas_ChampionshipEntry/contest_portal_pic_03",
+        "m_BannerPicUp": "contest_pic_giftbag_03",
+        "m_GreatRewardShow": "4,1;8,1",
+        "m_CalendarPic": "zgame/activity/activity_btn_calendartips_all.png",
+        "m_mChampionshipGlobalName": null,
+        "m_GlobalBannerPic": "",
+        "m_GlobalBannerPicUp": "",
+        "m_GlobalGreatRewardShow": "",
+        "m_AvailableRegion": [],
+        "m_AvailableRegiongm": [],
+        "m_BattleResultDisplay": 0,
+        "m_ChampionshipAvailableRegion": [
+          5,
+          6
+        ],
+        "m_ServerTask": 0
+      },
+      {
+        "m_ChampionshipId": 305,
+        "m_mChampionshipName": null,
+        "m_ChampionshipType": 3,
+        "m_ChampionshipGo": 8,
+        "m_mChampionshipDesc": null,
+        "m_RegistrationCondition": 0,
+        "m_StageId": 1005015,
+        "m_GroupTypeId": 3,
+        "m_GroupLimit": [
+          3003
+        ],
+        "m_HistoryGroupType": 303,
+        "m_RegistrationDays": 1,
+        "m_RegistrationDaysTop": 0,
+        "m_ActStartTime": "2023-12-06 00:00:00",
+        "m_RegistrationPeriod": 23,
+        "m_GroupPeriod": 1,
+        "m_ActPeriod": 96,
+        "m_RewardPeriod": 48,
+        "m_ActStartPopUp": 1,
+        "m_ActEndPopUP": 1,
+        "m_ActDesc1": [
+          "STR_Championship_Title_1",
+          " ",
+          "STR_Championship_Title_2",
+          "STR_Championship_Title_3"
+        ],
+        "m_ActDesc2": [
+          "STR_Championship_Content_1_9",
+          "6",
+          "STR_Championship_Content_2",
+          "STR_Championship_Content_3"
+        ],
+        "m_ActDesc3": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "m_ScoreItem": "9011",
+        "m_BannerPic": "Atlas_ChampionshipEntry/contest_portal_pic_04",
+        "m_BannerPicUp": "contest_pic_giftbag_03",
+        "m_GreatRewardShow": "4,1;8,1",
+        "m_CalendarPic": "zgame/activity/activity_btn_calendartips_all.png",
+        "m_mChampionshipGlobalName": null,
+        "m_GlobalBannerPic": "",
+        "m_GlobalBannerPicUp": "",
+        "m_GlobalGreatRewardShow": "",
+        "m_AvailableRegion": [],
+        "m_AvailableRegiongm": [],
+        "m_BattleResultDisplay": 0,
+        "m_ChampionshipAvailableRegion": [
+          5,
+          6
+        ],
+        "m_ServerTask": 0
+      },
+      {
+        "m_ChampionshipId": 306,
+        "m_mChampionshipName": null,
+        "m_ChampionshipType": 3,
+        "m_ChampionshipGo": 2,
+        "m_mChampionshipDesc": null,
+        "m_RegistrationCondition": 0,
+        "m_StageId": 1002001,
+        "m_GroupTypeId": 2,
+        "m_GroupLimit": [
+          4,
+          8
+        ],
+        "m_HistoryGroupType": 200,
+        "m_RegistrationDays": 1,
+        "m_RegistrationDaysTop": 0,
+        "m_ActStartTime": "2023-12-07 00:00:00",
+        "m_RegistrationPeriod": 23,
+        "m_GroupPeriod": 1,
+        "m_ActPeriod": 72,
+        "m_RewardPeriod": 48,
+        "m_ActStartPopUp": 1,
+        "m_ActEndPopUP": 1,
+        "m_ActDesc1": [
+          "STR_Championship_Title_1",
+          " ",
+          " ",
+          "STR_Championship_Title_2",
+          "STR_Championship_Title_3"
+        ],
+        "m_ActDesc2": [
+          "STR_Championship_Content_1_5",
+          "1",
+          "11",
+          "STR_Championship_Content_2",
+          "STR_Championship_Content_3"
+        ],
+        "m_ActDesc3": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "m_ScoreItem": "9004",
+        "m_BannerPic": "Atlas_ChampionshipEntry/contest_portal_pic_01",
+        "m_BannerPicUp": "contest_pic_giftbag_03",
+        "m_GreatRewardShow": "15002,1;8,1",
+        "m_CalendarPic": "zgame/activity/activity_btn_calendartips_all.png",
+        "m_mChampionshipGlobalName": null,
+        "m_GlobalBannerPic": "",
+        "m_GlobalBannerPicUp": "",
+        "m_GlobalGreatRewardShow": "",
+        "m_AvailableRegion": [],
+        "m_AvailableRegiongm": [],
+        "m_BattleResultDisplay": 0,
+        "m_ChampionshipAvailableRegion": [
+          5,
+          6
+        ],
+        "m_ServerTask": 0
+      }
+    ],
+    "ChampionshipScore": [
+      {
+        "m_ScoreConfId": 1,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 2,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1002
+        ]
+      },
+      {
+        "m_ScoreConfId": 2,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 2,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1003
+        ]
+      },
+      {
+        "m_ScoreConfId": 3,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 3,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1004
+        ]
+      },
+      {
+        "m_ScoreConfId": 4,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 3,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1005
+        ]
+      },
+      {
+        "m_ScoreConfId": 5,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 3,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1006
+        ]
+      },
+      {
+        "m_ScoreConfId": 6,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 3,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1101
+        ]
+      },
+      {
+        "m_ScoreConfId": 7,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 3,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1102
+        ]
+      },
+      {
+        "m_ScoreConfId": 8,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 3,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1103
+        ]
+      },
+      {
+        "m_ScoreConfId": 9,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 3,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1104
+        ]
+      },
+      {
+        "m_ScoreConfId": 10,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 4,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1105
+        ]
+      },
+      {
+        "m_ScoreConfId": 11,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 4,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          1106
+        ]
+      },
+      {
+        "m_ScoreConfId": 12,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 5,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          2001
+        ]
+      },
+      {
+        "m_ScoreConfId": 13,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 5,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          2002
+        ]
+      },
+      {
+        "m_ScoreConfId": 14,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 5,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          2003
+        ]
+      },
+      {
+        "m_ScoreConfId": 15,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 5,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          3001
+        ]
+      },
+      {
+        "m_ScoreConfId": 16,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 5,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          3002
+        ]
+      },
+      {
+        "m_ScoreConfId": 17,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 5,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          3003
+        ]
+      },
+      {
+        "m_ScoreConfId": 18,
+        "m_ChampionshipId": 1,
+        "m_ScoreChannel": 1,
+        "m_ScoreType1": 5,
+        "m_ScoreType2": [],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          2004
+        ]
+      },
+      {
+        "m_ScoreConfId": 30111,
+        "m_ChampionshipId": 301,
+        "m_ScoreChannel": 10,
+        "m_ScoreType1": 0,
+        "m_ScoreType2": [
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          3004
+        ]
+      },
+      {
+        "m_ScoreConfId": 30211,
+        "m_ChampionshipId": 302,
+        "m_ScoreChannel": 2,
+        "m_ScoreType1": 0,
+        "m_ScoreType2": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            11,
+            20
+          ]
+        ],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          3001
+        ]
+      },
+      {
+        "m_ScoreConfId": 30311,
+        "m_ChampionshipId": 303,
+        "m_ScoreChannel": 3,
+        "m_ScoreType1": 0,
+        "m_ScoreType2": [
+          [
+            1,
+            10,
+            1
+          ],
+          [
+            11,
+            20,
+            1
+          ],
+          [
+            21,
+            30,
+            2
+          ],
+          [
+            31,
+            40,
+            3
+          ],
+          [
+            41,
+            50,
+            6
+          ],
+          [
+            51,
+            60,
+            8
+          ]
+        ],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": []
+      },
+      {
+        "m_ScoreConfId": 30312,
+        "m_ChampionshipId": 303,
+        "m_ScoreChannel": 4,
+        "m_ScoreType1": 0,
+        "m_ScoreType2": [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            50
+          ],
+          [
+            5,
+            100
+          ],
+          [
+            6,
+            300
+          ]
+        ],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": []
+      },
+      {
+        "m_ScoreConfId": 30313,
+        "m_ChampionshipId": 303,
+        "m_ScoreChannel": 5,
+        "m_ScoreType1": 0,
+        "m_ScoreType2": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            10
+          ],
+          [
+            2,
+            6,
+            14
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            3,
+            3,
+            6
+          ],
+          [
+            3,
+            4,
+            8
+          ],
+          [
+            3,
+            5,
+            22
+          ],
+          [
+            3,
+            6,
+            45
+          ],
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            4,
+            2,
+            6
+          ],
+          [
+            4,
+            3,
+            11
+          ],
+          [
+            4,
+            4,
+            16
+          ],
+          [
+            4,
+            5,
+            36
+          ],
+          [
+            4,
+            6,
+            80
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            5,
+            2,
+            10
+          ],
+          [
+            5,
+            3,
+            15
+          ],
+          [
+            5,
+            4,
+            25
+          ],
+          [
+            5,
+            5,
+            60
+          ],
+          [
+            5,
+            6,
+            135
+          ]
+        ],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": []
+      },
+      {
+        "m_ScoreConfId": 30411,
+        "m_ChampionshipId": 304,
+        "m_ScoreChannel": 2,
+        "m_ScoreType1": 0,
+        "m_ScoreType2": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            11,
+            20
+          ]
+        ],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          3002
+        ]
+      },
+      {
+        "m_ScoreConfId": 30511,
+        "m_ChampionshipId": 305,
+        "m_ScoreChannel": 2,
+        "m_ScoreType1": 0,
+        "m_ScoreType2": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            11,
+            20
+          ]
+        ],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": [
+          3003
+        ]
+      },
+      {
+        "m_ScoreConfId": 30611,
+        "m_ChampionshipId": 306,
+        "m_ScoreChannel": 6,
+        "m_ScoreType1": 0,
+        "m_ScoreType2": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            10,
+            20
+          ],
+          [
+            4,
+            150,
+            450
+          ],
+          [
+            5,
+            500,
+            1200
+          ]
+        ],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": []
+      },
+      {
+        "m_ScoreConfId": 30612,
+        "m_ChampionshipId": 306,
+        "m_ScoreChannel": 11,
+        "m_ScoreType1": 0,
+        "m_ScoreType2": [
+          [
+            4,
+            88,
+            20
+          ],
+          [
+            8,
+            1,
+            20
+          ],
+          [
+            37,
+            1,
+            60
+          ],
+          [
+            22,
+            1,
+            180
+          ],
+          [
+            31,
+            1,
+            180
+          ]
+        ],
+        "m_ScoreType3": [],
+        "m_ScoreRestrict1": []
+      }
+    ],
+    "ChampionshipReward": [
+      {
+        "m_RewardConfId": 1,
+        "m_ChampionshipId": 1,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 110,
+        "m_ScoreGuaranteedReward": [
+          [
+            14001,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 2,
+        "m_ChampionshipId": 1,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            8,
+            1
+          ]
+        ],
+        "m_ScoreLevelValue": 90,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            20
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 3,
+        "m_ChampionshipId": 1,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            13002,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 70,
+        "m_ScoreGuaranteedReward": [
+          [
+            8,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4,
+        "m_ChampionshipId": 1,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          4,
+          4
+        ],
+        "m_RankReward": [
+          [
+            4,
+            60
+          ]
+        ],
+        "m_ScoreLevelValue": 50,
+        "m_ScoreGuaranteedReward": [
+          [
+            20051,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5,
+        "m_ChampionshipId": 1,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          5,
+          5
+        ],
+        "m_RankReward": [
+          [
+            4,
+            40
+          ]
+        ],
+        "m_ScoreLevelValue": 30,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            2000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 6,
+        "m_ChampionshipId": 1,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          6,
+          20
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 15,
+        "m_ScoreGuaranteedReward": [
+          [
+            14019,
+            8
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 2700,
+        "m_ChampionshipId": 1,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          21,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 10,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            50
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4933,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            10
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 2000,
+        "m_ScoreGuaranteedReward": [
+          [
+            3105,
+            200
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4934,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            7
+          ],
+          [
+            4,
+            250
+          ]
+        ],
+        "m_ScoreLevelValue": 1200,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            20
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4935,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            5
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 800,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4936,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            4,
+            80
+          ]
+        ],
+        "m_ScoreLevelValue": 450,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            40
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4937,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            4,
+            40
+          ]
+        ],
+        "m_ScoreLevelValue": 200,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4938,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 60,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            10000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4939,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            10
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "m_ScoreLevelValue": 3500,
+        "m_ScoreGuaranteedReward": [
+          [
+            15018,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4940,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            7
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 2100,
+        "m_ScoreGuaranteedReward": [
+          [
+            3105,
+            200
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4941,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            5
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 1500,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4942,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 850,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4943,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 400,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            15
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4944,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 200,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4945,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            10
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "m_ScoreLevelValue": 3500,
+        "m_ScoreGuaranteedReward": [
+          [
+            15018,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4946,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            7
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 2100,
+        "m_ScoreGuaranteedReward": [
+          [
+            3105,
+            200
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4947,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            5
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 1500,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4948,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 850,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4949,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 400,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            15
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4950,
+        "m_ChampionshipId": 301,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 200,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4951,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            10
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 1500,
+        "m_ScoreGuaranteedReward": [
+          [
+            14001,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4952,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            7
+          ],
+          [
+            4,
+            250
+          ]
+        ],
+        "m_ScoreLevelValue": 900,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            20
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4953,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            5
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 650,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4954,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            4,
+            80
+          ]
+        ],
+        "m_ScoreLevelValue": 350,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            40
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4955,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            4,
+            40
+          ]
+        ],
+        "m_ScoreLevelValue": 150,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4956,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 50,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            10000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4957,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            10
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "m_ScoreLevelValue": 2500,
+        "m_ScoreGuaranteedReward": [
+          [
+            15018,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4958,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            7
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 1550,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4959,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            5
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 1100,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4960,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 600,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4961,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 300,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            15
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4962,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 150,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4963,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            10
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "m_ScoreLevelValue": 2500,
+        "m_ScoreGuaranteedReward": [
+          [
+            15018,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4964,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            7
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 1550,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4965,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            5
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 1100,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4966,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 600,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4967,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 300,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            15
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4968,
+        "m_ChampionshipId": 302,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 150,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4969,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            10
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 3000,
+        "m_ScoreGuaranteedReward": [
+          [
+            15017,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4970,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            7
+          ],
+          [
+            4,
+            250
+          ]
+        ],
+        "m_ScoreLevelValue": 1800,
+        "m_ScoreGuaranteedReward": [
+          [
+            8,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4971,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            5
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 1300,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4972,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 700,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4973,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 300,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4974,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 100,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4975,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            10
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "m_ScoreLevelValue": 5000,
+        "m_ScoreGuaranteedReward": [
+          [
+            15001,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4976,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            7
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 3125,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4977,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            5
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 2250,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4978,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 1250,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4979,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 625,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4980,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 325,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4981,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            10
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "m_ScoreLevelValue": 5000,
+        "m_ScoreGuaranteedReward": [
+          [
+            15001,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4982,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            7
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 3125,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4983,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            7012,
+            5
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 2250,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4984,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 1250,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4985,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 625,
+        "m_ScoreGuaranteedReward": [
+          [
+            7012,
+            5
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4986,
+        "m_ChampionshipId": 303,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 325,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4987,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 1500,
+        "m_ScoreGuaranteedReward": [
+          [
+            14001,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4988,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            4,
+            250
+          ]
+        ],
+        "m_ScoreLevelValue": 900,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            20
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4989,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 650,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4990,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            4,
+            80
+          ]
+        ],
+        "m_ScoreLevelValue": 350,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            60000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4991,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            4,
+            40
+          ]
+        ],
+        "m_ScoreLevelValue": 150,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4992,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 50,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            10000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4993,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            8,
+            8
+          ]
+        ],
+        "m_ScoreLevelValue": 2500,
+        "m_ScoreGuaranteedReward": [
+          [
+            15018,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4994,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 1550,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4995,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 1100,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            100
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4996,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 600,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4997,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 300,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            15
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4998,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 150,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 4999,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            8,
+            8
+          ]
+        ],
+        "m_ScoreLevelValue": 2500,
+        "m_ScoreGuaranteedReward": [
+          [
+            15018,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5000,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 1550,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5001,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 1100,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            100
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5002,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 600,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5003,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 300,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            15
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5004,
+        "m_ChampionshipId": 304,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 150,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5005,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 1500,
+        "m_ScoreGuaranteedReward": [
+          [
+            14001,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5006,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            4,
+            250
+          ]
+        ],
+        "m_ScoreLevelValue": 900,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            20
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5007,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 650,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5008,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            4,
+            80
+          ]
+        ],
+        "m_ScoreLevelValue": 350,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            60000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5009,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            4,
+            40
+          ]
+        ],
+        "m_ScoreLevelValue": 150,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5010,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 50,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            10000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5011,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            8,
+            8
+          ]
+        ],
+        "m_ScoreLevelValue": 2500,
+        "m_ScoreGuaranteedReward": [
+          [
+            15018,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5012,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 1550,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5013,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 1100,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            100
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5014,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 600,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5015,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 300,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            15
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5016,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 150,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5017,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            8,
+            8
+          ]
+        ],
+        "m_ScoreLevelValue": 2500,
+        "m_ScoreGuaranteedReward": [
+          [
+            15018,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5018,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 1550,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5019,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 1100,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            100
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5020,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            3,
+            150
+          ]
+        ],
+        "m_ScoreLevelValue": 600,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            10
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5021,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_ScoreLevelValue": 300,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            15
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5022,
+        "m_ChampionshipId": 305,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 150,
+        "m_ScoreGuaranteedReward": [
+          [
+            1,
+            20000
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5023,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            15002,
+            1
+          ],
+          [
+            8,
+            6
+          ]
+        ],
+        "m_ScoreLevelValue": 2300,
+        "m_ScoreGuaranteedReward": [
+          [
+            13005,
+            100
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5024,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            14002,
+            1
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        "m_ScoreLevelValue": 1600,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            100
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5025,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            14002,
+            1
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        "m_ScoreLevelValue": 1140,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            30
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5026,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            4,
+            120
+          ]
+        ],
+        "m_ScoreLevelValue": 680,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            20
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5027,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            4,
+            80
+          ]
+        ],
+        "m_ScoreLevelValue": 340,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            75
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5028,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 1,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 160,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            15
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5029,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            15002,
+            1
+          ],
+          [
+            37,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 6000,
+        "m_ScoreGuaranteedReward": [
+          [
+            37,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5030,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            14002,
+            1
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "m_ScoreLevelValue": 3220,
+        "m_ScoreGuaranteedReward": [
+          [
+            13005,
+            50
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5031,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            14002,
+            1
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "m_ScoreLevelValue": 2300,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            30
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5032,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            4,
+            120
+          ]
+        ],
+        "m_ScoreLevelValue": 1380,
+        "m_ScoreGuaranteedReward": [
+          [
+            13004,
+            30
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5033,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            4,
+            80
+          ]
+        ],
+        "m_ScoreLevelValue": 680,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            15
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5034,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 2,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 340,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            100
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5035,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          1,
+          1
+        ],
+        "m_RankReward": [
+          [
+            15002,
+            1
+          ],
+          [
+            37,
+            3
+          ]
+        ],
+        "m_ScoreLevelValue": 7360,
+        "m_ScoreGuaranteedReward": [
+          [
+            22,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5036,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          2,
+          2
+        ],
+        "m_RankReward": [
+          [
+            14002,
+            1
+          ],
+          [
+            8,
+            7
+          ]
+        ],
+        "m_ScoreLevelValue": 6000,
+        "m_ScoreGuaranteedReward": [
+          [
+            37,
+            1
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5037,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          3,
+          3
+        ],
+        "m_RankReward": [
+          [
+            14002,
+            1
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        "m_ScoreLevelValue": 3440,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            40
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5038,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          4,
+          5
+        ],
+        "m_RankReward": [
+          [
+            4,
+            120
+          ]
+        ],
+        "m_ScoreLevelValue": 2060,
+        "m_ScoreGuaranteedReward": [
+          [
+            13005,
+            30
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5039,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          6,
+          10
+        ],
+        "m_RankReward": [
+          [
+            4,
+            80
+          ]
+        ],
+        "m_ScoreLevelValue": 1020,
+        "m_ScoreGuaranteedReward": [
+          [
+            4,
+            20
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      },
+      {
+        "m_RewardConfId": 5040,
+        "m_ChampionshipId": 306,
+        "m_GroupRuleLevel": 3,
+        "m_RankScope": [
+          11,
+          100
+        ],
+        "m_RankReward": [],
+        "m_ScoreLevelValue": 500,
+        "m_ScoreGuaranteedReward": [
+          [
+            3,
+            125
+          ]
+        ],
+        "m_LobbyShowRankReward": 0,
+        "m_LobbyShowScoreGuaranteedReward": 0
+      }
+    ]
+  }
+}

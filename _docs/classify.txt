@@ -1,0 +1,128 @@
+######## 2439 55
+43660 [name?] EN=Withermark || CN=时之痕
+43661 [other] EN=An <color="#498a40">acceleration item</color> for the Altar of Passing || CN=时砂祭坛的<color="#498a40">加速道具</color>， 使用后直接获得60分钟魂骨，
+43662 [name?] EN=Garroq || CN=迦洛克
+43663 [name?] EN=Hero: Garroq || CN=英雄：迦洛克
+43664 [name?] EN=Garroq Soulstone || CN=迦洛克魂石
+43665 [other] EN=With the power of Garroq infused within, the Soulstone can be used to  || CN=蕴含英魂之力的石头，可以帮助迦洛克进行觉醒。
+43666 [desc] EN=Attacks up to <color="#4A9DF2">{skm2}</color> enemies in range, dealin || CN=攻击对范围内最多<color="#4A9DF2">{skm2}</color>个敌人各造成<colo
+43667 [name?] EN=Final Settlement || CN=谢幕追偿
+43668 [desc] EN=Upon activation, increases <color="#4A9DF2">Sync DMG</color> by <color || CN=开启后，<color="#4A9DF2">追击伤害</color>提升<color="#4A9DF2
+43669 [simple] EN=DMG +{sk1}%, Extra DMG +{sk2}% || CN=伤害+{sk1}%，额外伤害+{sk2}%
+43670 [name?] EN=Compound Interest || CN=暗幕合奏
+43671 [desc] EN=When triggering <color="#28d37c">[23802]</color>, increases ATK by <co || CN=触发<color="#28d37c">[23802]</color>时，获得<color="#4A9
+43672 [simple] EN=Cooldown Reduction +{sk1} sec || CN=减少冷却+{sk1}秒
+43673 [name?] EN=Silent Reproach || CN=无声剖解
+43674 [other] EN=Inflicts <color="#fd4540">[200051,param11]</color> on targets damaged  || CN=<color="#28d37c">[23802]</color>和终结技会对伤害的目标附加<colo
+43675 [other] EN=Inflicts <color="#fd4540">[200053,param11]</color> on targets damaged  || CN=<color="#28d37c">[23802]</color>和终结技会对伤害的目标附加<colo
+43676 [desc] EN=Gains <color="#4A9DF2">1</color> stack of <color="#28d37c">[23801]</co || CN=每<color="#4A9DF2">{skm1}</color>秒获得<color="#4A9DF2
+43677 [desc] EN=Increases the ATK bonus provided by <color="#4A9DF2">Compound Interest || CN=<color="#4A9DF2">暗幕合奏</color>提供的攻击力加成提高至<color="#4
+43678 [desc] EN=Upon casting the Ultimate, gains <color="#4A9DF2">{skm1}</color> stack || CN=释放终结技时，先获得<color="#4A9DF2">{skm1}</color>层<color="
+43679 [desc] EN=When casting the Ultimate, increases its DMG by <color="#4A9DF2">{skm1 || CN=释放终结技时，每有<color="#4A9DF2">1</color>层<color="#28d37
+43680 [other] EN=<color="#28d37c">[24391,1]</color>: Deals <color="#4A9DF2">{skm2}%</co || CN=<color="#28d37c">[24391,1]</color>：对范围内最多<color="#
+43681 [name?] EN=Cold Calculation || CN=黑翼围杀
+43682 [desc] EN=If there are enemies inflicted with <color="#fd4540">[323800]</color>  || CN=若场上存在携带<color="#fd4540">[323800]</color>的敌人，使用<col
+43683 [name?] EN=Seasoned Hand || CN=二重猎刑
+43684 [desc] EN=Uses <color="#28d37c">[24391,1]</color> to deal <color="#4A9DF2">{skm2 || CN=使用<color="#28d37c">[24391,1]</color>对普攻范围内的最多<colo
+43685 [name?] EN=Hunter's Instinct || CN=追猎本能
+43686 [desc] EN=When an enemy on the field is inflicted with <color="#fd4540">[323800] || CN=场上有敌人被附加或刷新<color="#fd4540">[323800]</color>时，英雄自身
+43687 [desc] EN=Uses <color="#28d37c">[24391,1]</color> for Basic ATKs if there are ne || CN=附近存在敌人时使用<color="#28d37c">[24391,1]</color>进行普攻，否则
+43688 [desc] EN=Raises the stack cap of Talent's Sync DMG Increase by <color="#4A9DF2" || CN=天赋的追击增伤效果最大层数<color="#4A9DF2">+1</color>。自己对携带减益状态
+43689 [desc] EN=After <color="#4A9DF2">Cold Calculation</color> hits a target, it can  || CN=<color="#4A9DF2">黑翼围杀</color>命中目标后可弹射到目标附近的另一名敌人，造
+43690 [desc] EN=Within <color="#4A9DF2">{skm1}</color> sec after casting <color="#4A9D || CN=<color="#4A9DF2">黑翼围杀</color>施放后<color="#4A9DF2">{
+43691 [desc] EN=Deals <color="#4A9DF2">{skm2}%</color> P. DMG to <color="#4A9DF2">{skm || CN=对范围内<color="#4A9DF2">{skm1}</color>名敌人造成<color="#4
+43692 [name?] EN=Hack and Slash || CN=怒骨连斩
+43693 [desc] EN=Performs <color="#4A9DF2">{skm2}</color> consecutive slashes against < || CN=对范围内随机<color="#4A9DF2">{skm1}</color>名敌人连续进行<color
+43694 [other] EN=Skill Cost -{sk2}% || CN=技能消耗-{sk2}
+43695 [name?] EN=Bonk || CN=当头一击
+43696 [desc] EN=When dealing DMG with a Basic ATK, has a(n) <color="#4A9DF2">{skm1}%</ || CN=普通攻击造成伤害时，有<color="#4A9DF2">{skm1}%</color>概率对敌人附加
+43697 [name?] EN=1（测试文本） || CN=1（测试文本）
+43698 [desc] EN=When dealing DMG with a Basic ATK, has a(n) <color="#4A9DF2">{skm1}%</ || CN=普通攻击造成伤害时，有<color="#4A9DF2">{skm1}%</color>概率对敌人附加
+43699 [desc] EN=Upon taking fatal DMG, the hero gains <color="#28d37c">[320250,param1] || CN=受到足以使自身被击败的伤害时，使自身获得<color="#28d37c">[320250,param
+43700 [name?] EN=天赋3（测试文本） || CN=天赋3（测试文本）
+43701 [desc] EN=Performs <color="#4A9DF2">{skm2}</color> consecutive slashes against < || CN=对范围内随机<color="#4A9DF2">{skm1}</color>名敌人连续进行<color
+43702 [name?] EN=Big Bonk || CN=当头一盾
+43703 [desc] EN=When dealing DMG with a Basic ATK, there is a(n) <color="#4A9DF2">{skm || CN=普通攻击造成伤害时，有<color="#4A9DF2">{skm1}%</color>概率使下一次普
+43704 [name?] EN=Will of the Forgotten || CN=骨鼓擂阵
+43705 [desc] EN=While on the field, grants <color="#28d37c">[100087]</color> to all <c || CN=在场时，使周围<color="#4A9DF2">1</color>圈范围内所有<color="#4A
+43706 [desc] EN=While on the field, grants <color="#28d37c">[100088]</color> to all <c || CN=在场时，使周围<color="#4A9DF2">1</color>圈范围内所有<color="#4A
+43707 [desc] EN=While on the field, grants <color="#28d37c">[100089]</color> to all <c || CN=在场时，使周围<color="#4A9DF2">1</color>圈范围内所有<color="#4A
+43708 [desc] EN=While on the field, grants <color="#28d37c">[100090]</color> to all <c || CN=在场时，使周围<color="#4A9DF2">1</color>圈范围内所有<color="#4A
+43709 [desc] EN=While on the field, grants <color="#28d37c">[100091]</color> to all <c || CN=在场时，使周围<color="#4A9DF2">1</color>圈范围内所有<color="#4A
+43710 [desc] EN=Upon taking fatal DMG, the hero gains <color="#28d37c">[320250,param1] || CN=受到足以使自身被击败的伤害时，使自身获得<color="#28d37c">[320250,param
+43711 [desc] EN=After casting the Ultimate, grants <color="#28d37c">[100118,param1]</c || CN=终结技释放后，使自身及周围2格范围内的友方英雄获得<color="#28d37c">[100118,
+43712 [desc] EN=Expands <color="#4A9DF2">Will of the Forgotten</color>'s range to with || CN=<color="#4A9DF2">骨鼓擂阵</color>影响范围提升至周围<color="#4A9
+43713 [desc] EN=When triggering <color="#4A9DF2">Big Bonk</color>, the hero additional || CN=<color="#4A9DF2">当头一盾</color>触发时，额外回复自身<color="#4A
+43714 [desc] EN=Increases faction team members' basic attributes by <color="#4A9DF2">{ || CN=阵营小队成员基础属性提升<color="#4A9DF2">{skm1}%</color>。 阵营小队
+######## 2377 20
+43736 [name?] EN=Rorkesh || CN=洛克什
+43737 [name?] EN=The Alley Drake || CN=暗巷狡龙
+43738 [other] EN="What's the difference between man and beast? About three pints, by my || CN=“人跟野兽有啥区别？要我说，三杯黄汤下肚，都一个样。”
+43739 [other] EN=We'll do the thing, but it might not be pretty. || CN=活儿咱包了，不过，场面估计不会太好看。
+43740 [other] EN=Good news: I am now harder to ignore. || CN=喜讯！从今往后，谁也别想小瞧我了！
+43741 [other] EN=Built for agility, not tall shelves. || CN=个子小，才够灵巧——这，就叫身高优势。
+43742 [other] EN=I believe I've become a problem. Not sure whose. || CN=猜猜我成了谁的大麻烦？
+43743 [other] EN=He who strikes from below casts the longest shadow... || CN=人不可貌相，海水不可斗量……
+43744 [name?] EN=Smallest in stature, stoutest of heart! || CN=小个头也有大心脏！
+43745 [other] EN=Dying was my first metamorphosis. || CN=生前，我招募败军。
+43746 [other] EN=The world buried a warrior, and birthed a reaver. || CN=死后，我征召英魂。
+43747 [other] EN=That which I was has become the weapon we need. || CN=无路可退者，当拥抱阴影。
+43748 [other] EN=Let their heroes rise. I shall be there when they fall. || CN=所谓忠诚，不过是恐惧被驯服后的名字。
+43749 [other] EN=Death is not my master. It is my dominion! || CN=死在我矛下，将是另一种效忠。
+43750 [name?] EN=Shadowflame Lance || CN=龙炎枪
+43751 [desc] EN=Deals {30,num}% AoE P. DMG 1 time to the target and their adjacent ene || CN=对目标及周围1圈范围内最多5名敌人造成1次{30,num}%的范围物理伤害，并施加{31,num}%
+43752 [name?] EN=强化火矛（测试文本） || CN=强化火矛（测试文本）
+43753 [other] EN=对攻击范围内最多{29,num}名敌人造成1次{30,num}%的范围物理伤害，并施加{31,num}%减速及{32,num}%防御降低，持 || CN=对攻击范围内最多{29,num}名敌人造成1次{30,num}%的范围物理伤害，并施加{31,num
+43754 [desc] EN=Deals continuous M. DMG equal to 3% Max HP per sec. Can be dispelled. || CN=每秒造成3%最大生命值的持续性魔法伤害，可以驱散
+43755 [other] EN=In Trial mode, you can only select heroes for deployment from designat || CN=在试炼玩法中，每个关卡只能从指定的英雄中选择上阵，英雄战斗力会被平衡至满级满进阶，不计算装备、神器、
+######## 2380 21
+43715 [name?] EN=Amelia Ainsworth || CN=阿玫莉亚
+43716 [name?] EN=The Sterling Hand || CN=寒银绝手
+43717 [other] EN=The world is your oyster—provided you bring the knife. || CN=“世界尽可为你所用——只要你手握利刃。”
+43718 [other] EN=The world pays in death and taxes. I collect both. || CN=世人皆难逃死亡与赋税，而我，照单全收。
+43719 [name?] EN=The Gallows Wing || CN=追命苍翼
+43720 [other] EN="Job's a job, whether the mark's wearing a crown or a collar." || CN=“拿人钱财，替人消灾。”
+43721 [other] EN=Rules run the world. We run the shadows. || CN=规则写在明面上，结局握在我们手里。
+43722 [name?] EN=Difficulty: Hell || CN=战斗 难度：地狱
+43723 [name?] EN=Difficulty: Nightmare || CN=战斗 难度：噩梦
+43724 [name?] EN=Difficulty: Hard || CN=战斗 难度：困难
+43725 [name?] EN=Difficulty: Normal || CN=战斗 难度：普通
+43726 [name?] EN=Difficulty: Easy || CN=战斗 难度：简单
+43727 [name?] EN=The Fallen Covenant || CN=堕天孪骸
+43728 [name?] EN=（测试文本）双子boss || CN=（测试文本）双子boss
+43729 [name?] EN=Base Effect || CN=基础效果
+43730 [name?] EN=Enhancement Effects || CN=养成效果
+43731 [other] EN=Aspect not activated. || CN=形态尚未激活
+43732 [name?] EN=New Aspect Activated || CN=新形态激活
+43733 [other] EN=Hero appearance has been automatically adjusted to the <color=#fdbe36> || CN=英雄形象已自动调整为<color=#28d37c>{name1}</color>的<color=#f
+43734 [name?] EN=巅峰竞技场录像（测试文本） || CN=巅峰竞技场录像（测试文本）
+43735 [name?] EN=巅峰竞技场演习（测试文本） || CN=巅峰竞技场演习（测试文本）
+######## 2422 27
+43775 [name?] EN=Galloway || CN=加洛威
+43776 [name?] EN=Hero: Galloway || CN=英雄：加洛威
+43777 [name?] EN=Veyrathia Soulstone || CN=薇拉希娅魂石
+43778 [other] EN=With the power of Veyrathia infused within, the Soulstone can be used  || CN=蕴含英魂之力的石头，可以帮助薇拉希娅进行觉醒。
+43779 [name?] EN=Amelia Ainsworth Soulstone || CN=阿玫莉亚魂石
+43780 [other] EN=With the power of Amelia Ainsworth infused within, the Soulstone can b || CN=蕴含英魂之力的石头，可以帮助阿玫莉亚进行觉醒。
+43781 [name?] EN=Galloway Soulstone || CN=加洛威魂石
+43782 [other] EN=With the power of Galloway infused within, the Soulstone can be used t || CN=蕴含英魂之力的石头，可以帮助加洛威进行觉醒。
+43783 [desc] EN=Deals <color="#4A9DF2">{skm1}%</color> DMG to <color="#4A9DF2">1</colo || CN=对范围内<color="#4A9DF2">1</color>名敌人造成<color="#4A9DF2
+43784 [name?] EN=Umbral State || CN=龙焰觉醒
+43785 [desc] EN=Enters an enhanced state: Increases DMG by <color="#4A9DF2">{skm1}%</c || CN=进入强化状态：伤害提升<color="#4A9DF2">{skm1}%</color>，普通攻击范围
+43786 [name?] EN=Void Spark || CN=灾炎余烬
+43787 [desc] EN=During the Ultimate, each Basic ATK deals <color="#4A9DF2">{skm2}%</co || CN=终结技期间，每次普通攻击会对攻击范围内随机敌人造成<color="#4A9DF2">{skm1}</
+43788 [desc] EN=Each Basic ATK has a(n) <color="#4A9DF2">{skm1}%</color> chance to thr || CN=普通攻击时，有<color="#4A9DF2">{skm1}%</color>概率对目标敌人投掷一根
+43789 [desc] EN=Each Basic ATK has a(n) <color="#4A9DF2">{skm1}%</color> chance to thr || CN=普通攻击时，有<color="#4A9DF2">{skm1}%</color>概率对目标敌人投掷一根
+43790 [desc] EN=When there is only <color="#4A9DF2">1</color> enemy in range, increase || CN=当攻击范围内只有<color="#4A9DF2">1</color>名敌人时，普通攻击、<color
+43791 [desc] EN=Increases faction team members' basic attributes by <color="#4A9DF2">{ || CN=阵营小队成员基础属性提升<color="#4A9DF2">{skm7}%</color>。 每名阵营
+43792 [desc] EN=When <color="#28d37c">[323581]</color> or an Ultimate ATK kills a targ || CN=<color="#28d37c">[323581]</color>及终结技攻击造成击杀时，回复自身<
+43793 [name?] EN=Heroic Shot || CN=鹰眼狙杀
+43794 [desc] EN=When activated, inflicts <color="#fd4540">[323800,param2]</color> on < || CN=开启后，对攻击范围内<color="#4A9DF2">{skm1}</color>个目标附加<col
+43795 [name?] EN=Small Victories || CN=致命破绽
+43796 [desc] EN=For every <color="#4A9DF2">{skm1}</color> debuff(s) on the target, inc || CN=目标身上每有<color="#4A9DF2">{skm1}</color>个减益效果，对其造成伤害增
+43797 [desc] EN=Launches 1 Sync regardless of distance at up to <color="#4A9DF2">{skm1 || CN=对场上被附加<color="#fd4540">[323800]</color>的最多<color="
+43798 [desc] EN=Launches 1 Sync regardless of distance at up to <color="#4A9DF2">{skm1 || CN=对场上被附加<color="#fd4540">[323800]</color>的最多<color="
+43799 [desc] EN=Targets hit by the arrow of his Sync take <color="#4A9DF2">{skm1}%</co || CN=追击箭命中的目标受到自身的伤害增加<color="#4A9DF2">{skm1}%</color>，
+43800 [desc] EN=Every <color="#4A9DF2">{skm1}</color> time(s) the hero triggers his Ta || CN=天赋追击每触发<color="#4A9DF2">{skm1}</color>次，下次追击改为连续发射
+43801 [desc] EN=During the Ultimate, the hero's Basic ATK can hit <color="#4A9DF2">{sk || CN=终结技持续期间的普攻目标数量增加<color="#4A9DF2">{skm1}</color>
+

@@ -1,0 +1,2170 @@
+{
+  "version": 2,
+  "provenance": "User approved primary skin + unique summon/pantheon/dwarf campsite skin + original 9999 voucher pack on every page.",
+  "themes": [
+    {
+      "theme": 1,
+      "model": "213211",
+      "skin_id": 2132100,
+      "item_id": 310059,
+      "name": "\u55dc\u7f6a\u5723\u5f92",
+      "hero": "\u50b2\u6162",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_01_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_01_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount.unity3d"
+    },
+    {
+      "theme": 2,
+      "model": "204812",
+      "skin_id": 2048101,
+      "item_id": 310063,
+      "name": "\u9ab8\u9aa8\u82b1\u56ed\u4e4b\u4e3b",
+      "hero": "\u5179\u4e3d\u5fd2",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_02_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_02_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount2.unity3d"
+    },
+    {
+      "theme": 3,
+      "model": "233511",
+      "skin_id": 2335100,
+      "item_id": 310078,
+      "name": "\u6697\u591c\u65b0\u5a18",
+      "hero": "\u7c73\u5a1c",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_03_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_03_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount3.unity3d"
+    },
+    {
+      "theme": 4,
+      "model": "226611",
+      "skin_id": 2266100,
+      "item_id": 310072,
+      "name": "\u79e9\u5e8f\u5ba1\u5224\u957f",
+      "hero": "\u82f1\u683c\u4e3d\u5fb7",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_04_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_04_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount4.unity3d"
+    },
+    {
+      "theme": 5,
+      "model": "234411",
+      "skin_id": 2344100,
+      "item_id": 310089,
+      "name": "\u7eef\u7ea2\u9547\u9b42\u66f2",
+      "hero": "\u7f57\u838e\u8389\u5a05",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_05_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_05_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount5.unity3d"
+    },
+    {
+      "theme": 6,
+      "model": "226311",
+      "skin_id": 2263100,
+      "item_id": 310087,
+      "name": "\u751c\u5fc3\u6076\u9b3c",
+      "hero": "\u5f17\u6069",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_06_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_06_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount6.unity3d"
+    },
+    {
+      "theme": 7,
+      "model": "226711",
+      "skin_id": 2267100,
+      "item_id": 310091,
+      "name": "\u5047\u9762\u602a\u76d7",
+      "hero": "\u4e9a\u742a\u83c8",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_07_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_07_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount7.unity3d"
+    },
+    {
+      "theme": 8,
+      "model": "225911",
+      "skin_id": 2259100,
+      "item_id": 310092,
+      "name": "\u6df7\u4e71\u4e4b\u63e1",
+      "hero": "\u9b54\u541b\u83f2\u5c3c\u4e9a\u65af",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_08_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_08_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount8.unity3d"
+    },
+    {
+      "theme": 9,
+      "model": "236411",
+      "skin_id": 2364100,
+      "item_id": 310100,
+      "name": "\u5f52\u9b42\u5bfb\u537f",
+      "hero": "\u987e\u7f3a",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_09_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_09_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount9.unity3d"
+    },
+    {
+      "theme": 10,
+      "model": "228911",
+      "skin_id": 2289100,
+      "item_id": 310099,
+      "name": "\u89d2\u6597\u573a\u7684\u51a0\u519b",
+      "hero": "\u7490\u7490",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_10_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_10_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount10.unity3d"
+    },
+    {
+      "theme": 11,
+      "model": "236311",
+      "skin_id": 2363100,
+      "item_id": 310104,
+      "name": "\u711a\u7130\u6b8b\u5f71",
+      "hero": "\u8be5\u5357",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_11_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_11_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount11.unity3d"
+    },
+    {
+      "theme": 13,
+      "model": "227511",
+      "skin_id": 2275100,
+      "item_id": 310110,
+      "name": "\u6708\u72e9\u5fb7\u9c81\u4f0a",
+      "hero": "\u5854\u7433",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_13_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_13_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount13.unity3d"
+    },
+    {
+      "theme": 14,
+      "model": "234711",
+      "skin_id": 2347100,
+      "item_id": 310119,
+      "name": "******\u00b7\u76ae\u80a41",
+      "hero": "******",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_14_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_14_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount14.unity3d"
+    },
+    {
+      "theme": 15,
+      "model": "223412",
+      "skin_id": 2234101,
+      "item_id": 310114,
+      "name": "\u745e\u6587\u970d\u5fb7\u00b7\u76ae\u80a42",
+      "hero": "\u745e\u6587\u970d\u5fb7",
+      "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_15_all.png",
+      "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_15_all.png",
+      "ready": true,
+      "primary_evidence": "UI/ActPage_ActSkindiscount15.unity3d"
+    }
+  ],
+  "downloads": [
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_1_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_1_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_1_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_01_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_01_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_01_all.png",
+      "ok": true,
+      "sha256": "d6f46b619184b96cd94e4b3f9d0ff7351a34ca0052c4ba5259c5fa1691ee412d"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_01_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_01_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_01_all.png",
+      "ok": true,
+      "sha256": "d6f46b619184b96cd94e4b3f9d0ff7351a34ca0052c4ba5259c5fa1691ee412d"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_01_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_01_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_01_all.png",
+      "ok": true,
+      "sha256": "54dcf4a33839ca10215200414d280ed27159964a20f3a899431c4b6ae0433457"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_2_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_2_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_2_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_02_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_02_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_02_all.png",
+      "ok": true,
+      "sha256": "efaaf1937c3594990c729deb6b700270fd1f6f103de3caff892814966b560829"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_02_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_02_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_02_all.png",
+      "ok": true,
+      "sha256": "efaaf1937c3594990c729deb6b700270fd1f6f103de3caff892814966b560829"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_02_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_02_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_02_all.png",
+      "ok": true,
+      "sha256": "e6b1963526dd10d469fb53f566937d9388d8db4cc5e50ebdaf09683783a0ac84"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_3_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_3_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_3_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_03_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_03_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_03_all.png",
+      "ok": true,
+      "sha256": "126f43be0c2f28db1b655805206529cfbdf81f98f7ff65cb9a49dc742044e787"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_03_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_03_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_03_all.png",
+      "ok": true,
+      "sha256": "126f43be0c2f28db1b655805206529cfbdf81f98f7ff65cb9a49dc742044e787"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_03_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_03_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_03_all.png",
+      "ok": true,
+      "sha256": "1a75fc97d2233ff499a30c00c56471beb2400a41abd45327c1d3f3545d942f81"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_4_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_4_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_4_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_04_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_04_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_04_all.png",
+      "ok": true,
+      "sha256": "aabaa7a7b52489725d5513c6567ecba012acc608bc14d50a244f4b74f4d5355f"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_04_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_04_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_04_all.png",
+      "ok": true,
+      "sha256": "aabaa7a7b52489725d5513c6567ecba012acc608bc14d50a244f4b74f4d5355f"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_04_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_04_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_04_all.png",
+      "ok": true,
+      "sha256": "d03953295015c1e09557bfe7dbcf012a88abe20625af39ad4d86a11bf4161d2a"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_5_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_5_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_5_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_05_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_05_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_05_all.png",
+      "ok": true,
+      "sha256": "8749c1ed81089fceefe0f5eac98c670668802f71435d677d4d1f4da1c06ed0a5"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_05_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_05_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_05_all.png",
+      "ok": true,
+      "sha256": "8749c1ed81089fceefe0f5eac98c670668802f71435d677d4d1f4da1c06ed0a5"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_05_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_05_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_05_all.png",
+      "ok": true,
+      "sha256": "5776f8c058b88bd8885c568bb23713173b222f7face10bc27354ad06886476bb"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_6_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_6_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_6_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_06_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_06_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_06_all.png",
+      "ok": true,
+      "sha256": "3aa0b219248205a7194779a654d3e861821ef0bd57372cd015e71d06a61b9aab"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_06_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_06_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_06_all.png",
+      "ok": true,
+      "sha256": "3aa0b219248205a7194779a654d3e861821ef0bd57372cd015e71d06a61b9aab"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_06_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_06_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_06_all.png",
+      "ok": true,
+      "sha256": "9d8ddf8cb89d285f21650e81298d6ecfe38d2661b2bb9e0eb3e094a2f888da41"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_7_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_7_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_7_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_07_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_07_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_07_all.png",
+      "ok": true,
+      "sha256": "e6e44686f960493b99e8bb9eefdd25055849e1799b867ae9a21ff269faee778e"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_07_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_07_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_07_all.png",
+      "ok": true,
+      "sha256": "e6e44686f960493b99e8bb9eefdd25055849e1799b867ae9a21ff269faee778e"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_07_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_07_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_07_all.png",
+      "ok": true,
+      "sha256": "cab47f775bbb94ceb5c3f7064675040af37514002c47a13024b6dbeb5a1af0c1"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_8_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_8_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_8_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_08_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_08_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_08_all.png",
+      "ok": true,
+      "sha256": "039e10b4eb4e2b13d3f757322266a2e0c72f9c29072b795a310e4ec4f7cc3384"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_08_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_08_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_08_all.png",
+      "ok": true,
+      "sha256": "039e10b4eb4e2b13d3f757322266a2e0c72f9c29072b795a310e4ec4f7cc3384"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_08_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_08_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_08_all.png",
+      "ok": true,
+      "sha256": "94aa79988d31e905d390d46839e79140360c099c1897e56f7760073501c08401"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_9_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_9_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_9_all.png",
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_09_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_09_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_09_all.png",
+      "ok": true,
+      "sha256": "93062c6784e73ff29510bf8f670600caefe4a2baff7acdfa95d7f0d15621ef67"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_09_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_09_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_09_all.png",
+      "ok": true,
+      "sha256": "93062c6784e73ff29510bf8f670600caefe4a2baff7acdfa95d7f0d15621ef67"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_09_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_09_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_09_all.png",
+      "ok": true,
+      "sha256": "3d81144230670b1d5266059aa32c1e976e4ba09f170294b983071f14783b7c12"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_10_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_10_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_10_all.png",
+      "ok": true,
+      "sha256": "8eb7402beed01db7a26add055ade407b4d9f15c98172ed9ae62bcfb717c448cb"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_10_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_10_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_10_all.png",
+      "ok": true,
+      "sha256": "8eb7402beed01db7a26add055ade407b4d9f15c98172ed9ae62bcfb717c448cb"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_10_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_10_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_10_all.png",
+      "ok": true,
+      "sha256": "edd10a5812a4b0e83c1e04e1561b5405bdb65b83f6befbc8c977cbff6818a409"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_11_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_11_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_11_all.png",
+      "ok": true,
+      "sha256": "43b870f26b467e58324e80b49ab9d46119026700e03deec82d3ce92bbb7b0357"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_11_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_11_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_11_all.png",
+      "ok": true,
+      "sha256": "43b870f26b467e58324e80b49ab9d46119026700e03deec82d3ce92bbb7b0357"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_11_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_11_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_11_all.png",
+      "ok": true,
+      "sha256": "cac274d009d2e134fc44cea43c902eba4d39244436216df2fb91e42a3ca68208"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_13_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_13_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_13_all.png",
+      "ok": true,
+      "sha256": "585dc14a15744e35d680fdefdfb071a733a6a2d4fe4d555f7bba59a8d9cb9ee0"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_13_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_13_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_13_all.png",
+      "ok": true,
+      "sha256": "585dc14a15744e35d680fdefdfb071a733a6a2d4fe4d555f7bba59a8d9cb9ee0"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_13_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_13_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_13_all.png",
+      "ok": true,
+      "sha256": "2b2bc07665aa08b0a8f396dfa75df943c4253d9122602426edb4d1e621149076"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_14_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_14_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_14_all.png",
+      "ok": true,
+      "sha256": "39f6badb14df1b92af2b4adb7def01e6f301bffa91d9c5203aba5b497db6f37a"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_14_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_14_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_14_all.png",
+      "ok": true,
+      "sha256": "39f6badb14df1b92af2b4adb7def01e6f301bffa91d9c5203aba5b497db6f37a"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_14_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_14_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_14_all.png",
+      "ok": true,
+      "sha256": "27a4e9c66fca7ad635e9c058065712379ccbcb65b2d67913490279f71c37736f"
+    },
+    {
+      "path": "zgame2048/activity/SkinDiscount/activity_skindiscount_15_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_15_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame2048/activity/SkinDiscount/activity_skindiscount_15_all.png",
+      "ok": true,
+      "sha256": "3f086876bf89c51c43826ffc78596510b76b92d886403bf2263385a1fe3f6a6b"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_skindiscount_15_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_skindiscount_15_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_skindiscount_15_all.png",
+      "ok": true,
+      "sha256": "3f086876bf89c51c43826ffc78596510b76b92d886403bf2263385a1fe3f6a6b"
+    },
+    {
+      "path": "zgame/activity/SkinDiscount/activity_btn_skindiscount_15_all.png",
+      "file": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-rerun-assets\\activity_btn_skindiscount_15_all.png",
+      "url": "https://akmcdn.ztdheros.com/activity_pic/zgame/activity/SkinDiscount/activity_btn_skindiscount_15_all.png",
+      "ok": true,
+      "sha256": "85a3615ff9df20e9a9334ac3832838a051a60ac4b2a1071056a708223437d985"
+    }
+  ],
+  "events": [
+    {
+      "source_id": 181590001,
+      "record": {
+        "iActivityId": 181590001,
+        "iActivityType": 159,
+        "sTitle": "\u50b2\u6162 - \u55dc\u7f6a\u5723\u5f92",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_01_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_01_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310059|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310059,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1201,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount;Panel_ActSkindiscountQuest",
+        "mItemCDNList": {
+          "310059": "local/skin-sale-card/310059.png",
+          "1201": "Atlas_CallingStoneSkin/CallingStone_skin_img_02",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 1,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 1,
+        "model": "213211",
+        "skin_id": 2132100,
+        "item_id": 310059,
+        "name": "\u55dc\u7f6a\u5723\u5f92",
+        "hero": "\u50b2\u6162",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_01_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_01_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1201,
+        "skin_id": 2,
+        "npc": 1001010,
+        "name": "\u8299\u857e\u96c5\u4e4b\u6811",
+        "icon": "CallingStone_skin_img_02"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590002,
+      "record": {
+        "iActivityId": 181590002,
+        "iActivityType": 159,
+        "sTitle": "\u5179\u4e3d\u5fd2 - \u9ab8\u9aa8\u82b1\u56ed\u4e4b\u4e3b",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "local/skin-sale-scene/204812.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_02_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310063|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310063,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1301,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount2;Panel_ActSkindiscountQuest2",
+        "mItemCDNList": {
+          "310063": "local/skin-sale-card/310063.png",
+          "1301": "Atlas_CallingStoneSkin/CallingStone_skin_img_102",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 2,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 2,
+        "model": "204812",
+        "skin_id": 2048101,
+        "item_id": 310063,
+        "name": "\u9ab8\u9aa8\u82b1\u56ed\u4e4b\u4e3b",
+        "hero": "\u5179\u4e3d\u5fd2",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_02_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_02_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount2.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1301,
+        "skin_id": 102,
+        "npc": 60141,
+        "name": "\u8d6b\u5229\u4fc4\u65af",
+        "icon": "CallingStone_skin_img_102"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590003,
+      "record": {
+        "iActivityId": 181590003,
+        "iActivityType": 159,
+        "sTitle": "\u7c73\u5a1c - \u6697\u591c\u65b0\u5a18",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_03_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_03_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310078|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310078,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1401,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount3;Panel_ActSkindiscountQuest3",
+        "mItemCDNList": {
+          "310078": "local/skin-sale-card/310078.png",
+          "1401": "Atlas_CallingStoneSkin/CallingStone_skin_img_202",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 3,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 3,
+        "model": "233511",
+        "skin_id": 2335100,
+        "item_id": 310078,
+        "name": "\u6697\u591c\u65b0\u5a18",
+        "hero": "\u7c73\u5a1c",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_03_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_03_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount3.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1401,
+        "skin_id": 202,
+        "npc": 20114,
+        "name": "\u7ea2\u80e1\u5b50",
+        "icon": "CallingStone_skin_img_202"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590004,
+      "record": {
+        "iActivityId": 181590004,
+        "iActivityType": 159,
+        "sTitle": "\u82f1\u683c\u4e3d\u5fb7 - \u79e9\u5e8f\u5ba1\u5224\u957f",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_04_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_04_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310072|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310072,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1202,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount4;Panel_ActSkindiscountQuest4",
+        "mItemCDNList": {
+          "310072": "local/skin-sale-card/310072.png",
+          "1202": "Atlas_CallingStoneSkin/CallingStone_skin_img_03",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 4,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 4,
+        "model": "226611",
+        "skin_id": 2266100,
+        "item_id": 310072,
+        "name": "\u79e9\u5e8f\u5ba1\u5224\u957f",
+        "hero": "\u82f1\u683c\u4e3d\u5fb7",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_04_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_04_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount4.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1202,
+        "skin_id": 3,
+        "npc": 1001010,
+        "name": "\u661f\u95e8",
+        "icon": "CallingStone_skin_img_03"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590005,
+      "record": {
+        "iActivityId": 181590005,
+        "iActivityType": 159,
+        "sTitle": "\u7f57\u838e\u8389\u5a05 - \u7eef\u7ea2\u9547\u9b42\u66f2",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_05_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_05_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310089|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310089,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1302,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount5;Panel_ActSkindiscountQuest5",
+        "mItemCDNList": {
+          "310089": "local/skin-sale-card/310089.png",
+          "1302": "Atlas_CallingStoneSkin/CallingStone_skin_img_103",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 5,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 5,
+        "model": "234411",
+        "skin_id": 2344100,
+        "item_id": 310089,
+        "name": "\u7eef\u7ea2\u9547\u9b42\u66f2",
+        "hero": "\u7f57\u838e\u8389\u5a05",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_05_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_05_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount5.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1302,
+        "skin_id": 103,
+        "npc": 60141,
+        "name": "\u8986\u6d77",
+        "icon": "CallingStone_skin_img_103"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590006,
+      "record": {
+        "iActivityId": 181590006,
+        "iActivityType": 159,
+        "sTitle": "\u5f17\u6069 - \u751c\u5fc3\u6076\u9b3c",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_06_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_06_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310087|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310087,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1402,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount6;Panel_ActSkindiscountQuest6",
+        "mItemCDNList": {
+          "310087": "local/skin-sale-card/310087.png",
+          "1402": "Atlas_CallingStoneSkin/CallingStone_skin_img_203",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 6,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 6,
+        "model": "226311",
+        "skin_id": 2263100,
+        "item_id": 310087,
+        "name": "\u751c\u5fc3\u6076\u9b3c",
+        "hero": "\u5f17\u6069",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_06_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_06_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount6.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1402,
+        "skin_id": 203,
+        "npc": 20114,
+        "name": "\u7fbd\u843d",
+        "icon": "CallingStone_skin_img_203"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590007,
+      "record": {
+        "iActivityId": 181590007,
+        "iActivityType": 159,
+        "sTitle": "\u4e9a\u742a\u83c8 - \u5047\u9762\u602a\u76d7",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_07_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_07_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310091|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310091,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1203,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount7;Panel_ActSkindiscountQuest7",
+        "mItemCDNList": {
+          "310091": "local/skin-sale-card/310091.png",
+          "1203": "Atlas_CallingStoneSkin/CallingStone_skin_img_04",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 7,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 7,
+        "model": "226711",
+        "skin_id": 2267100,
+        "item_id": 310091,
+        "name": "\u5047\u9762\u602a\u76d7",
+        "hero": "\u4e9a\u742a\u83c8",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_07_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_07_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount7.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1203,
+        "skin_id": 4,
+        "npc": 1001010,
+        "name": "\u7948\u613f\u4e4b\u6811",
+        "icon": "CallingStone_skin_img_04"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590008,
+      "record": {
+        "iActivityId": 181590008,
+        "iActivityType": 159,
+        "sTitle": "\u9b54\u541b\u83f2\u5c3c\u4e9a\u65af - \u6df7\u4e71\u4e4b\u63e1",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_08_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_08_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310092|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310092,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1303,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount8;Panel_ActSkindiscountQuest8",
+        "mItemCDNList": {
+          "310092": "local/skin-sale-card/310092.png",
+          "1303": "Atlas_CallingStoneSkin/CallingStone_skin_img_104",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 8,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 8,
+        "model": "225911",
+        "skin_id": 2259100,
+        "item_id": 310092,
+        "name": "\u6df7\u4e71\u4e4b\u63e1",
+        "hero": "\u9b54\u541b\u83f2\u5c3c\u4e9a\u65af",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_08_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_08_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount8.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1303,
+        "skin_id": 104,
+        "npc": 60141,
+        "name": "\u82cd\u7a79\u4e4b\u7ffc",
+        "icon": "CallingStone_skin_img_104"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590009,
+      "record": {
+        "iActivityId": 181590009,
+        "iActivityType": 159,
+        "sTitle": "\u987e\u7f3a - \u5f52\u9b42\u5bfb\u537f",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_09_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_09_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310100|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310100,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1204,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount9;Panel_ActSkindiscountQuest9",
+        "mItemCDNList": {
+          "310100": "local/skin-sale-card/310100.png",
+          "1204": "Atlas_CallingStoneSkin/CallingStone_skin_img_05",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 9,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 9,
+        "model": "236411",
+        "skin_id": 2364100,
+        "item_id": 310100,
+        "name": "\u5f52\u9b42\u5bfb\u537f",
+        "hero": "\u987e\u7f3a",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_09_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_09_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount9.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1204,
+        "skin_id": 5,
+        "npc": 1001010,
+        "name": "\u6df7\u6c8c\u9b54\u950b",
+        "icon": "CallingStone_skin_img_05"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590010,
+      "record": {
+        "iActivityId": 181590010,
+        "iActivityType": 159,
+        "sTitle": "\u7490\u7490 - \u89d2\u6597\u573a\u7684\u51a0\u519b",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_10_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_10_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310099|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310099,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1205,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount10;Panel_ActSkindiscountQuest10",
+        "mItemCDNList": {
+          "310099": "local/skin-sale-card/310099.png",
+          "1205": "Atlas_CallingStoneSkin/CallingStone_skin_img_06",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 10,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 10,
+        "model": "228911",
+        "skin_id": 2289100,
+        "item_id": 310099,
+        "name": "\u89d2\u6597\u573a\u7684\u51a0\u519b",
+        "hero": "\u7490\u7490",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_10_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_10_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount10.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1205,
+        "skin_id": 6,
+        "npc": 1001010,
+        "name": "\u5317\u5883\u738b\u5ea7",
+        "icon": "CallingStone_skin_img_06"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590011,
+      "record": {
+        "iActivityId": 181590011,
+        "iActivityType": 159,
+        "sTitle": "\u8be5\u5357 - \u711a\u7130\u6b8b\u5f71",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_11_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_11_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310104|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310104,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1206,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount11;Panel_ActSkindiscountQuest11",
+        "mItemCDNList": {
+          "310104": "local/skin-sale-card/310104.png",
+          "1206": "Atlas_CallingStoneSkin/CallingStone_skin_img_07",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 11,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 11,
+        "model": "236311",
+        "skin_id": 2363100,
+        "item_id": 310104,
+        "name": "\u711a\u7130\u6b8b\u5f71",
+        "hero": "\u8be5\u5357",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_11_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_11_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount11.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1206,
+        "skin_id": 7,
+        "npc": 1001010,
+        "name": "\u83ab\u91cc\u767b\u50cf",
+        "icon": "CallingStone_skin_img_07"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 181590013,
+      "record": {
+        "iActivityId": 181590013,
+        "iActivityType": 159,
+        "sTitle": "\u5854\u7433 - \u6708\u72e9\u5fb7\u9c81\u4f0a",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_13_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_13_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310110|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310110,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1207,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount13;Panel_ActSkindiscountQuest13",
+        "mItemCDNList": {
+          "310110": "local/skin-sale-card/310110.png",
+          "1207": "Atlas_CallingStoneSkin/CallingStone_skin_img_08",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 13,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 13,
+        "model": "227511",
+        "skin_id": 2275100,
+        "item_id": 310110,
+        "name": "\u6708\u72e9\u5fb7\u9c81\u4f0a",
+        "hero": "\u5854\u7433",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_13_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_13_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount13.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1207,
+        "skin_id": 8,
+        "npc": 1001010,
+        "name": "\u74e6\u857e\u4e9a\u50cf",
+        "icon": "CallingStone_skin_img_08"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 2610111020,
+      "record": {
+        "iActivityId": 2610111020,
+        "iActivityType": 159,
+        "sTitle": "****** - ******\u00b7\u76ae\u80a41",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_14_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_14_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310119|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601001": {
+            "vProductItemList": [
+              {
+                "iID": 310119,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601002": {
+            "vProductItemList": [
+              {
+                "iID": 1209,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount14;Panel_ActSkindiscountQuest14",
+        "mItemCDNList": {
+          "310119": "zgame/activity/SkinShop/shop_skincard_skin234711RZ_20261112_all.png",
+          "1209": "Atlas_CallingStoneSkin/CallingStone_skin_img_10",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 14,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 14,
+        "model": "234711",
+        "skin_id": 2347100,
+        "item_id": 310119,
+        "name": "******\u00b7\u76ae\u80a41",
+        "hero": "******",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_14_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_14_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount14.unity3d"
+      },
+      "product_versions": {
+        "2601002": 2
+      },
+      "companion": {
+        "item_id": 1209,
+        "skin_id": 10,
+        "npc": 1001010,
+        "name": "\u5723\u8bde\u6811",
+        "icon": "CallingStone_skin_img_10"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    },
+    {
+      "source_id": 2610111021,
+      "record": {
+        "iActivityId": 2610111021,
+        "iActivityType": 159,
+        "sTitle": "\u745e\u6587\u970d\u5fb7 - \u745e\u6587\u970d\u5fb7\u00b7\u76ae\u80a42",
+        "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002",
+        "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+        "iBeginTime": 0,
+        "iEndTime": 2145916799,
+        "iShowTimeBegin": 0,
+        "iShowTimeEnd": 2145916799,
+        "bShowInList": 1,
+        "iActivityPriority": 20000,
+        "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_15_all.png",
+        "bShowTimer": 1,
+        "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_15_all.png",
+        "iShowActivityControl": 1,
+        "sRewardView": "310114|zgame/activity/activity_btn_calendartips_all.png",
+        "iClientShowOpenStage": 1003001
+      },
+      "common": {
+        "uiPassStage": 1003001,
+        "mProducts": {
+          "2601003": {
+            "vProductItemList": [
+              {
+                "iID": 310114,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601004": {
+            "vProductItemList": [
+              {
+                "iID": 1210,
+                "iNum": 1
+              }
+            ]
+          },
+          "2601007": {
+            "vProductItemList": [
+              {
+                "iID": 31097,
+                "iNum": 1
+              }
+            ]
+          }
+        },
+        "vDiscountCost": [
+          {
+            "iID": 62,
+            "iNum": 1
+          }
+        ],
+        "vQuests": [
+          2400001,
+          2400002,
+          2400003,
+          2400004,
+          2400005,
+          2400006,
+          2400007,
+          2400008,
+          2400009
+        ]
+      },
+      "client": {
+        "sPrefabName": "ActPage_ActSkindiscount15;Panel_ActSkindiscountQuest15",
+        "mItemCDNList": {
+          "310114": "zgame/activity/SkinShop/shop_skincard_skin223412RZ_20261027_all.png",
+          "1210": "Atlas_CallingStoneSkin/CallingStone_skin_img_11",
+          "31097": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png"
+        }
+      },
+      "theme": 15,
+      "provenance": "user_approved_mixed_rerun",
+      "primary": {
+        "theme": 15,
+        "model": "223412",
+        "skin_id": 2234101,
+        "item_id": 310114,
+        "name": "\u745e\u6587\u970d\u5fb7\u00b7\u76ae\u80a42",
+        "hero": "\u745e\u6587\u970d\u5fb7",
+        "background": "zgame2048/activity/SkinDiscount/activity_skindiscount_15_all.png",
+        "banner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_15_all.png",
+        "ready": true,
+        "primary_evidence": "UI/ActPage_ActSkindiscount15.unity3d"
+      },
+      "product_versions": {
+        "2601004": 2
+      },
+      "companion": {
+        "item_id": 1210,
+        "skin_id": 11,
+        "npc": 1001010,
+        "name": "\u7ed8\u4e16\u754c",
+        "icon": "CallingStone_skin_img_11"
+      },
+      "pricing_policy": "Borrow existing official skin SKUs, and unchanged 2601007 pack (9999 baseline); user-approved assortment."
+    }
+  ],
+  "excluded_themes": {
+    "12": "No primary skin identity in prefab; do not fabricate a skin/background pairing."
+  },
+  "local_card_assets": [
+    {
+      "path": "local/skin-sale-card/310059.png",
+      "file": "local_skin_card_310059.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\213211.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "1eb18b909d6afd65292e0de5f34dbcc2760d264f09ac8d35e63d7c7a7e49c6ab"
+    },
+    {
+      "path": "local/skin-sale-card/310063.png",
+      "file": "local_skin_card_310063.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\204812.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "4325d66717282cf63c588cbbc9cedb2e47a61e1408c64349e54578cdba49ee40"
+    },
+    {
+      "path": "local/skin-sale-card/310078.png",
+      "file": "local_skin_card_310078.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\233511.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "9abf544b2d1db7eda55713fcb16225afa1cb399f9b365a54e4fde5a42aea98e6"
+    },
+    {
+      "path": "local/skin-sale-card/310072.png",
+      "file": "local_skin_card_310072.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\226611.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "f17550e76b392aa7bd26ac2093aa3ce8870a17e942d4c95dd13a692a553e2914"
+    },
+    {
+      "path": "local/skin-sale-card/310089.png",
+      "file": "local_skin_card_310089.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\234411.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "32e767a74cde283e2dd9831d9ec6c488d8cfb3c0635a7adc4b19c9537e32dc34"
+    },
+    {
+      "path": "local/skin-sale-card/310087.png",
+      "file": "local_skin_card_310087.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\226311.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "dce6d71aef45363ab4674879070f511720850e1b6340e3db422a9ee11971e8e2"
+    },
+    {
+      "path": "local/skin-sale-card/310091.png",
+      "file": "local_skin_card_310091.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\226711.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "ab2b6d8ecc65d7a08b5fedf9e44f1b8191342589ec1b6541f3aecf18943a3482"
+    },
+    {
+      "path": "local/skin-sale-card/310092.png",
+      "file": "local_skin_card_310092.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\225911.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "22d22c4477779879c136c8beb4a888ab310aea85c78a10c38246313eeee6e2b0"
+    },
+    {
+      "path": "local/skin-sale-card/310100.png",
+      "file": "local_skin_card_310100.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\236411.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "779b5021b7f20a7a9e414a36c7642f9bdb15e0bb31556b1eea19c7acc62376ad"
+    },
+    {
+      "path": "local/skin-sale-card/310099.png",
+      "file": "local_skin_card_310099.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\228911.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "1368774c95341f95dcd2aa7f2b57386ecd34c4ae8e81f5e8ef2897e18dfecb69"
+    },
+    {
+      "path": "local/skin-sale-card/310104.png",
+      "file": "local_skin_card_310104.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\236311.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "7919c7539faab9f88e91d60df66bf9fcee631ac05fa67a4afd7fbe52405eacde"
+    },
+    {
+      "path": "local/skin-sale-card/310110.png",
+      "file": "local_skin_card_310110.png",
+      "width": 200,
+      "height": 368,
+      "ok": true,
+      "source": "D:\\BaiduNetdiskDownload\\cxswz_updated_139\\_docs\\skin-original-poses\\227511.png",
+      "operation": "original complete Spine 3.8 pose, equal-axis fit over matching original background; no HeroBust fallback",
+      "sha256": "c7f2edc6e0bb69bcff5f133184c0ec799731a1136642c74137b17ec04f2b86bb"
+    },
+    {
+      "path": "local/skin-sale-scene/204812.png",
+      "file": "local_skin_scene_204812.png",
+      "width": 1496,
+      "height": 640,
+      "ok": true,
+      "source": "original theme 2 background + matching original skeleton pose",
+      "sha256": "6c36686be73373c83a391d428dc490f3a23fc03268fc838e69d9eb30368a72c1"
+    }
+  ]
+}

@@ -1,0 +1,996 @@
+{
+ "ok": [
+  "AccessSource",
+  "ActivityBossReward",
+  "ActivityBossSkill",
+  "ActivityDecryption",
+  "ActivityDecryptionMap",
+  "ActivityPartStage",
+  "ActivityPicStory",
+  "ActivityStageLevel",
+  "ActivityTalent",
+  "AdvanceDestinyTask",
+  "Advanced",
+  "AdvancedEnu",
+  "AffixesContainer",
+  "ArmyComulativeGetReward",
+  "ArmyShopItemRefresh",
+  "Artifact",
+  "ArtifactDarkRefine",
+  "ArtifactFragment",
+  "ArtifactLevelUp",
+  "ArtifactRefineCost",
+  "ArtifactRefineRandom",
+  "ArtifactRefineRule",
+  "Artifactbreak",
+  "AttackRange",
+  "Attribute",
+  "AutoChat",
+  "Awakening",
+  "BMCommodity",
+  "BUFFAttribute",
+  "BUFFAttributeGroup",
+  "BattleArmorAttack",
+  "BattleCommonConfig",
+  "BattleCommonHeroAI",
+  "BattleCommonStageAI",
+  "BattleDeadSytem",
+  "BattleHeroGrowthSkill",
+  "BattleSoldierAttribute",
+  "BattleStageAI",
+  "BattleStageHeroAI",
+  "BattleStageRealTimeAI",
+  "BattleStageRealTimeHeroAI",
+  "BattleStageRule",
+  "BattleStageWaveRandom",
+  "BattleTextShow",
+  "BeastAttrEffect",
+  "BeastAttrLevelUp",
+  "BeastBase",
+  "BeastCombat",
+  "BeastEvent",
+  "BeastEventEffect",
+  "BigMapAcquire",
+  "BigMapActor",
+  "BigMapBubbleDialogue",
+  "BigMapBubbleDialogueContent",
+  "BigMapContainer",
+  "BigMapCopy",
+  "BigMapCopyType",
+  "BigMapEndGameRefresh",
+  "BigMapEvent",
+  "BigMapEventPerformance",
+  "BigMapEventStateBehaviour",
+  "BigMapExtensionList",
+  "BigMapFirstClear",
+  "BigMapGuide",
+  "BigMapHeroSkillUp",
+  "BigMapMercenarys",
+  "BigMapMount",
+  "BigMapMutualExtensionSelect",
+  "BigMapMutualFight",
+  "BigMapMutualFlash",
+  "BigMapMutualPerformance",
+  "BigMapMutualPickUp",
+  "BigMapMutualTeleportation",
+  "BigMapMutualTimeline",
+  "BigMapPerformanceSequence",
+  "BigMapPortal",
+  "BigMapRandomPoint",
+  "BigMapShop",
+  "BigMapSkin",
+  "BigMapStageTeam",
+  "BigMapStory",
+  "BigMapUIPanel",
+  "BigMapValidation",
+  "BlackMarket",
+  "BlackMarketCustomBuy",
+  "BlockChat",
+  "BossAward",
+  "BossBase",
+  "BossRushActivityBossTime",
+  "BossRushActivitySchedule",
+  "BossRushActivityShop",
+  "BossRushBase",
+  "BossRushBuffBase",
+  "BossRushChapter",
+  "BossRushDifficultyAward",
+  "BossRushRank",
+  "BossRushScoreDan",
+  "BossScoreReward",
+  "BoxAnimation",
+  "BoxRewardEffect",
+  "CPUforAnd",
+  "CampNpc",
+  "CampNpcSkin",
+  "CampsiteBuildingInfo",
+  "CampsiteBuildingUpgrade",
+  "CampsiteDishInfo",
+  "CampsiteExchangeValue",
+  "CampsiteGoldMine",
+  "CampsiteHarbor",
+  "CampsiteHarborLevel",
+  "CampsiteLevel",
+  "CampsiteOrderItem",
+  "CampsiteOrderLevel",
+  "CampsiteOrderQuality",
+  "CampsiteOrderShop",
+  "CampsiteProduceBuilding",
+  "CampsiteProduceLine",
+  "CampsiteSkin",
+  "CampsiteUnlockEffect",
+  "Card",
+  "CardAdvanced",
+  "CardBaseInfo",
+  "CardFaction",
+  "CardGameComboPoint",
+  "CardGameConfig",
+  "CardGameMatch",
+  "CardGameSettlement",
+  "CardGroup",
+  "ChampionshipConfig",
+  "ChampionshipDescTable",
+  "ChampionshipGearGroup",
+  "ChampionshipGlobalReward",
+  "ChampionshipGroup",
+  "ChampionshipGroupRule",
+  "ChampionshipItemScore",
+  "ChampionshipMultilanguage",
+  "ChampionshipPlan",
+  "ChampionshipReward",
+  "ChampionshipRobot",
+  "ChampionshipRobotDisplay",
+  "ChampionshipScore",
+  "ChampionshipServerTask",
+  "Chapter",
+  "ChapterReward",
+  "ChapterStory",
+  "ChapterType",
+  "ChatFrame",
+  "Chronicle",
+  "ChronicleType",
+  "ClashMiniSeasonReset",
+  "ClashRank",
+  "CommonConfig",
+  "CommonResource",
+  "ComulativeSummon",
+  "CookingSkill",
+  "CoopBossInfinityReward",
+  "CoopBossPeriod",
+  "CoopExtension",
+  "CoopRoom",
+  "CooperateActivitySchedule",
+  "CooperateActivityShop",
+  "CooperateConfig",
+  "CooperateMatch",
+  "CooperateRoom",
+  "CooperateStage",
+  "CountryCurrencyPrice",
+  "CrossAttackPointsChange",
+  "CrossPVPPeriod",
+  "CrossPointsChange",
+  "CrossRank",
+  "CrossReward",
+  "CrossSameSquads",
+  "CrossSetting",
+  "Crystal",
+  "DLC103TowerStage",
+  "DLC104FightEvent",
+  "DLC105BossBase",
+  "DLC106FinalBossBase",
+  "DLC106FinalBossDifficulty",
+  "DLC106FinalBossReward",
+  "DLC301BoxReward",
+  "DLC305EnergyReward",
+  "DLC306ResourceReward",
+  "DLC307TowerReward",
+  "DLC308CardShop",
+  "DLC308CardShopShelf",
+  "DLC310CardExchange",
+  "DLC310CardExchangePrice",
+  "DLC401DiceEvent",
+  "DLC402ItemSubmit",
+  "DLC403FlagChangeEvent",
+  "DLC404EventChoose",
+  "DLC405PerformanceSequence",
+  "DLC501WhackAMoleMonster",
+  "DLC501WhackAMoleMonsterGroup",
+  "DLC501WhackAMoleStage",
+  "DLC502BackpackItem",
+  "DLC502BackpackItemType",
+  "DLC502BackpackStage",
+  "DLC503ElementLinkItem",
+  "DLC503ElementLinkStage",
+  "DLCBookChallenge",
+  "DLCBookChallengeTowerStage",
+  "DLCConfig",
+  "DLCEvent",
+  "DLCEventType",
+  "DLCExpSource",
+  "DLCFlagModelChange",
+  "DLCItemToEvent",
+  "DLCMiniMap",
+  "DLCRank",
+  "DLCSeason",
+  "DLCStory",
+  "DLCStoryType",
+  "DailyEvaluate",
+  "DayWeekMonthCount",
+  "DefendTeyaBoss",
+  "DefendTeyaBossImg",
+  "DefendTeyaBossReward",
+  "DefendTeyaCorrosion",
+  "DefendTeyaDonate",
+  "DefendTeyaDonateReward",
+  "DefendTeyaDonateTarget",
+  "DefendTeyaEnr",
+  "DefendTeyaEventType",
+  "DefendTeyaMap",
+  "DefendTeyaMatchTimeSchedule",
+  "DefendTeyaRewardType",
+  "DefendTeyaRobotGroup",
+  "DefendTeyaRobotGrowing",
+  "DefendTeyaRobotTeam",
+  "DefendTeyaSelect",
+  "DestinyBranch",
+  "DestinyTask",
+  "DiamondStrength",
+  "Difficulty",
+  "DropGroup",
+  "Emoji",
+  "EnemyGrowing",
+  "EquipBase",
+  "EquipCombat",
+  "EquipEffectGroup",
+  "EquipIdentify",
+  "EquipIntensifyExp",
+  "EquipIntensifyExpNew",
+  "EquipMasterAttrPool",
+  "EquipRecastRule",
+  "EquipRecommend",
+  "EquipSecretRealmShop",
+  "EquipStarQuality",
+  "EquipStarViceWeight",
+  "EquipSuit",
+  "EquipSuitDescribe",
+  "EquipThumbSystem",
+  "EquipViceAttrPool",
+  "EventFishing",
+  "EventGiftShare",
+  "EveryDaySign",
+  "ExchangeItemText",
+  "ExpStage",
+  "ExpStageUI",
+  "Extension",
+  "ExtensionGroup",
+  "FactionCollectReward",
+  "FightFormular",
+  "FightMonsterFlagLevelIcon",
+  "FightMonsterFlagPosition",
+  "FoodLabel",
+  "Forge",
+  "ForgeLeftTagLarge",
+  "FriendInvite",
+  "FriendSparringStage",
+  "Func",
+  "GVEStage",
+  "GVETower",
+  "GVGArmyAttrRate",
+  "GVGArmyGeneralItemSource",
+  "GVGArmyItem",
+  "GVGArmyLevelUp",
+  "GVGArmyLv",
+  "GVGArmyProfession",
+  "GVGArmySource",
+  "GVGBuilding",
+  "GVGExtension",
+  "GVGFakeGuild",
+  "GVGFakeGuildFight",
+  "GVGHeroRobotTeam",
+  "GVGMatchGrade",
+  "GVGMiniMap",
+  "GVGPeriod",
+  "GVGRankReward",
+  "GVGRewardOrder",
+  "GVGRobotGroup",
+  "GVGSelfRankScoreQuestReward",
+  "GVGSelfRankScoreReward",
+  "GVGSubBuilding",
+  "GVGSystemFightPlan",
+  "GVGTopPeriod",
+  "GVGTopRankReward",
+  "GalleryActivityBase",
+  "GalleryBossBase",
+  "GalleryBuff",
+  "GalleryEquip",
+  "GalleryReward",
+  "GameInitStep",
+  "GemBlessAdvance",
+  "GemBlessBase",
+  "GemBlessEffectChange",
+  "GemBlessMasterAttrGrow",
+  "GemBlessViceAttrPosition",
+  "GraphicGroupText",
+  "Group",
+  "Growing",
+  "GuessingConfig",
+  "GuessingHeroGroup",
+  "GuessingHeroGrowing",
+  "GuessingMonsterGroup",
+  "GuildShop",
+  "HeroAdvanced",
+  "HeroBranch",
+  "HeroBranchRreward",
+  "HeroChangeCoin",
+  "HeroCombat",
+  "HeroDefaultAttributes",
+  "HeroFaction",
+  "HeroFactionKingSkill",
+  "HeroGrade",
+  "HeroGridTowerClimbAI",
+  "HeroGrowing",
+  "HeroInfo",
+  "HeroLevel",
+  "HeroQuality",
+  "HeroRating",
+  "HeroRelationship",
+  "HeroShape",
+  "HeroShowTag",
+  "HeroSource",
+  "HeroStory",
+  "HeroTag",
+  "Horseracemap",
+  "Horseracespeed",
+  "InitLangTxt",
+  "IntegralFormula",
+  "IntegralStage",
+  "IntegralStartCondition",
+  "IntegralTierRule",
+  "IntegralTierStage",
+  "Item",
+  "ItemQuality",
+  "ItemSynthesis",
+  "ItemTab",
+  "KeyBag",
+  "KeyContainer",
+  "KeyLevelBase",
+  "KeyRewardShow",
+  "Level",
+  "LoadingGroup",
+  "LoadingSet",
+  "LocusMove",
+  "LoginCG",
+  "LostItemBackItem",
+  "LostItemBackTXT",
+  "Lottery",
+  "LotteryAwakePity",
+  "LotteryDetails",
+  "LotteryGuarantee",
+  "LotteryJudge",
+  "LotteryRateSet",
+  "LotteryTemplateParam",
+  "MailTemplate",
+  "Match",
+  "MatchType",
+  "Medal",
+  "MiniSeasonReset",
+  "MonitorAI",
+  "MonsterInfo",
+  "MonsterTips",
+  "MultiDayQuest",
+  "MultiLanguagelimit",
+  "Myhorse",
+  "NationalityInvite",
+  "NewBossAward",
+  "NewBossBase",
+  "NewItemTab",
+  "NewMainCampaign",
+  "NewRewardOrder",
+  "NpcDialogue",
+  "Order",
+  "PVPPeriod",
+  "PerkOperation",
+  "PointsChange",
+  "ProductInfo",
+  "Profession",
+  "PublicIPBook",
+  "PublicIPoutpost",
+  "PublicIpEquip",
+  "PublicipBuildingUpgrade",
+  "PublicipDrawingRoom",
+  "PublicipHeroLevel",
+  "PublicipLounge",
+  "PublicipMercenary",
+  "PushAndPull",
+  "QualityDefaultSetting",
+  "Quest",
+  "QuestComplete",
+  "QuestTab",
+  "RTADesignConfig",
+  "RTAReward",
+  "RTARobotTeam",
+  "RTASameSquads",
+  "RTASchedule",
+  "RTASkill",
+  "RTAStage",
+  "RaidEquipSecretRealm",
+  "RaidSubEntry",
+  "RaidType",
+  "RandNameLibrary",
+  "RandomNameLib",
+  "Rank",
+  "RemarkText",
+  "RewardOrder",
+  "RichManShopItemRefresh",
+  "Robothorse",
+  "RogueLikeIllustrated",
+  "RogueLikeLevel",
+  "RogueLikePerk",
+  "RogueLikeRelic",
+  "RogueLikeResource",
+  "RogueLikeShop",
+  "RogueLikeSkill",
+  "RogueLikeSkillDamage",
+  "RogueLikeStage",
+  "RogueLikeUnlock",
+  "RoleBuff",
+  "RoleHead",
+  "RoleHeadFrame",
+  "RoleLevel",
+  "RoleSkill",
+  "RollDiceBuilding",
+  "RollDiceBuildingEffects",
+  "RollDiceGrids",
+  "RollDiceSlotMachine",
+  "RollDiceSlotMachineCards",
+  "SLGMapData",
+  "SLGMapFlag",
+  "SRPGActor",
+  "SRPGActorDynamic",
+  "SRPGActorGroup",
+  "SRPGBubbleDialogue",
+  "SRPGBubbleDialogueContent",
+  "SRPGContainer",
+  "SRPGCopy",
+  "SRPGCopyType",
+  "SRPGEvent",
+  "SRPGEventPerformance",
+  "SRPGEventStateBehaviour",
+  "SRPGExtensionAward",
+  "SRPGExtensionList",
+  "SRPGFirstClear",
+  "SRPGMount",
+  "SRPGMutualExtensionSelect",
+  "SRPGMutualFight",
+  "SRPGMutualPerformance",
+  "SRPGMutualPickUp",
+  "SRPGMutualTeleportation",
+  "SRPGMutualTimeline",
+  "SRPGPerformanceSequence",
+  "SRPGPointPosition",
+  "SRPGRandomPoint",
+  "SRPGRandomResources",
+  "SRPGSkin",
+  "SRPGStageTeam",
+  "SameSquads",
+  "SceneMiniMapConfig",
+  "ShapeBase",
+  "ShapeSkin",
+  "Shelf",
+  "Shop",
+  "ShopItemRefresh",
+  "ShopType",
+  "Skill",
+  "SkillAddition",
+  "SkillFusionRule",
+  "SkillLevelUp",
+  "SkillLevelUpItem",
+  "SkillReplaceConfig",
+  "Skin",
+  "SkinIdSwitch",
+  "SkinStory",
+  "SoldierComulativeSummon",
+  "SoldierLottery",
+  "SoldierProbabilityDetail",
+  "SoldierProbabilityShow",
+  "SoulstoneChangeCoin",
+  "SoundEventAll",
+  "SpecailEffectList",
+  "SpecialBlock",
+  "SpecialEvent",
+  "SpecialLoading",
+  "SpecialStageTeam",
+  "SpecialVisitHeroQuest",
+  "SpecialVisitReward",
+  "Stage",
+  "StageAddition",
+  "StageBranchHideReward",
+  "StageCampSound",
+  "StageDifficulty",
+  "StageDropEffect",
+  "StageDropPool",
+  "StageExtensionGroup",
+  "StageGroup",
+  "StageHPInherit",
+  "StagePointMarker",
+  "StageResource",
+  "StageStarConditions",
+  "StageWave",
+  "StageWaveContainer",
+  "Store",
+  "Story",
+  "StoryDetails",
+  "StoryGroup",
+  "StrategyTowerSchedule",
+  "StrategyTowerStage",
+  "SubTitileCG",
+  "Subtitles",
+  "SummonCardAI",
+  "SwitchMainBgm",
+  "TalentMapGrid",
+  "TalentResources",
+  "TargetSys",
+  "TimeLineBlockEffect",
+  "TowerClimbStage",
+  "TowerClimbTalent",
+  "TowerClimbTalentMenu",
+  "TowerMonsterBuff",
+  "TwoHeadsBase",
+  "TwoHeadsReward",
+  "UISfxes",
+  "Union",
+  "UnionAuthority",
+  "UnionConfig",
+  "UnionFlag",
+  "UnionLevel",
+  "UnionRaise",
+  "UnionScreening",
+  "UnionTab",
+  "UnionTag",
+  "UnionTreasure",
+  "UnionWelfareBase",
+  "Unit",
+  "UnitAttributeCorrect",
+  "UnitAutoCastAi",
+  "UnitAutoCastAiFilter",
+  "UnitBlendTree",
+  "UnitEffectChange",
+  "UnitMultiCard",
+  "UnitProfessionCorrect",
+  "UnitSameGroup",
+  "UnitSpecialHealthBar",
+  "UnitSupplement",
+  "UnitTypeAttr",
+  "UnlockGroupDesc",
+  "UpStar",
+  "UpStarCombat",
+  "VisitHeroDialogue",
+  "VisitRandomStageLv",
+  "WCoinDiscountPrice",
+  "WarriorDraw",
+  "WeakGuide",
+  "WeatherSystem"
+ ],
+ "bad": [
+  [
+   "ActivityFusionEventSource",
+   "decode fail: 字典条目数为 0（dbs=0 ec=0）"
+  ],
+  [
+   "ActivitySurpriseDrop",
+   "decode fail: 无字段表（ActivitySurpriseDrop 不在 cdat_fields"
+  ],
+  [
+   "AllLanguageTemplete",
+   "decode fail: 字典条目数为 0（dbs=0 ec=0）"
+  ],
+  [
+   "AttributeMonitor",
+   "decode fail: 无字段表（AttributeMonitor 不在 cdat_fields.jso"
+  ],
+  [
+   "BMGuarantee",
+   "decode fail: 无字段表（BMGuarantee 不在 cdat_fields.json 且 d"
+  ],
+  [
+   "BigMapClearMiasma",
+   "decode fail: 无字段表（BigMapClearMiasma 不在 cdat_fields.js"
+  ],
+  [
+   "BigMapGrowthRate",
+   "decode fail: 字典条目数为 0（dbs=0 ec=0）"
+  ],
+  [
+   "BigMapLevelUp",
+   "decode fail: 无字段表（BigMapLevelUp 不在 cdat_fields.json 且"
+  ],
+  [
+   "BigMapRandomResources",
+   "decode fail: 字典条目数为 0（dbs=0 ec=0）"
+  ],
+  [
+   "BossRushActivityServer",
+   "decode fail: 无字段表（BossRushActivityServer 不在 cdat_fiel"
+  ],
+  [
+   "CDKResourceMonitor",
+   "decode fail: 无字段表（CDKResourceMonitor 不在 cdat_fields.j"
+  ],
+  [
+   "CampsiteGoldDish",
+   "decode fail: 无字段表（CampsiteGoldDish 不在 cdat_fields.jso"
+  ],
+  [
+   "CampsiteOrderReward",
+   "decode fail: 无字段表（CampsiteOrderReward 不在 cdat_fields."
+  ],
+  [
+   "ChampionshipResultScore",
+   "decode fail: 无字段表（ChampionshipResultScore 不在 cdat_fie"
+  ],
+  [
+   "ClashMatch",
+   "decode fail: 无字段表（ClashMatch 不在 cdat_fields.json 且 du"
+  ],
+  [
+   "ClashPointsChange",
+   "decode fail: 无字段表（ClashPointsChange 不在 cdat_fields.js"
+  ],
+  [
+   "ClashPvpMonsterLv",
+   "decode fail: 无字段表（ClashPvpMonsterLv 不在 cdat_fields.js"
+  ],
+  [
+   "ClashRobotGroup",
+   "decode fail: 无字段表（ClashRobotGroup 不在 cdat_fields.json"
+  ],
+  [
+   "ClashRobotGrowing",
+   "decode fail: 无字段表（ClashRobotGrowing 不在 cdat_fields.js"
+  ],
+  [
+   "ClashRobotTeam",
+   "decode fail: 无字段表（ClashRobotTeam 不在 cdat_fields.json "
+  ],
+  [
+   "CommonCrossConfig",
+   "decode fail: 无字段表（CommonCrossConfig 不在 cdat_fields.js"
+  ],
+  [
+   "CommonCrossRegionConfig",
+   "decode fail: 无字段表（CommonCrossRegionConfig 不在 cdat_fie"
+  ],
+  [
+   "CommonText",
+   "decode fail: 行布局校验失败：行@31 解到 31，应为 35（差 4 字节）"
+  ],
+  [
+   "Compensate",
+   "decode fail: 无字段表（Compensate 不在 cdat_fields.json 且 du"
+  ],
+  [
+   "CoopBossEquipRankScore",
+   "decode fail: 无字段表（CoopBossEquipRankScore 不在 cdat_fiel"
+  ],
+  [
+   "CoopBossMatchRule",
+   "decode fail: 无字段表（CoopBossMatchRule 不在 cdat_fields.js"
+  ],
+  [
+   "CoopBossRobotGroup",
+   "decode fail: 无字段表（CoopBossRobotGroup 不在 cdat_fields.j"
+  ],
+  [
+   "CoopBossRobotGrowing",
+   "decode fail: 无字段表（CoopBossRobotGrowing 不在 cdat_fields"
+  ],
+  [
+   "CoopBossRobotTeam",
+   "decode fail: 无字段表（CoopBossRobotTeam 不在 cdat_fields.js"
+  ],
+  [
+   "CooperateRobotGrowing",
+   "decode fail: 无字段表（CooperateRobotGrowing 不在 cdat_field"
+  ],
+  [
+   "CooperateRobotTeam",
+   "decode fail: 无字段表（CooperateRobotTeam 不在 cdat_fields.j"
+  ],
+  [
+   "CrossDefendPointsChange",
+   "decode fail: 无字段表（CrossDefendPointsChange 不在 cdat_fie"
+  ],
+  [
+   "CrossFirstDayMatch",
+   "decode fail: 无字段表（CrossFirstDayMatch 不在 cdat_fields.j"
+  ],
+  [
+   "CrossFirstDayMatchType",
+   "decode fail: 无字段表（CrossFirstDayMatchType 不在 cdat_fiel"
+  ],
+  [
+   "CrossMatch",
+   "decode fail: 无字段表（CrossMatch 不在 cdat_fields.json 且 du"
+  ],
+  [
+   "CrossMatchType",
+   "decode fail: 无字段表（CrossMatchType 不在 cdat_fields.json "
+  ],
+  [
+   "CrossMonsterTips",
+   "decode fail: 无字段表（CrossMonsterTips 不在 cdat_fields.jso"
+  ],
+  [
+   "CrossPvpMonsterLv",
+   "decode fail: 无字段表（CrossPvpMonsterLv 不在 cdat_fields.js"
+  ],
+  [
+   "CrossRankMatch",
+   "decode fail: 无字段表（CrossRankMatch 不在 cdat_fields.json "
+  ],
+  [
+   "CrossRankMatchType",
+   "decode fail: 无字段表（CrossRankMatchType 不在 cdat_fields.j"
+  ],
+  [
+   "CrossRobotGroup",
+   "decode fail: 无字段表（CrossRobotGroup 不在 cdat_fields.json"
+  ],
+  [
+   "CrossRobotGrowing",
+   "decode fail: 无字段表（CrossRobotGrowing 不在 cdat_fields.js"
+  ],
+  [
+   "CrossRobotTeam",
+   "decode fail: 无字段表（CrossRobotTeam 不在 cdat_fields.json "
+  ],
+  [
+   "CrossWhiteList",
+   "decode fail: 无字段表（CrossWhiteList 不在 cdat_fields.json "
+  ],
+  [
+   "DLC201StoryGroup",
+   "decode fail: 无字段表（DLC201StoryGroup 不在 cdat_fields.jso"
+  ],
+  [
+   "DLC304GetRewardNoUI",
+   "decode fail: 无字段表（DLC304GetRewardNoUI 不在 cdat_fields."
+  ],
+  [
+   "DLCQuest",
+   "decode fail: 无字段表（DLCQuest 不在 cdat_fields.json 且 dump"
+  ],
+  [
+   "DayWeekMonthPromoteTask",
+   "decode fail: 无字段表（DayWeekMonthPromoteTask 不在 cdat_fie"
+  ],
+  [
+   "EquipReforgeRule",
+   "decode fail: 无字段表（EquipReforgeRule 不在 cdat_fields.jso"
+  ],
+  [
+   "EquipStarViceConvert",
+   "decode fail: 无字段表（EquipStarViceConvert 不在 cdat_fields"
+  ],
+  [
+   "EquipThumbBit",
+   "decode fail: 无字段表（EquipThumbBit 不在 cdat_fields.json 且"
+  ],
+  [
+   "FightMonitor",
+   "decode fail: 无字段表（FightMonitor 不在 cdat_fields.json 且 "
+  ],
+  [
+   "ForgeLeftTagSmall",
+   "decode fail: 字典条目数为 0（dbs=0 ec=0）"
+  ],
+  [
+   "GVGFakeGuildMatch",
+   "decode fail: 无字段表（GVGFakeGuildMatch 不在 cdat_fields.js"
+  ],
+  [
+   "GVGSelfRankScore",
+   "decode fail: 无字段表（GVGSelfRankScore 不在 cdat_fields.jso"
+  ],
+  [
+   "GVGSelfRankScoreBP",
+   "decode fail: 无字段表（GVGSelfRankScoreBP 不在 cdat_fields.j"
+  ],
+  [
+   "HeroScoreControl",
+   "decode fail: 无字段表（HeroScoreControl 不在 cdat_fields.jso"
+  ],
+  [
+   "LanguageEnumMap",
+   "decode fail: 无字段表（LanguageEnumMap 不在 cdat_fields.json"
+  ],
+  [
+   "LotteryPayGuarantee",
+   "decode fail: 无字段表（LotteryPayGuarantee 不在 cdat_fields."
+  ],
+  [
+   "LotteryRate",
+   "decode fail: 字典条目数为 0（dbs=0 ec=0）"
+  ],
+  [
+   "MultiLanguage",
+   "decode fail: 行布局校验失败：行@3845 字段 m_MultiVoice(arr) 越界/非"
+  ],
+  [
+   "Nationality",
+   "roundtrip differ len 22249 vs 20741"
+  ],
+  [
+   "NewHeroReward",
+   "decode fail: 无字段表（NewHeroReward 不在 cdat_fields.json 且"
+  ],
+  [
+   "PvpMonsterLv",
+   "decode fail: 无字段表（PvpMonsterLv 不在 cdat_fields.json 且 "
+  ],
+  [
+   "RTAMatch",
+   "decode fail: 无字段表（RTAMatch 不在 cdat_fields.json 且 dump"
+  ],
+  [
+   "RTAMatchRoom",
+   "decode fail: 无字段表（RTAMatchRoom 不在 cdat_fields.json 且 "
+  ],
+  [
+   "RTAMatchType",
+   "decode fail: 无字段表（RTAMatchType 不在 cdat_fields.json 且 "
+  ],
+  [
+   "RTAMiniSeasonReset",
+   "decode fail: 无字段表（RTAMiniSeasonReset 不在 cdat_fields.j"
+  ],
+  [
+   "RTAMonsterTips",
+   "decode fail: 无字段表（RTAMonsterTips 不在 cdat_fields.json "
+  ],
+  [
+   "RTAPlayerlevelScore",
+   "decode fail: 无字段表（RTAPlayerlevelScore 不在 cdat_fields."
+  ],
+  [
+   "RTAPointsChange",
+   "decode fail: 无字段表（RTAPointsChange 不在 cdat_fields.json"
+  ],
+  [
+   "RTAPvpMonsterLv",
+   "decode fail: 无字段表（RTAPvpMonsterLv 不在 cdat_fields.json"
+  ],
+  [
+   "RTARank",
+   "decode fail: 无字段表（RTARank 不在 cdat_fields.json 且 dump."
+  ],
+  [
+   "RTARankMatch",
+   "decode fail: 无字段表（RTARankMatch 不在 cdat_fields.json 且 "
+  ],
+  [
+   "RTARankMatchType",
+   "decode fail: 无字段表（RTARankMatchType 不在 cdat_fields.jso"
+  ],
+  [
+   "RTARobotGroup",
+   "decode fail: 无字段表（RTARobotGroup 不在 cdat_fields.json 且"
+  ],
+  [
+   "RTARobotGrowing",
+   "decode fail: 无字段表（RTARobotGrowing 不在 cdat_fields.json"
+  ],
+  [
+   "RankMatch",
+   "decode fail: 无字段表（RankMatch 不在 cdat_fields.json 且 dum"
+  ],
+  [
+   "RankMatchType",
+   "decode fail: 无字段表（RankMatchType 不在 cdat_fields.json 且"
+  ],
+  [
+   "ResErrNotUpH",
+   "decode fail: 无字段表（ResErrNotUpH 不在 cdat_fields.json 且 "
+  ],
+  [
+   "ResourceMonitor",
+   "decode fail: 无字段表（ResourceMonitor 不在 cdat_fields.json"
+  ],
+  [
+   "RobotForceRefresh",
+   "decode fail: 无字段表（RobotForceRefresh 不在 cdat_fields.js"
+  ],
+  [
+   "RobotGroup",
+   "decode fail: 无字段表（RobotGroup 不在 cdat_fields.json 且 du"
+  ],
+  [
+   "RobotGrowing",
+   "decode fail: 无字段表（RobotGrowing 不在 cdat_fields.json 且 "
+  ],
+  [
+   "RobotTeam",
+   "decode fail: 无字段表（RobotTeam 不在 cdat_fields.json 且 dum"
+  ],
+  [
+   "RuleRandomGroup",
+   "decode fail: 无字段表（RuleRandomGroup 不在 cdat_fields.json"
+  ],
+  [
+   "SRPGEndGameRefresh",
+   "decode fail: 无字段表（SRPGEndGameRefresh 不在 cdat_fields.j"
+  ],
+  [
+   "SRPGMutualFlash",
+   "decode fail: 无字段表（SRPGMutualFlash 不在 cdat_fields.json"
+  ],
+  [
+   "ShowMessage",
+   "roundtrip differ len 962 vs 962"
+  ],
+  [
+   "SoftGroupIdGuarantee",
+   "decode fail: 无字段表（SoftGroupIdGuarantee 不在 cdat_fields"
+  ],
+  [
+   "SoldierLotteryDrawNum",
+   "decode fail: 无字段表（SoldierLotteryDrawNum 不在 cdat_field"
+  ],
+  [
+   "SoldierLotteryGuarantee",
+   "decode fail: 无字段表（SoldierLotteryGuarantee 不在 cdat_fie"
+  ],
+  [
+   "SoldierRewardOrder",
+   "decode fail: 无字段表（SoldierRewardOrder 不在 cdat_fields.j"
+  ],
+  [
+   "SolidierGroup",
+   "decode fail: 无字段表（SolidierGroup 不在 cdat_fields.json 且"
+  ],
+  [
+   "SquadsSequence",
+   "decode fail: 无字段表（SquadsSequence 不在 cdat_fields.json "
+  ],
+  [
+   "Stuckcheckpoint",
+   "decode fail: 字典条目数为 0（dbs=0 ec=0）"
+  ],
+  [
+   "UIEffectConfig",
+   "decode fail: 无字段表（UIEffectConfig 不在 cdat_fields.json "
+  ],
+  [
+   "UILanguage",
+   "decode fail: 行布局校验失败：行@29136 解到 29136，应为 29140（差 4 字节"
+  ],
+  [
+   "UnionQuest",
+   "decode fail: 无字段表（UnionQuest 不在 cdat_fields.json 且 du"
+  ],
+  [
+   "UnionWelfarePlus",
+   "decode fail: 无字段表（UnionWelfarePlus 不在 cdat_fields.jso"
+  ],
+  [
+   "VisitBase",
+   "decode fail: 无字段表（VisitBase 不在 cdat_fields.json 且 dum"
+  ],
+  [
+   "VisitHero",
+   "decode fail: 无字段表（VisitHero 不在 cdat_fields.json 且 dum"
+  ],
+  [
+   "VisitHeroQuest",
+   "decode fail: 无字段表（VisitHeroQuest 不在 cdat_fields.json "
+  ],
+  [
+   "VisitQuestType",
+   "decode fail: 无字段表（VisitQuestType 不在 cdat_fields.json "
+  ],
+  [
+   "VisitReward",
+   "decode fail: 无字段表（VisitReward 不在 cdat_fields.json 且 d"
+  ]
+ ]
+}

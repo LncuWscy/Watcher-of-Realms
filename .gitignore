@@ -1,0 +1,97 @@
+# ========== 游戏资源（大文件，不进 Git）===========
+*.unity3d
+*.bnk
+*.wav
+*.wem
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.ogg
+*.pak
+*.luac
+
+# ========== 二进制 / 运行时 ==========
+*.exe
+*.dll
+*.pyd
+*.lib
+*.so
+*.off
+
+# ========== 超大生成物 ==========
+WOR_Offline/il2cpp154/script.json
+WOR_Offline/il2cpp154/il2cpp.h
+_archive_*/
+out/
+_overwrite_pack/
+_docs/skeleton-entry/
+_docs/build154/
+DownloadCache/
+
+# ========== 便携环境 / 存档 / 本地状态 ==========
+_portable/
+saves/
+_lang/
+_fixpack/
+_fixpack_birthday/
+_fixpack_import/
+_gm/
+
+# ========== Python 缓存 / 日志 ==========
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+
+# ========== 编辑器 / 系统 ==========
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ========== 备份 / 临时产物 ==========
+*.bak
+*.bak.*
+*.bak-*
+*.old
+*.orig
+*~
+
+# ========== 提取 / 生成的大数据（网盘分发）==========
+*.dat
+*.bin
+*.dat.*
+WOR_Offline/il2cpp154/dump.cs
+WOR_Offline/il2cpp154/stringliteral.json
+WOR_Offline/server/cfg469*.json
+_docs/new154/langseq.json
+_docs/cg_catalog/
+_docs/*/Skill.bytes
+_docs/*/StageWave.bytes
+_docs/*/AllLanguageCN.bytes
+_docs/muf_export/
+tools/*.zip
+Watcher of Realms_Data/Resources/unity default resources
+
+# ========== 误落盘的系统缓存目录 ==========
+%SystemDrive%/
+
+# ========== 数据子目录中的 .bak 变体 ==========
+_docs/**/*.bak*
+Watcher of Realms_Data/**/*.bak*
+WOR_Offline/**/*.bak*
+_tools/**/*.bak*
+tools/**/*.bak*
+
+# ========== 额外排除：提取表 / 清单 ==========
+_docs/new154/muf/Skill.bytes
+_docs/new154/muf/StageWave.bytes
+_docs/new154/muf/EnemyGrowing.bytes
+_docs/cfg469/StageWave.json
+_docs/compatible-extensions/skeleton-entry/config.json
+_docs/backported-tables/EnemyGrowing.bytes
+_docs/backport154/EnemyGrowing.bytes
+Watcher of Realms_Data/StreamingAssets/OfflineLogin/manifest.bytes

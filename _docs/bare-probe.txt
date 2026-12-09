@@ -1,0 +1,47 @@
+verdict=SURVIVED
+exit_code=alive
+elapsed_seconds=40.2
+root=D:\Yx\WOR
+suspicious_processes=MSI 超频/叠加 (MSIAfterburner), RTSS 帧率叠加 (RTSS, RTSSHooksLoader64)
+
+--- bare-probe.log 尾部 ---
+[3D WebView] Using Vuplex 3D WebView for Windows v4.4
+[3D WebView] System info (used by Vuplex support):
+Unity version: 2019.4.40f1
+Development build: False
+OS version: Windows 10  (10.0.19045) 64bit
+Device model: 87XTJZ1VNRAU64F (V02ADGK1WIFU64F)
+Graphics API: Direct3D11
+Rendering threading mode: MultiThreaded
+Render pipeline: UniversalRenderPipelineAsset (UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset)
+SRP Batcher: False
+[NetworkReplayController] AutoInitialize - flag=0, file=
+D:/Yx/WOR/Watcher of Realms_Data/StreamingAssets/init.unity3d
+[NetworkReplayController] Skip auto initialize - recording feature disabled
+WwiseUnity: Wwise(R) SDK Version 2019.2.9 Build 7459.
+WwiseUnity: Setting Plugin DLL path to: D:/Yx/WOR/Watcher of Realms_Data\Plugins\x86_64
+WwiseUnity: Sound engine initialized successfully.
+The referenced script (UIFullScreenEnvironment) on this Behaviour is missing! 
+(Filename:  Line: 199)
+
+The referenced script on this Behaviour (Game Object 'fx_ui_login_fire') is missing! 
+(Filename:  Line: 334)
+
+The referenced script (UIFullScreenEnvironment) on this Behaviour is missing! 
+(Filename:  Line: 199)
+
+The referenced script on this Behaviour (Game Object 'fx_ui_login_fire') is missing! 
+(Filename:  Line: 334)
+
+The referenced script on this Behaviour (Game Object 'fx_ui_login_fire') is missing! 
+(Filename:  Line: 334)
+
+create subprefab failed : fx_ui_stylize_dlc_loading_fenwei 
+(Filename: D:\CI\zgame\20190440\release\Runtime/Export/Debug/Debug.bindings.h Line: 39)
+
+libNativeMufSDK, InitApp: {"appID":"watcherofrealms","appSecret":"watcherofrealms1","enviroment":"production","channel":"pc","clientVersion":"1.6.39.829.1","customVersion":"829.1-gray","hasUserInformation":"true","analyticsDelayInitTime":"2000","deviceUniqueIdentifier":"7cdd68a19e93177f2f776818e0ca64e3025f631e53c2b8974fc44a66b058ad521934de8e639278263663962010","doubleReportDeviceInfo":"false","useNewDeviceInfo":"false","deviceUniqueIdentifier2":"","androidId2":"","gpsAdid2":"","idfa2":"","idfv2":""}
+libNativeMufSDK, SetEventSendFailedCallback
+libNativeMufSDK, SetEventCacheLimitExceedCallback
+set active true Form_Login
+BugSplat info: unity crash folder D:/yysy/RJ/Ai/DSH Hc/temp/Watcher of Realms/Watcher of Realms/Crashes was not found
+set active true Form_SystemTips

@@ -1,0 +1,52 @@
+{
+  "status": "ready",
+  "pid": 3556,
+  "root": "D:\\Yx\\WOR",
+  "save": "D:\\Yx\\WOR\\saves\\save.json",
+  "verification": false,
+  "pair": "dlc146-legacy139-v1",
+  "started": 1796748073.4074538,
+  "patches": {
+    "apply_author_mark": {
+      "state": "disabled",
+      "detail": "off(WOR_AUTHOR_MARK!=1)"
+    },
+    "apply_dwarf_shop": {
+      "state": "disabled",
+      "detail": "off(WOR_DWARF_SHOP_PATCH=0)"
+    },
+    "apply_lottery_shim": {
+      "state": "disabled",
+      "detail": "off(\u9ed8\u8ba4\uff0c\u5361\u6c60\u8d70\u670d\u52a1\u7aef\u6d3b\u52a8\u94fe\u8def)"
+    },
+    "apply_lottery_order_patch": {
+      "state": "deferred",
+      "detail": "timeout(state=wait;reason=pool-missing)"
+    },
+    "apply_free_entry": {
+      "state": "disabled",
+      "detail": "off(WOR_FREE_ENTRY=0)"
+    },
+    "apply_equip_fx_off": {
+      "state": "disabled",
+      "detail": "off(WOR_EQUIP_FX=0)"
+    },
+    "apply_equip_gem_patch": {
+      "state": "applied",
+      "detail": "ok(t+0.0s) patched=IsEquipCanUseGem"
+    },
+    "apply_artifact_free": {
+      "state": "disabled",
+      "detail": "off(WOR_FREE_ARTIFACT=0)"
+    },
+    "apply_expedition_quick_select_patch": {
+      "state": "applied",
+      "detail": "ok(t+0.0s) patched=kind2-destroyable-levels"
+    },
+    "apply_hero_dismiss_patch": {
+      "state": "applied",
+      "detail": "ok(t+0.0s) patched=hero-dismiss-open"
+    }
+  },
+  "failed_patches": []
+}

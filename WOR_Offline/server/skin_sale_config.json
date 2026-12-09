@@ -1,0 +1,377 @@
+{
+  "version": 3,
+  "reset_hour_china": 5,
+  "unlock_stage": 1001009,
+  "activity_base": 1900000000,
+  "fallback_product": 2601001,
+  "resource_product": 2601007,
+  "resource_item": 31097,
+  "resource_art": "zgame/activity/SkinShop/shop_skincard_skin_bundle02_all.png",
+  "camp_product": 2601004,
+  "camp_skins": [
+    203,
+    202,
+    14,
+    16,
+    18,
+    104
+  ],
+  "camp_art": {
+    "203": "zgame/activity/SkinShop/shop_skincard_skin1402_260613_all.png",
+    "202": "Atlas_Item/Item_1401",
+    "14": "Atlas_Item/Item_1213",
+    "16": "Atlas_Item/Item_1215",
+    "18": "Atlas_Item/Item_1217",
+    "104": "zgame/activity/SkinShop/shop_skincard_skin1303_260613_all.png"
+  },
+  "entries": [
+    {
+      "skinId": 2363100,
+      "itemId": 310104,
+      "heroId": 2363,
+      "heroName": "\u8be5\u5357",
+      "name": "\u711a\u7130\u6b8b\u5f71",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "zgame/activity/SkinShop/shop_skincard_skin236311_260618_all.png",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310104,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 11,
+      "nativePrefab": "ActPage_ActSkindiscount11",
+      "nativeSourceModel": "unit_236311_spine"
+    },
+    {
+      "skinId": 2132100,
+      "itemId": 310059,
+      "heroId": 2132,
+      "heroName": "\u50b2\u6162",
+      "name": "\u55dc\u7f6a\u5723\u5f92",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_213211",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310059,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 1,
+      "nativePrefab": "ActPage_ActSkindiscount",
+      "nativeSourceModel": "unit_213211_spine"
+    },
+    {
+      "skinId": 2048101,
+      "itemId": 310063,
+      "heroId": 2048,
+      "heroName": "\u5179\u4e3d\u5fd2",
+      "name": "\u9ab8\u9aa8\u82b1\u56ed\u4e4b\u4e3b",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_204812",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310063,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 2,
+      "nativePrefab": "ActPage_ActSkindiscount2",
+      "nativeSourceModel": "unit_204812_spine"
+    },
+    {
+      "skinId": 2266100,
+      "itemId": 310072,
+      "heroId": 2266,
+      "heroName": "\u82f1\u683c\u4e3d\u5fb7",
+      "name": "\u79e9\u5e8f\u5ba1\u5224\u957f",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_226611",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310072,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 4,
+      "nativePrefab": "ActPage_ActSkindiscount4",
+      "nativeSourceModel": "unit_226611_spine"
+    },
+    {
+      "skinId": 2344100,
+      "itemId": 310089,
+      "heroId": 2344,
+      "heroName": "\u7f57\u838e\u8389\u5a05",
+      "name": "\u7eef\u7ea2\u9547\u9b42\u66f2",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_234411",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310089,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 5,
+      "nativePrefab": "ActPage_ActSkindiscount5",
+      "nativeSourceModel": "unit_234411_spine"
+    },
+    {
+      "skinId": 2263100,
+      "itemId": 310087,
+      "heroId": 2263,
+      "heroName": "\u5f17\u6069",
+      "name": "\u751c\u5fc3\u6076\u9b3c",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_226311",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310087,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 6,
+      "nativePrefab": "ActPage_ActSkindiscount6",
+      "nativeSourceModel": "unit_226311_spine"
+    },
+    {
+      "skinId": 2267100,
+      "itemId": 310091,
+      "heroId": 2267,
+      "heroName": "\u4e9a\u742a\u83c8",
+      "name": "\u5047\u9762\u602a\u76d7",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_226711",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310091,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 7,
+      "nativePrefab": "ActPage_ActSkindiscount7",
+      "nativeSourceModel": "unit_226711_spine"
+    },
+    {
+      "skinId": 2259100,
+      "itemId": 310092,
+      "heroId": 2259,
+      "heroName": "\u9b54\u541b\u83f2\u5c3c\u4e9a\u65af",
+      "name": "\u6df7\u4e71\u4e4b\u63e1",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_225911",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310092,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 8,
+      "nativePrefab": "ActPage_ActSkindiscount8",
+      "nativeSourceModel": "unit_225911_spine"
+    },
+    {
+      "skinId": 2364100,
+      "itemId": 310100,
+      "heroId": 2364,
+      "heroName": "\u987e\u7f3a",
+      "name": "\u5f52\u9b42\u5bfb\u537f",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_236411",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310100,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 9,
+      "nativePrefab": "ActPage_ActSkindiscount9",
+      "nativeSourceModel": "unit_236411_spine"
+    },
+    {
+      "skinId": 2289100,
+      "itemId": 310099,
+      "heroId": 2289,
+      "heroName": "\u7490\u7490",
+      "name": "\u89d2\u6597\u573a\u7684\u51a0\u519b",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_228911",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310099,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 10,
+      "nativePrefab": "ActPage_ActSkindiscount10",
+      "nativeSourceModel": "unit_228911_spine"
+    },
+    {
+      "skinId": 2275100,
+      "itemId": 310110,
+      "heroId": 2275,
+      "heroName": "\u5854\u7433",
+      "name": "\u6708\u72e9\u5fb7\u9c81\u4f0a",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_227511",
+      "productId": 2601001,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310110,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 13,
+      "nativePrefab": "ActPage_ActSkindiscount13",
+      "nativeSourceModel": "unit_227511_spine"
+    },
+    {
+      "skinId": 2234101,
+      "itemId": 310114,
+      "heroId": 2234,
+      "heroName": "\u745e\u6587\u970d\u5fb7",
+      "name": "\u745e\u6587\u970d\u5fb7\u00b7\u76ae\u80a42",
+      "source": "\u9650\u65f6\u6d3b\u52a8\u793c\u5305\u4e2d\u83b7\u53d6",
+      "art": "HeroBust_223412",
+      "productId": 2601003,
+      "originalProduct": false,
+      "rewards": [
+        [
+          310114,
+          1,
+          0
+        ]
+      ],
+      "nativeTheme": 15,
+      "nativePrefab": "ActPage_ActSkindiscount15",
+      "nativeSourceModel": "unit_223412_spine"
+    }
+  ],
+  "native_quest_campaign_days": 5,
+  "native_template": {
+    "iActivityType": 159,
+    "iClientShowOpenStage": 1003001,
+    "iRegTimeEnd": 0,
+    "sCDNCountry": "",
+    "iShowTimeBegin": 1794556800,
+    "iMinLevel": 0,
+    "bHideJumpButton": false,
+    "bIsMajor": false,
+    "sRewardView": "310119|zgame/activity/activity_btn_calendartips_all.png",
+    "sDetailDesc": "<color=\"#cec2b1\">\u6298\u6263\u6d3b\u52a8</color>\n\u6298\u6263\u5e01\u6bcf\u6b21\u4f7f\u7528\u540e\u4f1a\u5bf9\u6d3b\u52a8\u5185\u7684\u5546\u54c1\u8fdb\u884c<color=\"#28d37c\">\u968f\u673a\u6253\u6298</color>\u3002\u53c2\u4e0e\u6d3b\u52a8\u4efb\u52a1\u53ef\u83b7\u53d6\u6d3b\u52a8\u6253\u6298\u5e01\uff0c\u6bcf\u4e00\u671f\u7684\u6d3b\u52a8\u6253\u6298\u5e01\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u4f1a\u88ab\u6e05\u7a7a\u3002\n\u73a9\u5bb6\u53ef\u4ee5\u9009\u62e9\u5728\u4e0d\u4f7f\u7528\u4efb\u4f55\u6253\u6298\u5e01\u8fdb\u884c\u6253\u6298\u7684\u60c5\u51b5\u4e0b\uff0c\u4ee5\u539f\u4ef7\u8d2d\u4e70\u6d3b\u52a8\u5546\u54c1\u3002\n\n\u6bcf\u6b21\u4f7f\u7528\u6253\u6298\u5e01\u65f6\uff0c\u4f1a\u968f\u673a\u4ece\u6d3b\u52a8\u754c\u9762\u76843\u4e2a\u5546\u54c1\u4e2d\uff0c\u9009\u4e2d1\u4e2a\u8fdb\u884c\u6253\u6298\u3002\u6bcf1\u6b21\u6253\u6298\u540e\u90fd\u4f1a\u4f7f\u5f53\u524d\u88ab\u9009\u4e2d\u7684\u5546\u54c1\u4ef7\u683c\u53d8\u5f97\u66f4\u4f4e\uff0c<color=\"#28d37c\">\u6bcf\u4e2a\u5546\u54c1\u6253\u62983\u6b21\u540e\u8fbe\u5230\u6700\u4f4e\u6298\u6263</color>\u3002\n\u53ea\u6709\u672a\u8fbe\u5230\u6700\u4f4e\u6298\u6263\u4e14\u672a\u88ab\u8d2d\u4e70\u7684\u5546\u54c1\u624d\u80fd\u7ee7\u7eed\u53c2\u4e0e\u6253\u6298\u3002",
+    "iCornerMarkType": 0,
+    "mDownloadPicture": {},
+    "stShopParam": {
+      "bShowInShop": false,
+      "sPic": "",
+      "sDesc": ""
+    },
+    "bShowTimer": true,
+    "sJumpURL": "",
+    "sJumpUI": "",
+    "iShowActivityControl": true,
+    "iEntry": 0,
+    "iActivityShowOrder": 0,
+    "iActivityPriority": 20000,
+    "sLoginAdvertisementParamLua": "",
+    "iRegDayEnd": 0,
+    "sClientParamLua": "",
+    "sTitle": "\u76ae\u80a4\u6298\u6263\u6d3b\u52a8",
+    "mDownloadPictureCDN": {},
+    "iActivitySpecialPriority": 0,
+    "sTabDesc": "",
+    "sBriefDescImgLua": "",
+    "mSubTitle": {},
+    "sBriefDescImg": "",
+    "bShowReddot": false,
+    "iJumpType": 0,
+    "stMarkTypeData": {
+      "iMarkTypeNewEndTime": 0,
+      "sMarkTypeHotPic": "",
+      "iMarkTypeHotBeginTime": 0,
+      "iMarkTypeHotEndTime": 0,
+      "sMarkTypeNewPic": "",
+      "iMarkTypeNewBeginTime": 0
+    },
+    "iActivityCategory": 0,
+    "iEndTime": 1794988798,
+    "mMultiLanguage": {},
+    "iShowTimeEnd": 1794988798,
+    "sActivityPic": "zgame2048/activity/SkinDiscount/activity_skindiscount_14_all.png",
+    "iActivityPicPos": 0,
+    "iMarkType": 0,
+    "bIsTop": false,
+    "sIcon": "",
+    "stMainCityIcon": {
+      "iPrior": 0,
+      "bEffect": false,
+      "sName": "",
+      "iDisplayType": 0,
+      "iPosType": 0,
+      "sIcon": ""
+    },
+    "iActivityId": 2610111020,
+    "bShowInList": true,
+    "iRecommendDays": 0,
+    "sDetailPic": "",
+    "iRegDayBegin": 0,
+    "bShowOnLogin": false,
+    "bIsRecommend": false,
+    "sActBanner": "zgame/activity/SkinDiscount/activity_btn_skindiscount_14_all.png",
+    "iBeginTime": 1794556800,
+    "sCommParamLua": "",
+    "iRegTimeBegin": 0,
+    "iMaxLevel": 0,
+    "mRelativeActivityId": {},
+    "sBriefDesc": "\u4f7f\u7528\u6d3b\u52a8\u4efb\u52a1\u4e2d\u83b7\u5f97\u7684\u6253\u6298\u5e01\u53ef\u968f\u673a\u7ed9\u6d3b\u52a8\u9875\u9762\u5185\u5546\u54c1\u6253\u62981\u6b21\uff0c\u6bcf\u4e2a\u5546\u54c1\u6700\u591a\u53ef\u6253\u62983\u6b21\u3002"
+  },
+  "native_quests": [
+    2400001,
+    2400002,
+    2400003,
+    2400004,
+    2400005,
+    2400006,
+    2400007,
+    2400008,
+    2400009
+  ],
+  "native_discount_cost": [
+    {
+      "iID": 62,
+      "iNum": 1,
+      "iParam": 0
+    }
+  ]
+}

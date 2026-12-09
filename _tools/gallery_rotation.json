@@ -1,0 +1,8 @@
+{
+  "revision": 1,
+  "enabled": true,
+  "anchor": 1794240000,
+  "periodSeconds": 432000,
+  "issueBase": 1000000,
+  "templates": [1, 2, 3, 5001, 5002]
+}

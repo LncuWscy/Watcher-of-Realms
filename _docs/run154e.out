@@ -1,0 +1,19 @@
+[0/6] 网络重定向体检 ...
+    [netfix] 网络重定向 OK（13 个域名 -> 127.0.0.1，注册表 127.0.0.1:4000）
+[0.5/6] 证书信任体检 ...
+    [cert] 证书已在受信任根 (1CEBDCE1E2058CF34268A3E0415FA0CBEBE7B2A5)
+[init] 读取存档：英雄 305 个，关卡 413 个，抽卡 0 次
+[1/6] 清理旧进程 ...
+GSdk_READY pid=18536
+[2/6] 启动 gsdk(443) ...
+[3/6] 启动游戏服务端 + 客户端 ...
+    配置表   : 27 张  (D:\Yx\WOR\WOR_Offline\server\cfg469.json)
+    主线     : 11 章 152 关  (1001001 .. 1011015)
+    商店     : 在售 122 件
+    存档     : D:\Yx\WOR\saves\save.json  (已存在，会接着玩)
+[gm] 控制台 http://127.0.0.1:4700/ （embedded 模式，145 个动作）
+[gm] _heroes() 按 hero_roster 剔掉 4153 个非英雄/缺图行
+!! 游戏进程在登录前就退出了：正常退出 (0)
+!! 常见原因：缺 VC++ / DirectX 运行库 / 安装路径含中文或特殊字符 / 杀软拦了 dll。
+!! 详情已写 D:\Yx\WOR\_docs\launch-failure.txt
+DLC_DELIVERY_FAILED: RuntimeError('Owned game exited during login (exit_code=0 正常退出 (0))')

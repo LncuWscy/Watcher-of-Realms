@@ -1,0 +1,1949 @@
+{
+  "ActCommonCfgStage": [
+    {
+      "name": "iChapterTypeId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "vRecycleCost",
+      "tag": 1,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "vRecycleReward",
+      "tag": 2,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "vRecycleCost2",
+      "tag": 3,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "vRecycleReward2",
+      "tag": 4,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "iRecycleEndTime",
+      "tag": 5,
+      "tc": "8"
+    },
+    {
+      "name": "vDailyRecoverItems",
+      "tag": 6,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "vQuestIds",
+      "tag": 7,
+      "tc": "vec:8"
+    },
+    {
+      "name": "mChapterChallengeRecoverMax",
+      "tag": 8,
+      "tc": "map:8,8"
+    },
+    {
+      "name": "iDamageChapterId",
+      "tag": 9,
+      "tc": "8"
+    },
+    {
+      "name": "vDamageChapterId",
+      "tag": 10,
+      "tc": "vec:8"
+    },
+    {
+      "name": "mChapterChallengeTime",
+      "tag": 11,
+      "tc": "map:8,T:ActClientStagemChapterChallengeTime"
+    },
+    {
+      "name": "mSingleDamageReward",
+      "tag": 12,
+      "tc": "map:8,T:ActClientStagemSingleDamageReward"
+    },
+    {
+      "name": "mStageDamageRewardConfig",
+      "tag": 13,
+      "tc": "map:8,T:ActClientStagemStageDamageRewardConfig"
+    },
+    {
+      "name": "iDrawing",
+      "tag": 14,
+      "tc": "8"
+    },
+    {
+      "name": "vExtraStageBuffs",
+      "tag": 15,
+      "tc": "vec:T:ActClientStagevExtraStageBuffs"
+    },
+    {
+      "name": "iRelativeCopyId",
+      "tag": 16,
+      "tc": "8"
+    },
+    {
+      "name": "iRelativeSRPGChapterTypeId",
+      "tag": 17,
+      "tc": "8"
+    },
+    {
+      "name": "iStageDamageRewardSingleFlag",
+      "tag": 18,
+      "tc": "8"
+    },
+    {
+      "name": "iStageDamageRewardDayRefresh",
+      "tag": 19,
+      "tc": "8"
+    },
+    {
+      "name": "uiChapterDamageRewardSingleFlag",
+      "tag": 20,
+      "tc": "8"
+    },
+    {
+      "name": "iUploadTotalDamageRank",
+      "tag": 21,
+      "tc": "8"
+    },
+    {
+      "name": "mTotalRankRewardConfig",
+      "tag": 22,
+      "tc": "map:8,T:ActClientStagemTotalRankRewardConfig"
+    },
+    {
+      "name": "vCompositeItemCost",
+      "tag": 23,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "vCompositeItemReward",
+      "tag": 24,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "uiDecryptionMaxStamina",
+      "tag": 25,
+      "tc": "8"
+    },
+    {
+      "name": "uiDecryptionDailyRecoverStamina",
+      "tag": 26,
+      "tc": "8"
+    },
+    {
+      "name": "uiDecryptionTriggerEventCostStamina",
+      "tag": 27,
+      "tc": "8"
+    },
+    {
+      "name": "mStageChooseBuff",
+      "tag": 28,
+      "tc": "map:8,T:ActClientStagemStageChooseBuff"
+    },
+    {
+      "name": "mStagePhaseCfg",
+      "tag": 29,
+      "tc": "map:8,T:ActClientStagemStagePhaseCfg"
+    }
+  ],
+  "CmdIDNum": [
+    {
+      "name": "iID",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iNum",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iParam",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "ActClientStagemChapterChallengeTime": [
+    {
+      "name": "uiBeginTime",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiEndTime",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "ActClientStagemSingleDamageReward": [
+    {
+      "name": "mReward",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "ActClientStagemStageDamageRewardConfig": [
+    {
+      "name": "vUnlockCondition",
+      "tag": 0,
+      "tc": "vec:8"
+    },
+    {
+      "name": "stRewardConfig",
+      "tag": 1,
+      "tc": "T:ActClientStagestRewardConfig"
+    },
+    {
+      "name": "iUnlockDays",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "ActClientStagemGroupRewardConfig": [
+    {
+      "name": "vReward",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "ActClientStagestRewardConfig": [
+    {
+      "name": "mGroupRewardConfig",
+      "tag": 0,
+      "tc": "map:8,T:ActClientStagemGroupRewardConfig"
+    }
+  ],
+  "ActClientStagevExtraStageBuffs": [
+    {
+      "name": "iEffectDay",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iChapterId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "vBuffs",
+      "tag": 2,
+      "tc": "vec:8"
+    },
+    {
+      "name": "uiStageId",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "uiEffectDuringDay",
+      "tag": 4,
+      "tc": "8"
+    }
+  ],
+  "ActClientStagemTotalRankRewardConfig": [
+    {
+      "name": "iRankMinNo",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iRankMaxNo",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "vReward",
+      "tag": 2,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "ActClientStagemStageChooseBuff": [
+    {
+      "name": "uiMaxDifficultyNum",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiBaseMaxScore",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "vDifficultyIdPool",
+      "tag": 2,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "ActClientStagemStagePhaseCfg": [
+    {
+      "name": "vPhaseStage",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "ActClientCfgStage": [
+    {
+      "name": "iBeginShowStage",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iIsShow",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "sVideoUrl",
+      "tag": 2,
+      "tc": "13"
+    },
+    {
+      "name": "vPoolId",
+      "tag": 3,
+      "tc": "vec:8"
+    },
+    {
+      "name": "vPVConfig",
+      "tag": 4,
+      "tc": "vec:T:ActClientStagevPVConfig"
+    },
+    {
+      "name": "vLotteryPoolConfig",
+      "tag": 5,
+      "tc": "vec:T:ActClientStagevLotteryPoolConfig"
+    },
+    {
+      "name": "iRegShowTimeBegin",
+      "tag": 6,
+      "tc": "8"
+    },
+    {
+      "name": "vSpecialQuest",
+      "tag": 7,
+      "tc": "vec:8"
+    }
+  ],
+  "ActClientStagevPVConfig": [
+    {
+      "name": "iPVLang",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "sPVLink",
+      "tag": 1,
+      "tc": "13"
+    }
+  ],
+  "ActClientStagevLotteryPoolConfig": [
+    {
+      "name": "iPoolId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "sCDNLink",
+      "tag": 1,
+      "tc": "13"
+    },
+    {
+      "name": "sPoolName",
+      "tag": 2,
+      "tc": "13"
+    }
+  ],
+  "CmdActStage_Status": [
+    {
+      "name": "mChapterChallengeNum",
+      "tag": 0,
+      "tc": "map:8,8"
+    },
+    {
+      "name": "iDamageRewardDrawn",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iMaxDamage",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "vShopRemind",
+      "tag": 3,
+      "tc": "vec:8"
+    },
+    {
+      "name": "vStageMaxDamage",
+      "tag": 4,
+      "tc": "vec:T:CmdActStageDamage"
+    },
+    {
+      "name": "iDrawingTime",
+      "tag": 5,
+      "tc": "8"
+    },
+    {
+      "name": "vInnateSkills",
+      "tag": 6,
+      "tc": "vec:8"
+    },
+    {
+      "name": "iInnatePoints",
+      "tag": 7,
+      "tc": "8"
+    },
+    {
+      "name": "iStageMaxDamageIndex",
+      "tag": 8,
+      "tc": "8"
+    },
+    {
+      "name": "bCompositeItem",
+      "tag": 9,
+      "tc": "1"
+    },
+    {
+      "name": "stDecryptionChapter",
+      "tag": 10,
+      "tc": "T:CmdDecryptionChapter"
+    },
+    {
+      "name": "mData",
+      "tag": 11,
+      "tc": "map:13,13"
+    },
+    {
+      "name": "vStageSelectDifficulty",
+      "tag": 12,
+      "tc": "vec:T:CmdActStageSelectDifficulty"
+    },
+    {
+      "name": "mStageCompletePhase",
+      "tag": 13,
+      "tc": "map:8,8"
+    }
+  ],
+  "CmdActStageDamage": [
+    {
+      "name": "iStageId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iMaxDamage",
+      "tag": 1,
+      "tc": "10"
+    },
+    {
+      "name": "iDamageReward",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "iHistoryMaxDamage",
+      "tag": 3,
+      "tc": "10"
+    }
+  ],
+  "CmdDecryptionChapter": [
+    {
+      "name": "uiChapterType",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "stCurPosition",
+      "tag": 1,
+      "tc": "T:CmdDecryptionPosition"
+    },
+    {
+      "name": "vMapInfo",
+      "tag": 2,
+      "tc": "vec:T:CmdDecryptionMap"
+    },
+    {
+      "name": "uiStamina",
+      "tag": 3,
+      "tc": "8"
+    }
+  ],
+  "CmdDecryptionPosition": [
+    {
+      "name": "uiMapId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiPointId",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "CmdDecryptionMap": [
+    {
+      "name": "uiMapId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "vPointInfo",
+      "tag": 1,
+      "tc": "vec:T:CmdDecryptionPoint"
+    }
+  ],
+  "CmdDecryptionPoint": [
+    {
+      "name": "uiPointId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiCompleteType",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "CmdActStageSelectDifficulty": [
+    {
+      "name": "uiStageId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "vDifficultyId",
+      "tag": 1,
+      "tc": "vec:8"
+    }
+  ],
+  "Cmd_Act_Stage_SelectStageDifficulty_CS": [
+    {
+      "name": "uiActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "stStageSelectDifficulty",
+      "tag": 1,
+      "tc": "T:CmdActStageSelectDifficulty"
+    }
+  ],
+  "Cmd_Act_Stage_SelectStageDifficulty_SC": [
+    {
+      "name": "uiActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "stStageSelectDifficulty",
+      "tag": 1,
+      "tc": "T:CmdActStageSelectDifficulty"
+    }
+  ],
+  "Cmd_Act_Stage_GetDamageTotalRank_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    }
+  ],
+  "PlayerIDType": [
+    {
+      "name": "iZoneId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iUid",
+      "tag": 1,
+      "tc": "10"
+    }
+  ],
+  "CmdActStageTotalRankUnit": [
+    {
+      "name": "stRole",
+      "tag": 0,
+      "tc": "T:PlayerIDType"
+    },
+    {
+      "name": "iRoleLevel",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "sRoleName",
+      "tag": 2,
+      "tc": "13"
+    },
+    {
+      "name": "iFaceId",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "iFaceFrameId",
+      "tag": 4,
+      "tc": "8"
+    },
+    {
+      "name": "iCountryId",
+      "tag": 5,
+      "tc": "8"
+    },
+    {
+      "name": "iFightTimestamp",
+      "tag": 6,
+      "tc": "8"
+    },
+    {
+      "name": "iUnionId",
+      "tag": 7,
+      "tc": "8"
+    },
+    {
+      "name": "sUnionBanner",
+      "tag": 8,
+      "tc": "13"
+    },
+    {
+      "name": "iDamageNum",
+      "tag": 9,
+      "tc": "10"
+    },
+    {
+      "name": "vStageDamageInfo",
+      "tag": 10,
+      "tc": "vec:T:CmdStageDamageInfo"
+    }
+  ],
+  "CmdStageDamageInfo": [
+    {
+      "name": "uiStageId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "ulMaxDamage",
+      "tag": 1,
+      "tc": "10"
+    }
+  ],
+  "Cmd_Act_Stage_GetDamageTotalRank_SC": [
+    {
+      "name": "vRankList",
+      "tag": 0,
+      "tc": "vec:T:CmdActStageTotalRankUnit"
+    }
+  ],
+  "Cmd_Act_Stage_SaveClientData_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "mData",
+      "tag": 1,
+      "tc": "map:13,13"
+    }
+  ],
+  "Cmd_Act_Stage_GetStageDamageRank_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iStageId",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Stage_FinishChallenge_CS": [
+    {
+      "name": "sCSharpMd5",
+      "tag": 0,
+      "tc": "13"
+    },
+    {
+      "name": "stCS",
+      "tag": 1,
+      "tc": "T:CmdFinishChallengeInfoCS"
+    },
+    {
+      "name": "iFightSceneType",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "CmdFinishChallengeInfoCS": [
+    {
+      "name": "iStageId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iScore",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iKillEnemyNum",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "iFightSpeed",
+      "tag": 7,
+      "tc": "8"
+    },
+    {
+      "name": "iFightUid",
+      "tag": 8,
+      "tc": "10"
+    },
+    {
+      "name": "iEnterTime",
+      "tag": 9,
+      "tc": "8"
+    },
+    {
+      "name": "iFinishTotalTime",
+      "tag": 10,
+      "tc": "8"
+    },
+    {
+      "name": "iTeamId",
+      "tag": 11,
+      "tc": "8"
+    },
+    {
+      "name": "iExtensionId",
+      "tag": 12,
+      "tc": "8"
+    },
+    {
+      "name": "bSaveAutoChanllege",
+      "tag": 13,
+      "tc": "1"
+    },
+    {
+      "name": "vFrameInfos",
+      "tag": 14,
+      "tc": "vec:T:CmdFrameIdxData"
+    },
+    {
+      "name": "stBossData",
+      "tag": 15,
+      "tc": "T:CmdBossData"
+    },
+    {
+      "name": "iPractice",
+      "tag": 16,
+      "tc": "8"
+    },
+    {
+      "name": "iFinishType",
+      "tag": 17,
+      "tc": "8"
+    },
+    {
+      "name": "vMonsterDropKilled",
+      "tag": 18,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "vMonsterDropReward",
+      "tag": 19,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "mBasicPvpScore",
+      "tag": 20,
+      "tc": "map:10,T:CmdBasicPvpScoreData"
+    },
+    {
+      "name": "vFinishedCondition",
+      "tag": 21,
+      "tc": "vec:8"
+    },
+    {
+      "name": "iAutoFightTime",
+      "tag": 22,
+      "tc": "8"
+    },
+    {
+      "name": "iAutoFightData",
+      "tag": 23,
+      "tc": "8"
+    },
+    {
+      "name": "vPrivateHandleFrames",
+      "tag": 24,
+      "tc": "vec:T:CmdFrameIdxData"
+    },
+    {
+      "name": "vSkillItemAddtion",
+      "tag": 25,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "vHiddenEventReward",
+      "tag": 26,
+      "tc": "vec:8"
+    },
+    {
+      "name": "mGVGScore",
+      "tag": 27,
+      "tc": "map:10,T:CmdGVGScoreData"
+    },
+    {
+      "name": "mmHeroDamageData",
+      "tag": 28,
+      "tc": "map:10,map:8,T:CmdFightDamageDataEx"
+    },
+    {
+      "name": "mCommonScore",
+      "tag": 29,
+      "tc": "map:8,8"
+    },
+    {
+      "name": "stFrameStateInfo",
+      "tag": 30,
+      "tc": "T:CmdFrameStateInfoList"
+    },
+    {
+      "name": "mvPerk",
+      "tag": 31,
+      "tc": "map:10,vec:T:CmdChallengePerkInfo"
+    },
+    {
+      "name": "iPvpSaveAutoChanllegeType",
+      "tag": 32,
+      "tc": "8"
+    },
+    {
+      "name": "iSpecialPhaseGlobalDamage",
+      "tag": 33,
+      "tc": "10"
+    },
+    {
+      "name": "stStateInfo",
+      "tag": 34,
+      "tc": "T:CmdUintFrameStateInfoList"
+    },
+    {
+      "name": "mPreStateInfo",
+      "tag": 35,
+      "tc": "map:10,T:CmdUintFrameStateInfoList"
+    },
+    {
+      "name": "stRogueLikeInfo",
+      "tag": 36,
+      "tc": "T:CmdFinishRogueLike"
+    },
+    {
+      "name": "uiExpeditionPassWave",
+      "tag": 37,
+      "tc": "8"
+    },
+    {
+      "name": "vMonsterSufferDamage",
+      "tag": 38,
+      "tc": "vec:T:CmdIDNum64"
+    },
+    {
+      "name": "uiExpeditionFinishPercentage",
+      "tag": 39,
+      "tc": "8"
+    },
+    {
+      "name": "uiAutoFightType",
+      "tag": 40,
+      "tc": "8"
+    },
+    {
+      "name": "uiPassWave",
+      "tag": 41,
+      "tc": "8"
+    },
+    {
+      "name": "stGalleryOfWarFinishContext",
+      "tag": 42,
+      "tc": "T:CmdGalleryOfWarFinishContext"
+    },
+    {
+      "name": "uiCompleteBattlePhase",
+      "tag": 44,
+      "tc": "8"
+    }
+  ],
+  "CmdFrameIdxData": [
+    {
+      "name": "iIdx",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iCmd",
+      "tag": 1,
+      "tc": "6"
+    },
+    {
+      "name": "vParams",
+      "tag": 2,
+      "tc": "vec:8"
+    },
+    {
+      "name": "iUid",
+      "tag": 3,
+      "tc": "8"
+    }
+  ],
+  "CmdBossData": [
+    {
+      "name": "iBossHp",
+      "tag": 0,
+      "tc": "10"
+    },
+    {
+      "name": "iProgress",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "mHeroDamageData",
+      "tag": 2,
+      "tc": "map:8,T:CmdFightDamageDataEx"
+    },
+    {
+      "name": "iBossTotalHp",
+      "tag": 3,
+      "tc": "10"
+    },
+    {
+      "name": "iBossRemainHp",
+      "tag": 4,
+      "tc": "10"
+    },
+    {
+      "name": "bFristTimeChallenge",
+      "tag": 5,
+      "tc": "1"
+    }
+  ],
+  "CmdFightDamageDataEx": [
+    {
+      "name": "iDamageNum",
+      "tag": 0,
+      "tc": "10"
+    },
+    {
+      "name": "iSufferNum",
+      "tag": 1,
+      "tc": "10"
+    },
+    {
+      "name": "iTreatNum",
+      "tag": 2,
+      "tc": "10"
+    },
+    {
+      "name": "ulOverflowDamageNum",
+      "tag": 3,
+      "tc": "10"
+    },
+    {
+      "name": "ulOverflowTreatNum",
+      "tag": 4,
+      "tc": "10"
+    }
+  ],
+  "CmdBasicPvpScoreData": [
+    {
+      "name": "iScore",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iDeathTime",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "CmdGVGScoreData": [
+    {
+      "name": "iScore",
+      "tag": 0,
+      "tc": "7"
+    },
+    {
+      "name": "iAttackOpponentHp",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "CmdFrameStateInfo": [
+    {
+      "name": "iState",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iStateFrameIdx",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "CmdFrameStateInfoList": [
+    {
+      "name": "vFrameStateInfos",
+      "tag": 0,
+      "tc": "vec:T:CmdFrameStateInfo"
+    }
+  ],
+  "CmdChallengePerkInfo": [
+    {
+      "name": "iId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iPerkId",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "CmdUnitFrameStateInfo": [
+    {
+      "name": "iState",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iStateFrameIdx",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iFrameState",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "CmdUintFrameStateInfoList": [
+    {
+      "name": "mUintStateInfos",
+      "tag": 0,
+      "tc": "map:8,vec:T:CmdUnitFrameStateInfo"
+    }
+  ],
+  "CmdFinishRogueLike": [
+    {
+      "name": "uiWave",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "vSkills",
+      "tag": 1,
+      "tc": "vec:T:CmdRogueLikeSkillInfo"
+    },
+    {
+      "name": "ulDamageScore",
+      "tag": 2,
+      "tc": "10"
+    }
+  ],
+  "CmdRogueLikeSkillInfo": [
+    {
+      "name": "uiId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiLevel",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "CmdIDNum64": [
+    {
+      "name": "ulID",
+      "tag": 0,
+      "tc": "10"
+    },
+    {
+      "name": "ulNum",
+      "tag": 1,
+      "tc": "10"
+    },
+    {
+      "name": "ulParam",
+      "tag": 2,
+      "tc": "10"
+    }
+  ],
+  "CmdGalleryOfWarFinishContext": [
+    {
+      "name": "uiKillBossNum",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "ulCurrentBossHp",
+      "tag": 1,
+      "tc": "10"
+    },
+    {
+      "name": "ulCurrentBossMaxHp",
+      "tag": 2,
+      "tc": "10"
+    },
+    {
+      "name": "uiGalleryScore",
+      "tag": 3,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_Stage_GetDamageRank_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Stage_StartChallenge_SC": [
+    {
+      "name": "iId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "stInfo",
+      "tag": 1,
+      "tc": "T:CmdStartChallengeInfo"
+    },
+    {
+      "name": "iChapterTeamId",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "iFightSceneType",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "iDeployNum",
+      "tag": 4,
+      "tc": "8"
+    }
+  ],
+  "CmdStartChallengeInfo": [
+    {
+      "name": "iStageId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iRandomNum",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iRoleUid",
+      "tag": 2,
+      "tc": "10"
+    },
+    {
+      "name": "vHeroFight",
+      "tag": 3,
+      "tc": "vec:T:CmdHeroFight"
+    },
+    {
+      "name": "iFightUid",
+      "tag": 4,
+      "tc": "10"
+    },
+    {
+      "name": "stHireHeroData",
+      "tag": 5,
+      "tc": "T:StructStartChallengeHireHero"
+    },
+    {
+      "name": "stBossData",
+      "tag": 6,
+      "tc": "T:CmdBossData"
+    },
+    {
+      "name": "iPractice",
+      "tag": 7,
+      "tc": "8"
+    },
+    {
+      "name": "mEmbattleData",
+      "tag": 8,
+      "tc": "map:10,vec:T:CmdBasicEmbattleData"
+    },
+    {
+      "name": "mOpponentHeroFight",
+      "tag": 9,
+      "tc": "map:10,vec:T:CmdHeroFight"
+    },
+    {
+      "name": "iStageLevel",
+      "tag": 10,
+      "tc": "8"
+    },
+    {
+      "name": "vExtensionGroup",
+      "tag": 11,
+      "tc": "vec:8"
+    },
+    {
+      "name": "vGlobalSkill",
+      "tag": 12,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "mmLordSkill",
+      "tag": 13,
+      "tc": "map:10,map:8,8"
+    },
+    {
+      "name": "vRoleSkill",
+      "tag": 14,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "iActivityId",
+      "tag": 15,
+      "tc": "8"
+    },
+    {
+      "name": "iAutoFightUseNum",
+      "tag": 16,
+      "tc": "8"
+    },
+    {
+      "name": "mOpponentFrameInfos",
+      "tag": 17,
+      "tc": "map:10,vec:T:CmdFrameIdxData"
+    },
+    {
+      "name": "bAutoFight",
+      "tag": 18,
+      "tc": "1"
+    },
+    {
+      "name": "mmLordSkillLevel",
+      "tag": 19,
+      "tc": "map:10,map:8,8"
+    },
+    {
+      "name": "iSRPGEventId",
+      "tag": 20,
+      "tc": "8"
+    },
+    {
+      "name": "iTeamId",
+      "tag": 21,
+      "tc": "8"
+    },
+    {
+      "name": "mEmbattleSoldierData",
+      "tag": 22,
+      "tc": "map:10,vec:T:CmdSoldierFight"
+    },
+    {
+      "name": "iEnergyCost",
+      "tag": 23,
+      "tc": "8"
+    },
+    {
+      "name": "mFrameStateInfo",
+      "tag": 24,
+      "tc": "map:10,T:CmdFrameStateInfoList"
+    },
+    {
+      "name": "iFightSceneType",
+      "tag": 25,
+      "tc": "8"
+    },
+    {
+      "name": "iMultiple",
+      "tag": 26,
+      "tc": "8"
+    },
+    {
+      "name": "vRaidCostTicket",
+      "tag": 27,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "vDifficultyEntryId",
+      "tag": 28,
+      "tc": "vec:8"
+    },
+    {
+      "name": "iTeamPower",
+      "tag": 29,
+      "tc": "8"
+    },
+    {
+      "name": "uiRoleZoneId",
+      "tag": 30,
+      "tc": "10"
+    },
+    {
+      "name": "mWaveReward",
+      "tag": 31,
+      "tc": "map:8,vec:T:CmdIDNum"
+    },
+    {
+      "name": "uiExpeditionKeyId",
+      "tag": 32,
+      "tc": "8"
+    },
+    {
+      "name": "uiSeason",
+      "tag": 33,
+      "tc": "8"
+    },
+    {
+      "name": "mSoldierLordData",
+      "tag": 34,
+      "tc": "map:10,vec:T:CmdSoldierLordData"
+    },
+    {
+      "name": "mStateInfo",
+      "tag": 35,
+      "tc": "map:10,T:CmdUintFrameStateInfoList"
+    },
+    {
+      "name": "mMonsterSpecialReward",
+      "tag": 36,
+      "tc": "map:8,vec:T:CmdIDNum"
+    },
+    {
+      "name": "stRogueLikeInfo",
+      "tag": 37,
+      "tc": "T:CmdStartRogueLike"
+    },
+    {
+      "name": "uiBigMapCopyId",
+      "tag": 38,
+      "tc": "8"
+    },
+    {
+      "name": "uiBigMapEventId",
+      "tag": 39,
+      "tc": "8"
+    },
+    {
+      "name": "vBigMapUseBuff",
+      "tag": 40,
+      "tc": "vec:8"
+    },
+    {
+      "name": "uiBigMapCopyUid",
+      "tag": 41,
+      "tc": "8"
+    },
+    {
+      "name": "bMaybeCheat",
+      "tag": 42,
+      "tc": "8"
+    },
+    {
+      "name": "uiExpeditionKeyItemId",
+      "tag": 43,
+      "tc": "8"
+    },
+    {
+      "name": "uiActivityDefendTeyaGridId",
+      "tag": 44,
+      "tc": "8"
+    },
+    {
+      "name": "uiUsedFreeSweep",
+      "tag": 45,
+      "tc": "8"
+    },
+    {
+      "name": "uiBossRushIssue",
+      "tag": 46,
+      "tc": "8"
+    },
+    {
+      "name": "mDifficultyEntryIdNum",
+      "tag": 47,
+      "tc": "map:8,8"
+    },
+    {
+      "name": "mExtensionGroupNum",
+      "tag": 48,
+      "tc": "map:8,8"
+    },
+    {
+      "name": "stGalleryOfWarStartContext",
+      "tag": 49,
+      "tc": "T:CmdGalleryOfWarStartContext"
+    },
+    {
+      "name": "bUseBasicPvpDoubleFight",
+      "tag": 50,
+      "tc": "1"
+    },
+    {
+      "name": "uiDLCMapId",
+      "tag": 51,
+      "tc": "8"
+    },
+    {
+      "name": "uiDLCEventId",
+      "tag": 52,
+      "tc": "8"
+    },
+    {
+      "name": "vDLCCardDeck",
+      "tag": 53,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "CmdHeroFight": [
+    {
+      "name": "iHeroId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iBaseId",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "iLevel",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "iPotentialLevel",
+      "tag": 4,
+      "tc": "8"
+    },
+    {
+      "name": "mSkillLevel",
+      "tag": 6,
+      "tc": "map:8,8"
+    },
+    {
+      "name": "iStarLevel",
+      "tag": 8,
+      "tc": "8"
+    },
+    {
+      "name": "iSublimLevel",
+      "tag": 9,
+      "tc": "8"
+    },
+    {
+      "name": "vSkills",
+      "tag": 10,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "mAttr",
+      "tag": 11,
+      "tc": "map:8,8"
+    },
+    {
+      "name": "isNotHiredHero",
+      "tag": 12,
+      "tc": "1"
+    },
+    {
+      "name": "iSquadId",
+      "tag": 13,
+      "tc": "8"
+    },
+    {
+      "name": "iLordPosition",
+      "tag": 14,
+      "tc": "8"
+    },
+    {
+      "name": "iAwakeningFlag",
+      "tag": 15,
+      "tc": "8"
+    },
+    {
+      "name": "iPower",
+      "tag": 16,
+      "tc": "8"
+    },
+    {
+      "name": "iSkinId",
+      "tag": 17,
+      "tc": "8"
+    },
+    {
+      "name": "uiHeroShapeId",
+      "tag": 18,
+      "tc": "8"
+    },
+    {
+      "name": "bIsHiddenShape",
+      "tag": 19,
+      "tc": "1"
+    }
+  ],
+  "StructStartChallengeHireHero": [
+    {
+      "name": "iZoneId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iRoleId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iHeroId",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "iHeroBaseId",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "iSkillId",
+      "tag": 4,
+      "tc": "8"
+    }
+  ],
+  "CmdBasicEmbattleData": [
+    {
+      "name": "iHeroId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iFaceType",
+      "tag": 1,
+      "tc": "7"
+    },
+    {
+      "name": "iPosX",
+      "tag": 2,
+      "tc": "7"
+    },
+    {
+      "name": "iPosY",
+      "tag": 3,
+      "tc": "7"
+    }
+  ],
+  "CmdSoldierFight": [
+    {
+      "name": "iId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iLevel",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "vSkills",
+      "tag": 2,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "mAttr",
+      "tag": 3,
+      "tc": "map:8,8"
+    },
+    {
+      "name": "iPower",
+      "tag": 4,
+      "tc": "8"
+    }
+  ],
+  "CmdSoldierLordData": [
+    {
+      "name": "uiLordSkillId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiLordSkillLevel",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "CmdStartRogueLike": [
+    {
+      "name": "vSkillInfo",
+      "tag": 0,
+      "tc": "vec:8"
+    }
+  ],
+  "CmdGalleryOfWarStartContext": [
+    {
+      "name": "uiIssueId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiBossProgressId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "uiBuffId",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "ulCurrentBossHp",
+      "tag": 3,
+      "tc": "10"
+    },
+    {
+      "name": "ulLastFightLastBossMaxHp",
+      "tag": 4,
+      "tc": "10"
+    }
+  ],
+  "CmdActStageRankUnit": [
+    {
+      "name": "stRole",
+      "tag": 0,
+      "tc": "T:PlayerIDType"
+    },
+    {
+      "name": "iDamageNum",
+      "tag": 1,
+      "tc": "10"
+    },
+    {
+      "name": "vFightData",
+      "tag": 2,
+      "tc": "vec:T:CmdActStageFightData"
+    },
+    {
+      "name": "iRoleLevel",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "sRoleName",
+      "tag": 4,
+      "tc": "13"
+    },
+    {
+      "name": "iFaceId",
+      "tag": 5,
+      "tc": "8"
+    },
+    {
+      "name": "iFaceFrameId",
+      "tag": 6,
+      "tc": "8"
+    },
+    {
+      "name": "iCountryId",
+      "tag": 7,
+      "tc": "8"
+    },
+    {
+      "name": "vPerk",
+      "tag": 8,
+      "tc": "vec:T:CmdChallengePerkInfo"
+    },
+    {
+      "name": "vInnateSkills",
+      "tag": 9,
+      "tc": "vec:8"
+    },
+    {
+      "name": "iFightTimestamp",
+      "tag": 10,
+      "tc": "8"
+    },
+    {
+      "name": "iUnionId",
+      "tag": 11,
+      "tc": "8"
+    },
+    {
+      "name": "sUnionBanner",
+      "tag": 12,
+      "tc": "13"
+    },
+    {
+      "name": "vDifficultyId",
+      "tag": 13,
+      "tc": "vec:8"
+    },
+    {
+      "name": "uiFinishTotalTime",
+      "tag": 14,
+      "tc": "8"
+    }
+  ],
+  "CmdActStageFightData": [
+    {
+      "name": "iHeroId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iLevel",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iStarLevel",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "iAwakeningFlag",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "iSublimLevel",
+      "tag": 4,
+      "tc": "8"
+    },
+    {
+      "name": "iHeroUId",
+      "tag": 5,
+      "tc": "8"
+    },
+    {
+      "name": "iDamageNum",
+      "tag": 6,
+      "tc": "10"
+    },
+    {
+      "name": "iSufferNum",
+      "tag": 7,
+      "tc": "10"
+    },
+    {
+      "name": "iTreatNum",
+      "tag": 8,
+      "tc": "10"
+    },
+    {
+      "name": "iSkinId",
+      "tag": 9,
+      "tc": "8"
+    },
+    {
+      "name": "iPower",
+      "tag": 10,
+      "tc": "8"
+    },
+    {
+      "name": "ulOverflowDamageNum",
+      "tag": 11,
+      "tc": "10"
+    },
+    {
+      "name": "ulOverflowTreatNum",
+      "tag": 12,
+      "tc": "10"
+    },
+    {
+      "name": "uiHeroShapeId",
+      "tag": 13,
+      "tc": "8"
+    },
+    {
+      "name": "bIsHiddenShape",
+      "tag": 14,
+      "tc": "1"
+    }
+  ],
+  "Cmd_Act_Stage_GetSelfFightReport_SC": [
+    {
+      "name": "mFightReport",
+      "tag": 0,
+      "tc": "map:8,vec:T:CmdActStageRankUnit"
+    }
+  ],
+  "Cmd_Act_Stage_GetDamageRank_SC": [
+    {
+      "name": "vRankList",
+      "tag": 0,
+      "tc": "vec:T:CmdActStageRankUnit"
+    },
+    {
+      "name": "stTodayFightInfo",
+      "tag": 1,
+      "tc": "T:CmdActStageRankUnit"
+    }
+  ],
+  "Cmd_Act_Stage_Decryption_TriggerEvent_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "stPosition",
+      "tag": 1,
+      "tc": "T:CmdDecryptionPosition"
+    },
+    {
+      "name": "stTriggerParam",
+      "tag": 2,
+      "tc": "T:CmdDecryptionTriggerParam"
+    }
+  ],
+  "CmdDecryptionTriggerParam": [
+    {
+      "name": "bConfirm",
+      "tag": 0,
+      "tc": "1"
+    }
+  ],
+  "Cmd_Act_Stage_Drawing_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_Stage_SetShopRemind_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "vShopRemind",
+      "tag": 1,
+      "tc": "vec:8"
+    }
+  ],
+  "Cmd_Act_Stage_CompositeItem_SC": [
+    {
+      "name": "vReward",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "Cmd_Act_Stage_DrawDamageReward_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_Stage_Decryption_Move_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "stPosition",
+      "tag": 1,
+      "tc": "T:CmdDecryptionPosition"
+    }
+  ],
+  "Cmd_Act_Stage_GetSelfFightReport_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_Stage_Decryption_TriggerEvent_SC": [
+    {
+      "name": "vGetItem",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "Cmd_Act_Stage_CompositeItem_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_Stage_GetStageDamageRank_SC": [
+    {
+      "name": "vRankList",
+      "tag": 0,
+      "tc": "vec:T:CmdActStageRankUnit"
+    },
+    {
+      "name": "stTodayFightInfo",
+      "tag": 1,
+      "tc": "T:CmdActStageRankUnit"
+    }
+  ],
+  "Cmd_Act_Stage_Drawing_SC": [
+    {
+      "name": "iId",
+      "tag": 0,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_Stage_DrawDamageReward_SC": [
+    {
+      "name": "vReward",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "Cmd_Act_Stage_InnateSkillReset_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_Stage_InnateSkillUp_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iInnateSkillId",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_Stage_DrawStageDamageReward_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iStageId",
+      "tag": 1,
+      "tc": "8"
+    }
+  ]
+}

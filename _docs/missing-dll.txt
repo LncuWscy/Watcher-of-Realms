@@ -1,0 +1,4 @@
+scan root: D:\Yx\WOR
+PE files: 48
+
+MSVCR90.dll <- msvcp90.dll, Watcher of Realms_Data\Plugins\x86_64\MakeMD5.dll

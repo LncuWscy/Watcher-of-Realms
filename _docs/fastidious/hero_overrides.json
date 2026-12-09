@@ -1,0 +1,275 @@
+{
+ "_note": "站点 fastidious.gg 覆盖本地官方打码/缺失的英雄文案。改这个文件即可放开对应英雄，不用动客户端配置。",
+ "_source": "https://fastidious.gg/heroes  (data-page 内联 JSON)",
+ "_why": "Unit.m_mName 为字面量 '******' 的 4 个官方打码英雄（2377/2380/2422/2439，暮影之刃）。站点有它们的真名/称号，补上后 GM 发放闸门放行。",
+ "heroes": {
+  "2439": {
+   "name_cn": "加洛克",
+   "name_en": "Garroq",
+   "title_en": "The Gallows Wing",
+   "title_cn": "绞架之翼",
+   "site_id": 278,
+   "slug": "garroq",
+   "role": "fighter",
+   "rarity": "Legendary",
+   "factions": [
+    "Star Piercers",
+    "Grey Blades"
+   ],
+   "skills": {
+    "243930": {
+     "name": "天赋",
+     "desc": "附近有敌人时，使用「投掷短刃」进行普攻；否则同样使用「投掷短刃」进行普攻。释放协同后，自身协同伤害提升15%，持续20秒，最多叠加3层。"
+    },
+    "243901": {
+     "name": "投掷短刃",
+     "desc": "投掷短刃·近：对范围内最多3个目标造成100%范围伤害。\n投掷短刃·远：对范围内最多2个目标造成110%伤害。"
+    },
+    "243903": {
+     "name": "冷酷计算",
+     "desc": "场上存在带有「赏金」的敌人时，使用投掷短刃对最多2个带赏金的目标发起协同，造成650%伤害并无视30%防御，同时施加禁疗。\n怒气溢出达到上限时：连续触发上述效果2次；第2次投掷短刃命中目标时改为施加禁疗，并将其身上的赏金延长5秒。"
+    },
+    "243905": {
+     "name": "老练之手",
+     "desc": "使用投掷短刃对普攻范围内最多3个敌人造成120%范围伤害并施加赏金。随后自身造成的伤害提升15%，持续5秒，并立即额外释放一次「冷酷计算」（不消耗怒气，且不计为大招）。登场时该技能即可用。"
+    },
+    "243907": {
+     "name": "猎手直觉",
+     "desc": "场上任一敌人被施加或刷新「赏金」时，自身回复20%怒气。触发间隔7秒。"
+    },
+    "243960": {
+     "name": "觉醒·一",
+     "desc": "天赋中协同伤害提升的叠加上限+1。自身对带有减益效果的敌人额外造成8%伤害。"
+    },
+    "243970": {
+     "name": "觉醒·三",
+     "desc": "「冷酷计算」命中目标后，可弹射至附近另一名敌人，造成原伤害35%的伤害。"
+    },
+    "243980": {
+     "name": "觉醒·五",
+     "desc": "释放「冷酷计算」后15秒内（怒气溢出满时30秒内），自身使用任意武器进行的攻击均同时具备「战斧」与「投掷短刃」的全部效果。"
+    },
+    "243940": {
+     "name": "天赋",
+     "desc": "附近有敌人时，使用「投掷短刃」进行普攻；否则同样使用「投掷短刃」进行普攻。释放协同后，自身协同伤害提升15%，持续20秒，最多叠加3层。"
+    },
+    "243950": {
+     "name": "天赋",
+     "desc": "附近有敌人时，使用「投掷短刃」进行普攻；否则同样使用「投掷短刃」进行普攻。释放协同后，自身协同伤害提升15%，持续20秒，最多叠加3层。"
+    }
+   },
+   "artifacts": {
+    "220301": {
+     "name": "家传刀法",
+     "desc": "伤害提升20%。触发协同后，自身穿透提升5%，持续15秒，最多叠加3次。",
+     "max_desc": "伤害提升30%。触发协同后，自身穿透提升5%，持续15秒，最多叠加3次。"
+    }
+   }
+  },
+  "2377": {
+   "name_cn": "罗克什",
+   "name_en": "Rorkesh",
+   "title_en": "The Alley Drake",
+   "title_cn": "巷陌龙兽",
+   "site_id": 276,
+   "slug": "rorkesh",
+   "role": "marksman",
+   "rarity": "Legendary",
+   "factions": [
+    "Grey Blades"
+   ]
+  },
+  "2380": {
+   "name_cn": "阿梅莉亚·安斯沃思",
+   "name_en": "Amelia Ainsworth",
+   "title_en": "The Sterling Hand",
+   "title_cn": "纯银之手",
+   "slug": "amelia-ainsworth",
+   "role": "marksman",
+   "rarity": "Legendary",
+   "factions": [
+    "Grey Blades"
+   ],
+   "site_id": 275
+  },
+  "2422": {
+   "name_cn": "加洛韦",
+   "name_en": "Galloway",
+   "title_en": "The Midnight Avenger",
+   "title_cn": "午夜复仇者",
+   "slug": "galloway",
+   "role": "marksman",
+   "rarity": "Epic",
+   "factions": [
+    "Grey Blades"
+   ],
+   "site_id": 277
+  },
+  "2901": {
+   "name_cn": "骷髅战士",
+   "name_en": "Skeleton Fighter",
+   "title_cn": "小骷髅",
+   "title_en": "Little Skeleton",
+   "note": "1.6.54 小骷髅玩法的新手单位，3 星；客户端文本里 m_mName 为 ******，名字取自 AllLanguageCN 的 Skeleton Fighter"
+  },
+  "2902": {
+   "name_cn": "重装骷髅战士",
+   "name_en": "Heavy Skeleton Fighter",
+   "title_cn": "小骷髅",
+   "title_en": "Little Skeleton",
+   "note": "4 星；名字取自 AllLanguageCN 的 Heavy Skeleton Fighter"
+  },
+  "2903": {
+   "name_cn": "骷髅勇士",
+   "name_en": "Skeleton Warrior",
+   "title_cn": "小骷髅",
+   "title_en": "Little Skeleton",
+   "note": "5 星；名字取自 AllLanguageCN 的 Skeleton Warrior"
+  }
+ },
+ "detail": {
+  "2439": {
+   "id": 278,
+   "extracted_hero_id": 2439,
+   "name": "Garroq",
+   "slug": "garroq",
+   "title": null,
+   "role": "fighter",
+   "rarity": "Legendary",
+   "damage_type": "Normal",
+   "factions": [
+    "Star Piercers",
+    "Grey Blades"
+   ],
+   "is_lord": null,
+   "stats": {
+    "health": 17337,
+    "attack": 4992,
+    "defense": 2906,
+    "magic_resistance": 751,
+    "block": 2,
+    "cost": 18,
+    "attack_interval": 2.6,
+    "revival_time": 60,
+    "rage_regen_auto": 14
+   },
+   "tags": {
+    "debuff": [
+     "Anti-Heal",
+     "Dmg -"
+    ]
+   },
+   "awakenings": {
+    "1": "Raises the stack cap of Talent's Sync DMG Increase by [1]. The hero deals an extra [8%] DMG to debuffed enemies.",
+    "2": "ATK +[300]",
+    "3": "After Cold Calculation hits a target, it can bounce to another nearby enemy, dealing [35%] of the original DMG.",
+    "4": "Penetration +[8%]",
+    "5": "Within [15] sec after casting Cold Calculation or within [30] sec after casting Cold Calculation when Potent Surge maxes out, his attacks with any weapon possess all effects of both Battle Axe and Throwing Knife."
+   },
+   "skills": [
+    {
+     "id": 1494,
+     "name": "Talent",
+     "description": "Uses <buff=324392>Throwing Knife</buff> for Basic ATKs if there are nearby enemies. Otherwise, uses <buff=324393>Throwing Knife</buff> for Basic ATKs. After launching a Sync, increases the hero's Sync DMG by [15%] for [20] sec, stacking up to [3] times.",
+     "tags": [
+      "Talent"
+     ],
+     "skill_cost": null,
+     "initial_rage": null,
+     "duration": null,
+     "order": 0,
+     "image": "skills/skill_20810-garroq.webp"
+    },
+    {
+     "id": 1495,
+     "name": "P. ATK",
+     "description": "<buff=324392>Throwing Knife</buff>: Deals [100%] AoE DMG to up to [3] target(s) in range.\n<buff=324393>Throwing Knife</buff>: Deals [110%] DMG to up to [2] target(s) in range.",
+     "tags": [
+      "Basic ATK"
+     ],
+     "skill_cost": null,
+     "initial_rage": null,
+     "duration": null,
+     "order": 1,
+     "image": "skills/skill_24390-garroq.webp"
+    },
+    {
+     "id": 1496,
+     "name": "Cold Calculation",
+     "description": "If there are enemies inflicted with <buff=323800>Bounty</buff> on the field, uses <buff=324393>Throwing Knife</buff> to launch a Sync at up to [2] target(s) inflicted with <buff=323800>Bounty</buff>, dealing [650%] DMG that ignores [30%] DEF and inflicting <buff=200104>Anti-Healing</buff>.\nAt maximum <buff=322170>Potent Surge</buff>: Activates the above effects [2] times consecutively. When <buff=324393>Throwing Knife</buff> from the [2]nd activation hits a target, inflicts <buff=200104>Anti-Healing</buff> instead and extends the duration of <buff=323800>Bounty</buff> on them by [5] sec.",
+     "tags": [
+      "Ultimate",
+      "Manual"
+     ],
+     "skill_cost": 900,
+     "initial_rage": 600,
+     "duration": 2,
+     "order": 2,
+     "image": "skills/skill_24391-garroq.webp"
+    },
+    {
+     "id": 1497,
+     "name": "Seasoned Hand",
+     "description": "Uses <buff=324392>Throwing Knife</buff> to deal [120%] AoE DMG to up to [3] enemies within the Basic ATK Range and inflict <buff=323800>Bounty</buff>. Then increases the hero's DMG dealt by [15%] for [5] sec and immediately casts an extra Cold Calculation without Potent Surge 1 time, consuming no Rage (this cast does not count as the Ultimate). This skill is immediately available when deployed.",
+     "tags": [
+      "Ultimate",
+      "Auto"
+     ],
+     "skill_cost": 15,
+     "initial_rage": 15,
+     "duration": null,
+     "order": 3,
+     "image": "skills/skill_24392-garroq.webp"
+    },
+    {
+     "id": 1498,
+     "name": "Hunter's Instinct",
+     "description": "When an enemy on the field is inflicted with <buff=323800>Bounty</buff> or has its duration refreshed, the hero restores [20%] Rage. Trigger Interval: [7] sec.",
+     "tags": [
+      "Passive"
+     ],
+     "skill_cost": null,
+     "initial_rage": null,
+     "duration": null,
+     "order": 4,
+     "image": "skills/skill_24393-garroq.webp"
+    }
+   ],
+   "exclusive_artifact": {
+    "id": 194,
+    "name": "House Cut",
+    "description": "<p>Increases DMG by 20%. After triggering Sync, increases the hero's Penetration by 5% for 15 sec, stacking up to 3 times.</p>",
+    "max_description": "<p>Increases DMG by 30%. After triggering Sync, increases the hero's Penetration by 5% for 15 sec, stacking up to 3 times.</p>",
+    "is_exclusive": true,
+    "rarity_id": 1,
+    "role_id": 1,
+    "hero_id": 278,
+    "rating_label_id": 4,
+    "extracted_artifact_id": null
+   },
+   "buffs": {
+    "200104": {
+     "name": "Anti-Healing",
+     "tips": "Unable to recover HP."
+    },
+    "322170": {
+     "name": "Potent Surge",
+     "tips": "Rage can continue to recover after reaching its cap, accumulating up to <color=\"#4A9DF2\">2</color> time(s) the cap."
+    },
+    "323800": {
+     "name": "Bounty",
+     "tips": "Increases the bearer's Sync DMG taken by <color=\"#4A9DF2\">30</color>%."
+    },
+    "324392": {
+     "name": "Throwing Knife",
+     "tips": "Increases DMG against airborne units by <color=\"#4A9DF2\">20</color>%."
+    },
+    "324393": {
+     "name": "Throwing Knife",
+     "tips": "Increases DMG against airborne units by <color=\"#4A9DF2\">20</color>%. When hitting a target, inflicts Bleed for <color=\"#4A9DF2\">5</color> sec."
+    }
+   }
+  }
+ },
+ "_zh_note": "中文文案由 fastidious.gg 英文原文翻译（2026-11-06）。技能数值取站点基准值、不随技能等级变化 —— 客户端 m_mSkillDesc 原文是打码占位，真实的逐级数值由 Skill 表 m_param + m_SkillSimpleFormula 在战斗里计算，本覆盖只补显示文本。"
+}

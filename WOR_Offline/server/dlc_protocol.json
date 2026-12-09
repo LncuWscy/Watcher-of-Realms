@@ -1,0 +1,2900 @@
+{
+  "source_version": "1.6.46.841.1",
+  "sc": {
+    "20358": {
+      "name": "Cmd_Push_DLC_ChessUpdate",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vChess",
+          "tag": 1,
+          "tc": "vec:CmdDLCChess",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20359": {
+      "name": "Cmd_Push_DLC_ChessDelete",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vChess",
+          "tag": 1,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20360": {
+      "name": "Cmd_Push_DLC_EventUpdate",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vEvent",
+          "tag": 1,
+          "tc": "vec:CmdDLCEventData",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20361": {
+      "name": "Cmd_Push_DLC_EventDelete",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vEvent",
+          "tag": 1,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20362": {
+      "name": "Cmd_Push_DLC_Roll_Dice",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiDiceNum",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "bSuccess",
+          "tag": 3,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "20363": {
+      "name": "Cmd_Push_DLC_Card_Delete",
+      "fields": [
+        {
+          "name": "vBaseIds",
+          "tag": 0,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20364": {
+      "name": "Cmd_Push_DLC_Card_Add",
+      "fields": [
+        {
+          "name": "vCards",
+          "tag": 0,
+          "tc": "vec:CmdDLCCard",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20371": {
+      "name": "Cmd_Push_DLC_Card_Update",
+      "fields": [
+        {
+          "name": "stCard",
+          "tag": 0,
+          "tc": "T:CmdDLCCard",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20372": {
+      "name": "Cmd_Push_DLC_Card_Transfer",
+      "fields": [
+        {
+          "name": "vReard",
+          "tag": 0,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20365": {
+      "name": "Cmd_Push_DLC_Season_Update",
+      "fields": [
+        {
+          "name": "stSeasonUpdate",
+          "tag": 0,
+          "tc": "T:CmdDLCSeasonData",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "uiMaxTowerDifficulty",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "20373": {
+      "name": "Cmd_Push_DLC_RevealFog",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventCfgId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiChessId",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30901": {
+      "name": "Cmd_DLC_GetInit_CS",
+      "fields": [
+        {
+          "name": "bEnterMap",
+          "tag": 0,
+          "tc": "1",
+          "req": 0,
+          "default": false
+        }
+      ]
+    },
+    "30902": {
+      "name": "Cmd_DLC_GetInit_SC",
+      "fields": [
+        {
+          "name": "stDLC",
+          "tag": 0,
+          "tc": "T:CmdDLC",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30903": {
+      "name": "Cmd_DLC_TriggerEvent_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vParam",
+          "tag": 2,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30904": {
+      "name": "Cmd_DLC_TriggerEvent_SC",
+      "fields": [
+        {
+          "name": "uiEventId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "iErrorRet",
+          "tag": 1,
+          "tc": "7",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30933": {
+      "name": "Cmd_DLC_CardShopEnter_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30934": {
+      "name": "Cmd_DLC_CardShopEnter_SC",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30905": {
+      "name": "Cmd_DLC_CardBag_Get_CS",
+      "fields": []
+    },
+    "30906": {
+      "name": "Cmd_DLC_CardBag_Get_SC",
+      "fields": [
+        {
+          "name": "vCards",
+          "tag": 0,
+          "tc": "vec:CmdDLCCard",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30907": {
+      "name": "Cmd_DLC_Card_Upgrade_CS",
+      "fields": [
+        {
+          "name": "uiBaseId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30908": {
+      "name": "Cmd_DLC_Card_Upgrade_SC",
+      "fields": [
+        {
+          "name": "stCard",
+          "tag": 0,
+          "tc": "T:CmdDLCCard",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30909": {
+      "name": "Cmd_DLC_CardPlan_Get_CS",
+      "fields": []
+    },
+    "30910": {
+      "name": "Cmd_DLC_CardPlan_Get_SC",
+      "fields": [
+        {
+          "name": "vBaseIds",
+          "tag": 0,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30911": {
+      "name": "Cmd_DLC_CardPlan_Save_CS",
+      "fields": [
+        {
+          "name": "vBaseIds",
+          "tag": 0,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30912": {
+      "name": "Cmd_DLC_CardPlan_Save_SC",
+      "fields": [
+        {
+          "name": "vBaseIds",
+          "tag": 0,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30913": {
+      "name": "Cmd_DLC_BossGetRank_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30914": {
+      "name": "Cmd_DLC_BossGetRank_SC",
+      "fields": [
+        {
+          "name": "uiEventId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vRank",
+          "tag": 1,
+          "tc": "vec:CmdDLCBossRankEntry",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "uiAccItemTotal",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30915": {
+      "name": "Cmd_DLC_BossOneClickDrawReward_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiRewardType",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30916": {
+      "name": "Cmd_DLC_BossOneClickDrawReward_SC",
+      "fields": []
+    },
+    "30917": {
+      "name": "Cmd_DLC_ReportPosition_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "stPosition",
+          "tag": 1,
+          "tc": "T:CmdDLCPosition",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30918": {
+      "name": "Cmd_DLC_ReportPosition_SC",
+      "fields": []
+    },
+    "30919": {
+      "name": "Cmd_DLC_CardChooseViewList_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30920": {
+      "name": "Cmd_DLC_CardChooseViewList_SC",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vCardList",
+          "tag": 2,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30921": {
+      "name": "Cmd_DLC_ItemCardChooseViewList_CS",
+      "fields": [
+        {
+          "name": "uiItemBaseId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30922": {
+      "name": "Cmd_DLC_ItemCardChooseViewList_SC",
+      "fields": [
+        {
+          "name": "vCardList",
+          "tag": 0,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30923": {
+      "name": "Cmd_DLC_ItemCardChooseSelect_CS",
+      "fields": [
+        {
+          "name": "uiIdx",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30924": {
+      "name": "Cmd_DLC_ItemCardChooseSelect_SC",
+      "fields": []
+    },
+    "30925": {
+      "name": "Cmd_DLC_ClaimPassAllReward_CS",
+      "fields": []
+    },
+    "30926": {
+      "name": "Cmd_DLC_ClaimPassAllReward_SC",
+      "fields": [
+        {
+          "name": "vReward",
+          "tag": 0,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30941": {
+      "name": "Cmd_DLC_FastPassMultiLayer_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiStageId",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30942": {
+      "name": "Cmd_DLC_FastPassMultiLayer_SC",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiStageId",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vReward",
+          "tag": 3,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30943": {
+      "name": "Cmd_DLC_FastPassSecretStage_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiStageId",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30944": {
+      "name": "Cmd_DLC_FastPassSecretStage_SC",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiStageId",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vReward",
+          "tag": 3,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "mapStageSweepCount",
+          "tag": 4,
+          "tc": "map:8,8",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "stEvent",
+          "tag": 5,
+          "tc": "T:CmdDLCEventData",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30939": {
+      "name": "Cmd_DLC_FinalBossUnlockDifficulty_CS",
+      "fields": [
+        {
+          "name": "uiSeasonId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiMapId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiDifficultyId",
+          "tag": 3,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30940": {
+      "name": "Cmd_DLC_FinalBossUnlockDifficulty_SC",
+      "fields": [
+        {
+          "name": "uiSeasonId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiMapId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiBossId",
+          "tag": 3,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiDifficultyId",
+          "tag": 4,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vUnlockedDifficulty",
+          "tag": 5,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30927": {
+      "name": "Cmd_DLC_FinalBossGetRank_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiRankType",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30928": {
+      "name": "Cmd_DLC_FinalBossGetRank_SC",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiRankType",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vRank",
+          "tag": 3,
+          "tc": "vec:CmdDLCFinalBossRankEntry",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "uiSelfRank",
+          "tag": 4,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "ulSelfScore",
+          "tag": 5,
+          "tc": "10",
+          "req": 0,
+          "default": "0"
+        },
+        {
+          "name": "ulGuildScore",
+          "tag": 6,
+          "tc": "10",
+          "req": 0,
+          "default": "0"
+        },
+        {
+          "name": "ulGuildRewardScore",
+          "tag": 7,
+          "tc": "10",
+          "req": 0,
+          "default": "0"
+        },
+        {
+          "name": "uiSelfFinishTime",
+          "tag": 8,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30929": {
+      "name": "Cmd_DLC_FinalBossOneClickDrawReward_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiRewardType",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30930": {
+      "name": "Cmd_DLC_FinalBossOneClickDrawReward_SC",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiRewardType",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vReward",
+          "tag": 3,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "ulGuildScore",
+          "tag": 4,
+          "tc": "10",
+          "req": 0,
+          "default": "0"
+        },
+        {
+          "name": "ulGuildRewardScore",
+          "tag": 5,
+          "tc": "10",
+          "req": 0,
+          "default": "0"
+        }
+      ]
+    },
+    "30931": {
+      "name": "Cmd_DLC_FinalBossGetSelfFightReport_CS",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30932": {
+      "name": "Cmd_DLC_FinalBossGetSelfFightReport_SC",
+      "fields": [
+        {
+          "name": "uiMapId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vFightReport",
+          "tag": 2,
+          "tc": "vec:CmdDLCFinalBossFightReportUnit",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30935": {
+      "name": "Cmd_DLC_ViewUnionMemberData_CS",
+      "fields": [
+        {
+          "name": "uiSeasonId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiMapId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30936": {
+      "name": "Cmd_DLC_ViewUnionMemberData_SC",
+      "fields": [
+        {
+          "name": "uiSeasonId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiMapId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiUnionId",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vMember",
+          "tag": 3,
+          "tc": "vec:CmdDLCUnionMemberData",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30937": {
+      "name": "Cmd_DLC_ViewUnionMemberDetail_CS",
+      "fields": [
+        {
+          "name": "uiSeasonId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiMapId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "stRole",
+          "tag": 2,
+          "tc": "T:PlayerIDType",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30938": {
+      "name": "Cmd_DLC_ViewUnionMemberDetail_SC",
+      "fields": [
+        {
+          "name": "uiSeasonId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiMapId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiUnionId",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "stProfile",
+          "tag": 3,
+          "tc": "T:CmdRankProfile",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "stDetail",
+          "tag": 4,
+          "tc": "T:CmdDLCUnionMemberDetail",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30945": {
+      "name": "Cmd_DLC_ClaimBookStory_CS",
+      "fields": [
+        {
+          "name": "uiStoryGroupId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30946": {
+      "name": "Cmd_DLC_ClaimBookStory_SC",
+      "fields": [
+        {
+          "name": "vReward",
+          "tag": 0,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        }
+      ]
+    }
+  },
+  "struct": {
+    "CmdDLCEventData": [
+      {
+        "name": "uiEventId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventCfgId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventStatus",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiChessId",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventParam",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vEventParam",
+        "tag": 5,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vIdNumEventParam",
+        "tag": 6,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vEventParamLong",
+        "tag": 7,
+        "tc": "vec:10",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdDLCChess": [
+      {
+        "name": "uiChessId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiChessType",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiStatus",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vEventChain",
+        "tag": 4,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiCurEventIdx",
+        "tag": 5,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vCompleteEvent",
+        "tag": 6,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiCurEventId",
+        "tag": 7,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdDLCCard": [
+      {
+        "name": "uiBaseId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiLevel",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdDLCBossSnapshotHero": [
+      {
+        "name": "uiHeroUid",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiBaseId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiSkinId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiStarLevel",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiAwakeningFlag",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "ulDamageNum",
+        "tag": 5,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      },
+      {
+        "name": "ulTreatNum",
+        "tag": 6,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      },
+      {
+        "name": "ulSufferNum",
+        "tag": 7,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      },
+      {
+        "name": "uiLevel",
+        "tag": 8,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiSublimLevel",
+        "tag": 9,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "iSquadId",
+        "tag": 10,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "iLordPosition",
+        "tag": 11,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdDLCBossSnapshot": [
+      {
+        "name": "vHero",
+        "tag": 0,
+        "tc": "vec:CmdDLCBossSnapshotHero",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vCardDeck",
+        "tag": 1,
+        "tc": "vec:CmdDLCCard",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mDifficultyEntryIdNum",
+        "tag": 2,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdDLCFinalBossFightReportUnit": [
+      {
+        "name": "uiChallengeTime",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "ulScore",
+        "tag": 1,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      },
+      {
+        "name": "uiFinishTime",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vDifficulty",
+        "tag": 3,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stSnapshot",
+        "tag": 4,
+        "tc": "T:CmdDLCBossSnapshot",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdDLCFinalBossRankEntry": [
+      {
+        "name": "stProfile",
+        "tag": 0,
+        "tc": "T:CmdRankProfile",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiUnionId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "sUnionName",
+        "tag": 2,
+        "tc": "13",
+        "req": 0,
+        "default": ""
+      },
+      {
+        "name": "sUnionBanner",
+        "tag": 3,
+        "tc": "13",
+        "req": 0,
+        "default": ""
+      },
+      {
+        "name": "uiRank",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "ulScore",
+        "tag": 5,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      },
+      {
+        "name": "uiFinishTime",
+        "tag": 6,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "ulDamageNum",
+        "tag": 7,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      },
+      {
+        "name": "uiDamageRatio",
+        "tag": 8,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vDifficulty",
+        "tag": 9,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stSnapshot",
+        "tag": 10,
+        "tc": "T:CmdDLCBossSnapshot",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdDLCPosition": [
+      {
+        "name": "fPosX",
+        "tag": 0,
+        "tc": "11",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "fPosY",
+        "tag": 1,
+        "tc": "11",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "fPosZ",
+        "tag": 2,
+        "tc": "11",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiLastOperateChess",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdDLCMap": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiIncr",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "mChess",
+        "tag": 2,
+        "tc": "map:8,CmdDLCChess",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mEventData",
+        "tag": 3,
+        "tc": "map:8,CmdDLCEventData",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stPosition",
+        "tag": 4,
+        "tc": "T:CmdDLCPosition",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdDLCCardChooseSlot": [
+      {
+        "name": "uiItemBaseId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vCardList",
+        "tag": 1,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdDLCSeasonData": [
+      {
+        "name": "uiSeasonRankId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiSeasonExp",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiMaxStageLevel",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "mSmallBossCumulativeDmg",
+        "tag": 3,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiExploreExp",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiClaimedMaxPassId",
+        "tag": 5,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdDLC": [
+      {
+        "name": "uiCurSeasonId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "mMap",
+        "tag": 1,
+        "tc": "map:8,CmdDLCMap",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiRefreshTicket",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiLastRefreshTicketTime",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "mEnergyRecoverTime",
+        "tag": 4,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stCardChooseSlot",
+        "tag": 5,
+        "tc": "T:CmdDLCCardChooseSlot",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stSeasonData",
+        "tag": 6,
+        "tc": "T:CmdDLCSeasonData",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiLastEnergyRecoverTime",
+        "tag": 7,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "mFinalBossUnlockedDifficulty",
+        "tag": 8,
+        "tc": "map:8,vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiMaxTowerDifficulty",
+        "tag": 9,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vVisitedStoryId",
+        "tag": 10,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mBookStoryClaimIds",
+        "tag": 11,
+        "tc": "map:8,vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vCompletedEventCfgId",
+        "tag": 12,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_DLC_ChessUpdate": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vChess",
+        "tag": 1,
+        "tc": "vec:CmdDLCChess",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_DLC_ChessDelete": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vChess",
+        "tag": 1,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_DLC_EventUpdate": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vEvent",
+        "tag": 1,
+        "tc": "vec:CmdDLCEventData",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_DLC_EventDelete": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vEvent",
+        "tag": 1,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_DLC_Roll_Dice": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiDiceNum",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "bSuccess",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_Push_DLC_Card_Delete": [
+      {
+        "name": "vBaseIds",
+        "tag": 0,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_DLC_Card_Add": [
+      {
+        "name": "vCards",
+        "tag": 0,
+        "tc": "vec:CmdDLCCard",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_DLC_Card_Update": [
+      {
+        "name": "stCard",
+        "tag": 0,
+        "tc": "T:CmdDLCCard",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_DLC_Card_Transfer": [
+      {
+        "name": "vReard",
+        "tag": 0,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_DLC_Season_Update": [
+      {
+        "name": "stSeasonUpdate",
+        "tag": 0,
+        "tc": "T:CmdDLCSeasonData",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiMaxTowerDifficulty",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_Push_DLC_RevealFog": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventCfgId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiChessId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_GetInit_CS": [
+      {
+        "name": "bEnterMap",
+        "tag": 0,
+        "tc": "1",
+        "req": 0,
+        "default": false
+      }
+    ],
+    "Cmd_DLC_GetInit_SC": [
+      {
+        "name": "stDLC",
+        "tag": 0,
+        "tc": "T:CmdDLC",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_TriggerEvent_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vParam",
+        "tag": 2,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_TriggerEvent_SC": [
+      {
+        "name": "uiEventId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "iErrorRet",
+        "tag": 1,
+        "tc": "7",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_CardShopEnter_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_CardShopEnter_SC": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_CardBag_Get_CS": [],
+    "Cmd_DLC_CardBag_Get_SC": [
+      {
+        "name": "vCards",
+        "tag": 0,
+        "tc": "vec:CmdDLCCard",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_Card_Upgrade_CS": [
+      {
+        "name": "uiBaseId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_Card_Upgrade_SC": [
+      {
+        "name": "stCard",
+        "tag": 0,
+        "tc": "T:CmdDLCCard",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_CardPlan_Get_CS": [],
+    "Cmd_DLC_CardPlan_Get_SC": [
+      {
+        "name": "vBaseIds",
+        "tag": 0,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_CardPlan_Save_CS": [
+      {
+        "name": "vBaseIds",
+        "tag": 0,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_CardPlan_Save_SC": [
+      {
+        "name": "vBaseIds",
+        "tag": 0,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdDLCBossRankEntry": [
+      {
+        "name": "stRole",
+        "tag": 0,
+        "tc": "T:PlayerIDType",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiDamageHpRatio",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiSingleDmgRatio",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "sRoleName",
+        "tag": 3,
+        "tc": "13",
+        "req": 0,
+        "default": ""
+      },
+      {
+        "name": "uiRoleLevel",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiFaceId",
+        "tag": 5,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiFaceFrameId",
+        "tag": 6,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "stSnapshot",
+        "tag": 7,
+        "tc": "T:CmdDLCBossSnapshot",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiChallengeCount",
+        "tag": 8,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_BossGetRank_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_BossGetRank_SC": [
+      {
+        "name": "uiEventId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vRank",
+        "tag": 1,
+        "tc": "vec:CmdDLCBossRankEntry",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiAccItemTotal",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_BossOneClickDrawReward_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiRewardType",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_BossOneClickDrawReward_SC": [],
+    "Cmd_DLC_ReportPosition_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "stPosition",
+        "tag": 1,
+        "tc": "T:CmdDLCPosition",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_ReportPosition_SC": [],
+    "Cmd_DLC_CardChooseViewList_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_CardChooseViewList_SC": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vCardList",
+        "tag": 2,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_ItemCardChooseViewList_CS": [
+      {
+        "name": "uiItemBaseId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_ItemCardChooseViewList_SC": [
+      {
+        "name": "vCardList",
+        "tag": 0,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_ItemCardChooseSelect_CS": [
+      {
+        "name": "uiIdx",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_ItemCardChooseSelect_SC": [],
+    "Cmd_DLC_ClaimPassAllReward_CS": [],
+    "Cmd_DLC_ClaimPassAllReward_SC": [
+      {
+        "name": "vReward",
+        "tag": 0,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_FastPassMultiLayer_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiStageId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_FastPassMultiLayer_SC": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiStageId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vReward",
+        "tag": 3,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_FastPassSecretStage_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiStageId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_FastPassSecretStage_SC": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiStageId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vReward",
+        "tag": 3,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mapStageSweepCount",
+        "tag": 4,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stEvent",
+        "tag": 5,
+        "tc": "T:CmdDLCEventData",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_FinalBossUnlockDifficulty_CS": [
+      {
+        "name": "uiSeasonId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiMapId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiDifficultyId",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_FinalBossUnlockDifficulty_SC": [
+      {
+        "name": "uiSeasonId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiMapId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiBossId",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiDifficultyId",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vUnlockedDifficulty",
+        "tag": 5,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_FinalBossGetRank_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiRankType",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_FinalBossGetRank_SC": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiRankType",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vRank",
+        "tag": 3,
+        "tc": "vec:CmdDLCFinalBossRankEntry",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiSelfRank",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "ulSelfScore",
+        "tag": 5,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      },
+      {
+        "name": "ulGuildScore",
+        "tag": 6,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      },
+      {
+        "name": "ulGuildRewardScore",
+        "tag": 7,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      },
+      {
+        "name": "uiSelfFinishTime",
+        "tag": 8,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_FinalBossOneClickDrawReward_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiRewardType",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_FinalBossOneClickDrawReward_SC": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiRewardType",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vReward",
+        "tag": 3,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "ulGuildScore",
+        "tag": 4,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      },
+      {
+        "name": "ulGuildRewardScore",
+        "tag": 5,
+        "tc": "10",
+        "req": 0,
+        "default": "0"
+      }
+    ],
+    "Cmd_DLC_FinalBossGetSelfFightReport_CS": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_FinalBossGetSelfFightReport_SC": [
+      {
+        "name": "uiMapId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vFightReport",
+        "tag": 2,
+        "tc": "vec:CmdDLCFinalBossFightReportUnit",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdDLCRoleData": [
+      {
+        "name": "uiSeasonId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "mapSmallBossDamageRatio",
+        "tag": 1,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mapFinalBossScore",
+        "tag": 2,
+        "tc": "map:8,10",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiSeasonRankId",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdDLCUnionMemberData": [
+      {
+        "name": "stProfile",
+        "tag": 0,
+        "tc": "T:CmdRankProfile",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiPost",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "stDLCData",
+        "tag": 2,
+        "tc": "T:CmdDLCRoleData",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mapFinalBossUnionRank",
+        "tag": 3,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mapFinalBossUnionScore",
+        "tag": 4,
+        "tc": "map:8,10",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdDLCUnionMemberDetail": [
+      {
+        "name": "stDLCData",
+        "tag": 0,
+        "tc": "T:CmdDLCRoleData",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vCardPlan",
+        "tag": 1,
+        "tc": "vec:CmdDLCCard",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mapSmallBossStatus",
+        "tag": 2,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mapFinalBossStatus",
+        "tag": 3,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_ViewUnionMemberData_CS": [
+      {
+        "name": "uiSeasonId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiMapId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_ViewUnionMemberData_SC": [
+      {
+        "name": "uiSeasonId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiMapId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiUnionId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vMember",
+        "tag": 3,
+        "tc": "vec:CmdDLCUnionMemberData",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_ViewUnionMemberDetail_CS": [
+      {
+        "name": "uiSeasonId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiMapId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "stRole",
+        "tag": 2,
+        "tc": "T:PlayerIDType",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_ViewUnionMemberDetail_SC": [
+      {
+        "name": "uiSeasonId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiMapId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiUnionId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "stProfile",
+        "tag": 3,
+        "tc": "T:CmdRankProfile",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stDetail",
+        "tag": 4,
+        "tc": "T:CmdDLCUnionMemberDetail",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_DLC_ClaimBookStory_CS": [
+      {
+        "name": "uiStoryGroupId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_DLC_ClaimBookStory_SC": [
+      {
+        "name": "vReward",
+        "tag": 0,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      }
+    ]
+  },
+  "constants": {
+    "DLCFinalBossRankType_PersonalWorld": 1,
+    "DLCFinalBossRankType_GuildWorld": 2,
+    "DLCFinalBossRankType_GuildInner": 3,
+    "DLCFinalBossRewardType_Personal": 1,
+    "DLCFinalBossRewardType_Guild": 2,
+    "DLCBossViewStatus_Locked": 0,
+    "DLCBossViewStatus_Open": 1,
+    "DLCBossViewStatus_Completed": 2
+  }
+}

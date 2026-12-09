@@ -1,0 +1,756 @@
+{
+ "2439": [
+  {
+   "idx": 43662,
+   "en": "Garroq",
+   "cn": "迦洛克",
+   "sig": []
+  },
+  {
+   "idx": 43663,
+   "en": "Hero: Garroq",
+   "cn": "英雄：迦洛克",
+   "sig": []
+  },
+  {
+   "idx": 43664,
+   "en": "Garroq Soulstone",
+   "cn": "迦洛克魂石",
+   "sig": []
+  },
+  {
+   "idx": 43665,
+   "en": "With the power of Garroq infused within, the Soulstone can be used to aid in the hero's awakening.",
+   "cn": "蕴含英魂之力的石头，可以帮助迦洛克进行觉醒。",
+   "sig": []
+  },
+  {
+   "idx": 43666,
+   "en": "Attacks up to <color=\"#4A9DF2\">{skm2}</color> enemies in range, dealing <color=\"#4A9DF2\">{skm1}%</color> DMG to each. If there is only <color=\"#4A9DF2\">1</color> enemy in range, deals <color=\"#4A9DF2\">{skm3}%</color> DMG to them <color=\"#4A9DF2\">2</color> times instead.",
+   "cn": "攻击对范围内最多<color=\"#4A9DF2\">{skm2}</color>个敌人各造成<color=\"#4A9DF2\">{skm1}%</color>的伤害。若范围内只有<color=\"#4A9DF2\">1</color>个敌人，则对其造成<color=\"#4A9DF2\">2</color>次<color=\"#4A9DF2\">{skm3}%</color>的伤害。",
+   "sig": []
+  },
+  {
+   "idx": 43667,
+   "en": "Final Settlement",
+   "cn": "谢幕追偿",
+   "sig": []
+  },
+  {
+   "idx": 43668,
+   "en": "Upon activation, increases <color=\"#4A9DF2\">Sync DMG</color> by <color=\"#4A9DF2\">{skm4}%</color> and <color=\"#4A9DF2\">Anti-Air DMG</color> by <color=\"#4A9DF2\">{skm5}%</color> for <color=\"#4A9DF2\">{skm6}</color> sec, with the duration extended by <color=\"#4A9DF2\">{skm7}</color> sec for each stack of <color=\"#28d37c\">[23801]</color>. Deals <color=\"#4A9DF2\">{skm1}%</color> <color=\"#4A9DF2\">Sync DMG</color> to up to <color=\"#4A9DF2\">{skm2}</color> enemies in range, inflicting <color=\"#fd4540\">[323800,param11]</color> on them. Then consumes all <color=\"#28d37c\">[23801]</color>, dealing an extra <color=\"#4A9DF2\">{skm3}%</color> <color=\"#4A9DF2\">Sync DMG</color> <color=\"#4A9DF2\">1</color> time to each target per stack consumed. <color=\"#28d37c\">[23801]</color> cannot be gained again during this attack.",
+   "cn": "开启后，<color=\"#4A9DF2\">追击伤害</color>提升<color=\"#4A9DF2\">{skm4}%</color>，<color=\"#4A9DF2\">对空伤害</color>提升<color=\"#4A9DF2\">{skm5}%</color>，持续<color=\"#4A9DF2\">{skm6}</color>秒，每有<color=\"#4A9DF2\">1</color>层<color=\"#28d37c\">[23801]</color>，持续时间额外延长<color=\"#4A9DF2\">{skm7}</color>秒。对范围内最多<color=\"#4A9DF2\">{skm2}</color>个敌人各造成<color=\"#4A9DF2\">{skm1}%</color>的<color=\"#4A9DF2\">追击伤害</color>并对其附加<color=\"#fd4540\">[323800,param11]</color>。随后开始消耗所有<color=\"#28d37c\">[23801]</color>，每消耗<color=\"#4A9DF2\">1</color>层就会额外对每个目标造成<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">{skm3}%</color>的<color=\"#4A9DF2\">追击伤害</color>，攻击期间无法再获得<color=\"#28d37c\">[23801]</color>。",
+   "sig": [
+    "[23801]",
+    "[23801]",
+    "[23801]",
+    "[323800,param11]"
+   ]
+  },
+  {
+   "idx": 43669,
+   "en": "DMG +{sk1}%, Extra DMG +{sk2}%",
+   "cn": "伤害+{sk1}%，额外伤害+{sk2}%",
+   "sig": []
+  },
+  {
+   "idx": 43670,
+   "en": "Compound Interest",
+   "cn": "暗幕合奏",
+   "sig": []
+  },
+  {
+   "idx": 43671,
+   "en": "When triggering <color=\"#28d37c\">[23802]</color>, increases ATK by <color=\"#4A9DF2\">{skm2}%</color> for <color=\"#4A9DF2\">{skm3}</color> sec, stacking up to <color=\"#4A9DF2\">{skm4}</color> times. Each time the hero deals DMG to a target inflicted with <color=\"#fd4540\">[323800]</color>, reduces <color=\"#28d37c\">[23802]</color>'s current Cooldown by <color=\"#4A9DF2\">{skm1}</color> sec. When a <color=\"#4A9DF2\">Sync</color> triggers on the field, reduces <color=\"#28d37c\">[23802]</color>'s current Cooldown by <color=\"#4A9DF2\">{skm5}</color> sec, with a Trigger Interval of <color=\"#4A9DF2\">{skm6}</color> sec.",
+   "cn": "触发<color=\"#28d37c\">[23802]</color>时，获得<color=\"#4A9DF2\">{skm2}%</color>攻击力提升，持续<color=\"#4A9DF2\">{skm3}</color>秒，可叠加<color=\"#4A9DF2\">{skm4}</color>层。每次对携带<color=\"#fd4540\">[323800]</color>的目标造成伤害时，减少<color=\"#28d37c\">[23802]</color>当前冷却时间<color=\"#4A9DF2\">{skm1}</color>秒。场上有<color=\"#4A9DF2\">追击技能</color>触发时，减少<color=\"#28d37c\">[23802]</color>当前冷却时间<color=\"#4A9DF2\">{skm5}</color>秒，每<color=\"#4A9DF2\">{skm6}</color>秒最多触发<color=\"#4A9DF2\">1</color>次。",
+   "sig": [
+    "[23802]",
+    "[23802]",
+    "[23802]",
+    "[323800]"
+   ]
+  },
+  {
+   "idx": 43672,
+   "en": "Cooldown Reduction +{sk1} sec",
+   "cn": "减少冷却+{sk1}秒",
+   "sig": []
+  },
+  {
+   "idx": 43673,
+   "en": "Silent Reproach",
+   "cn": "无声剖解",
+   "sig": []
+  },
+  {
+   "idx": 43674,
+   "en": "Inflicts <color=\"#fd4540\">[200051,param11]</color> on targets damaged by <color=\"#28d37c\">[23802]</color> or the Ultimate. When the hero deals DMG to targets inflicted with <color=\"#fd4540\">[323800]</color>, ignores an extra <color=\"#4A9DF2\">{skm1}%</color> of their DEF.",
+   "cn": "<color=\"#28d37c\">[23802]</color>和终结技会对伤害的目标附加<color=\"#fd4540\">[200051,param11]</color>，自身对携带<color=\"#fd4540\">[323800]</color>的目标造成所有伤害额外无视其<color=\"#4A9DF2\">{skm1}%</color>的防御。",
+   "sig": [
+    "[200051,param11]",
+    "[23802]",
+    "[323800]"
+   ]
+  },
+  {
+   "idx": 43675,
+   "en": "Inflicts <color=\"#fd4540\">[200053,param11]</color> on targets damaged by <color=\"#28d37c\">[23802]</color> or the Ultimate. When the hero deals DMG to targets inflicted with <color=\"#fd4540\">[323800]</color>, ignores an extra <color=\"#4A9DF2\">{skm1}%</color> of their DEF.",
+   "cn": "<color=\"#28d37c\">[23802]</color>和终结技会对伤害的目标附加<color=\"#fd4540\">[200053,param11]</color>，自身对携带<color=\"#fd4540\">[323800]</color>的目标造成所有伤害额外无视其<color=\"#4A9DF2\">{skm1}%</color>的防御。",
+   "sig": [
+    "[200053,param11]",
+    "[23802]",
+    "[323800]"
+   ]
+  },
+  {
+   "idx": 43676,
+   "en": "Gains <color=\"#4A9DF2\">1</color> stack of <color=\"#28d37c\">[23801]</color> every <color=\"#4A9DF2\">{skm1}</color> sec. Every <color=\"#4A9DF2\">{skm2}</color> sec, triggers <color=\"#28d37c\">[23802]</color> 1 time. Each time an ally on the field triggers a <color=\"#4A9DF2\">Sync</color>, or an enemy is inflicted with or has <color=\"#fd4540\">[323800]</color> refreshed, the hero gains <color=\"#4A9DF2\">1</color> stack of <color=\"#28d37c\">[23801]</color>.",
+   "cn": "每<color=\"#4A9DF2\">{skm1}</color>秒获得<color=\"#4A9DF2\">1</color>层<color=\"#28d37c\">[23801]</color>。每<color=\"#4A9DF2\">{skm2}</color>秒，触发1次<color=\"#28d37c\">[23802]</color>。场上友方每触发<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">追击技能</color>，或有敌人被附加或刷新<color=\"#fd4540\">[323800]</color>时，自身获得<color=\"#4A9DF2\">1</color>层<color=\"#28d37c\">[23801]</color>。",
+   "sig": [
+    "[23801]",
+    "[23801]",
+    "[23802]",
+    "[323800]"
+   ]
+  },
+  {
+   "idx": 43677,
+   "en": "Increases the ATK bonus provided by <color=\"#4A9DF2\">Compound Interest</color> to <color=\"#4A9DF2\">{skm1}%</color>, and extends its duration to <color=\"#4A9DF2\">{skm2}</color> sec.",
+   "cn": "<color=\"#4A9DF2\">暗幕合奏</color>提供的攻击力加成提高至<color=\"#4A9DF2\">{skm1}%</color>，持续时间延长至<color=\"#4A9DF2\">{skm2}</color>秒。",
+   "sig": []
+  },
+  {
+   "idx": 43678,
+   "en": "Upon casting the Ultimate, gains <color=\"#4A9DF2\">{skm1}</color> stack(s) of <color=\"#28d37c\">[23801]</color> first.",
+   "cn": "释放终结技时，先获得<color=\"#4A9DF2\">{skm1}</color>层<color=\"#28d37c\">[23801]</color>。",
+   "sig": [
+    "[23801]"
+   ]
+  },
+  {
+   "idx": 43679,
+   "en": "When casting the Ultimate, increases its DMG by <color=\"#4A9DF2\">{skm1}%</color> for each stack of <color=\"#28d37c\">[23801]</color>.",
+   "cn": "释放终结技时，每有<color=\"#4A9DF2\">1</color>层<color=\"#28d37c\">[23801]</color>，终结技伤害提升<color=\"#4A9DF2\">{skm1}%</color>。",
+   "sig": [
+    "[23801]"
+   ]
+  },
+  {
+   "idx": 43680,
+   "en": "<color=\"#28d37c\">[24391,1]</color>: Deals <color=\"#4A9DF2\">{skm2}%</color> <color=\"#4A9DF2\">AoE DMG</color> to up to <color=\"#4A9DF2\">{skm1}</color> target(s) in range.\n<color=\"#28d37c\">[24392,1]</color>: Deals <color=\"#4A9DF2\">{skm4}%</color> DMG to up to <color=\"#4A9DF2\">{skm3}</color> target(s) in range.",
+   "cn": "<color=\"#28d37c\">[24391,1]</color>：对范围内最多<color=\"#4A9DF2\">{skm1}</color>个目标造成<color=\"#4A9DF2\">{skm2}%</color>的<color=\"#4A9DF2\">范围伤害</color>。\n<color=\"#28d37c\">[24392,1]</color>：对范围内最多<color=\"#4A9DF2\">{skm3}</color>个目标造成<color=\"#4A9DF2\">{skm4}%</color>的伤害。",
+   "sig": [
+    "[24391,1]",
+    "[24392,1]"
+   ]
+  },
+  {
+   "idx": 43681,
+   "en": "Cold Calculation",
+   "cn": "黑翼围杀",
+   "sig": []
+  },
+  {
+   "idx": 43682,
+   "en": "If there are enemies inflicted with <color=\"#fd4540\">[323800]</color> on the field, uses <color=\"#28d37c\">[24392,1]</color> to launch a <color=\"#4A9DF2\">Sync</color> at up to <color=\"#4A9DF2\">{skm1}</color> target(s) inflicted with <color=\"#fd4540\">[323800]</color>, dealing <color=\"#4A9DF2\">{skm2}%</color> DMG that ignores <color=\"#4A9DF2\">{skm3}%</color> DEF and inflicting <color=\"#fd4540\">[200104,param9]</color>.\nAt maximum <color=\"#28d37c\">[322170]</color>: Activates the above effects <color=\"#4A9DF2\">2</color> times consecutively. When <color=\"#28d37c\">[24392,1]</color> from the <color=\"#4A9DF2\">2</color>nd activation hits a target, inflicts <color=\"#fd4540\">[200104,param8]</color> instead and extends the duration of <color=\"#fd4540\">[323800]</color> on them by <color=\"#4A9DF2\">{skm4}</color> sec.",
+   "cn": "若场上存在携带<color=\"#fd4540\">[323800]</color>的敌人，使用<color=\"#28d37c\">[24392,1]</color><color=\"#4A9DF2\">追击</color>场上最多<color=\"#4A9DF2\">{skm1}</color>个携带<color=\"#fd4540\">[323800]</color>的目标，造成<color=\"#4A9DF2\">{skm2}%</color>的无视<color=\"#4A9DF2\">{skm3}%</color>防御的伤害并附加<color=\"#fd4540\">[200104,param9]</color>。\n<color=\"#28d37c\">[322170]</color>施放时：以上效果连续发动<color=\"#4A9DF2\">2</color>次，第<color=\"#4A9DF2\">2</color>次<color=\"#28d37c\">[24392,1]</color>命中时改为附加<color=\"#fd4540\">[200104,param8]</color>并延长目标<color=\"#fd4540\">[323800]</color>的持续时间<color=\"#4A9DF2\">{skm4}</color>秒。",
+   "sig": [
+    "[200104,param8]",
+    "[200104,param9]",
+    "[24392,1]",
+    "[24392,1]",
+    "[322170]",
+    "[323800]",
+    "[323800]",
+    "[323800]"
+   ]
+  },
+  {
+   "idx": 43683,
+   "en": "Seasoned Hand",
+   "cn": "二重猎刑",
+   "sig": []
+  },
+  {
+   "idx": 43684,
+   "en": "Uses <color=\"#28d37c\">[24391,1]</color> to deal <color=\"#4A9DF2\">{skm2}%</color> <color=\"#4A9DF2\">AoE DMG</color> to up to <color=\"#4A9DF2\">{skm1}</color> enemies within the Basic ATK Range and inflict <color=\"#fd4540\">[323800,param3]</color>. Then increases the hero's DMG dealt by <color=\"#4A9DF2\">{skm4}%</color> for <color=\"#4A9DF2\">{skm3}</color> sec and immediately casts an extra <color=\"#4A9DF2\">Cold Calculation</color> without Potent Surge 1 time, consuming no Rage (this cast does not count as the Ultimate). This skill is immediately available when deployed.",
+   "cn": "使用<color=\"#28d37c\">[24391,1]</color>对普攻范围内的最多<color=\"#4A9DF2\">{skm1}</color>名敌人造成<color=\"#4A9DF2\">{skm2}%</color>的<color=\"#4A9DF2\">范围伤害</color>并附加<color=\"#fd4540\">[323800,param3]</color>，然后在<color=\"#4A9DF2\">{skm3}</color>秒内提升自身造成的伤害<color=\"#4A9DF2\">{skm4}%</color>。立即不消耗怒气施放一次额外的未蓄力的<color=\"#4A9DF2\">黑翼围杀</color>（这种方式施放时不判定为终结技）。上阵时立即处于可用状态。",
+   "sig": [
+    "[24391,1]",
+    "[323800,param3]"
+   ]
+  },
+  {
+   "idx": 43685,
+   "en": "Hunter's Instinct",
+   "cn": "追猎本能",
+   "sig": []
+  },
+  {
+   "idx": 43686,
+   "en": "When an enemy on the field is inflicted with <color=\"#fd4540\">[323800]</color> or has its duration refreshed, the hero restores <color=\"#4A9DF2\">{skm1}%</color> Rage. Trigger Interval: <color=\"#4A9DF2\">{skm2}</color> sec.",
+   "cn": "场上有敌人被附加或刷新<color=\"#fd4540\">[323800]</color>时，英雄自身回复<color=\"#4A9DF2\">{skm1}%</color>怒气。每<color=\"#4A9DF2\">{skm2}</color>秒最多触发一次。",
+   "sig": [
+    "[323800]"
+   ]
+  },
+  {
+   "idx": 43687,
+   "en": "Uses <color=\"#28d37c\">[24391,1]</color> for Basic ATKs if there are nearby enemies. Otherwise, uses <color=\"#28d37c\">[24392,1]</color> for Basic ATKs. After launching a <color=\"#4A9DF2\">Sync</color>, increases the hero's Sync DMG by <color=\"#4A9DF2\">{skm1}%</color> for <color=\"#4A9DF2\">{skm2}</color> sec, stacking up to <color=\"#4A9DF2\">{skm3}</color> times.",
+   "cn": "附近存在敌人时使用<color=\"#28d37c\">[24391,1]</color>进行普攻，否则使用<color=\"#28d37c\">[24392,1]</color>。<color=\"#4A9DF2\">追击</color>后提升自身的追击伤害<color=\"#4A9DF2\">{skm1}%</color>，持续<color=\"#4A9DF2\">{skm2}</color>秒，这个效果最多叠加<color=\"#4A9DF2\">{skm3}</color>层。",
+   "sig": [
+    "[24391,1]",
+    "[24392,1]"
+   ]
+  },
+  {
+   "idx": 43688,
+   "en": "Raises the stack cap of Talent's Sync DMG Increase by <color=\"#4A9DF2\">1</color>. The hero deals an extra <color=\"#4A9DF2\">{skm1}%</color> DMG to debuffed enemies.",
+   "cn": "天赋的追击增伤效果最大层数<color=\"#4A9DF2\">+1</color>。自己对携带减益状态的敌人造成额外<color=\"#4A9DF2\">{skm1}%</color>伤害。",
+   "sig": []
+  },
+  {
+   "idx": 43689,
+   "en": "After <color=\"#4A9DF2\">Cold Calculation</color> hits a target, it can bounce to another nearby enemy, dealing <color=\"#4A9DF2\">{skm1}%</color> of the original DMG.",
+   "cn": "<color=\"#4A9DF2\">黑翼围杀</color>命中目标后可弹射到目标附近的另一名敌人，造成原始<color=\"#4A9DF2\">{skm1}%</color>的伤害。",
+   "sig": []
+  },
+  {
+   "idx": 43690,
+   "en": "Within <color=\"#4A9DF2\">{skm1}</color> sec after casting <color=\"#4A9DF2\">Cold Calculation</color> or within <color=\"#4A9DF2\">{skm2}</color> sec after casting <color=\"#4A9DF2\">Cold Calculation</color> when <color=\"#28d37c\">[322170]</color> maxes out, his attacks with any weapon possess all effects of both <color=\"#28d37c\">[24391,1]</color> and <color=\"#28d37c\">[24392,1]</color>.",
+   "cn": "<color=\"#4A9DF2\">黑翼围杀</color>施放后<color=\"#4A9DF2\">{skm1}</color>秒内或<color=\"#28d37c\">[322170]</color>施放后<color=\"#4A9DF2\">{skm2}</color>秒内，使用任意武器攻击时同时拥有<color=\"#28d37c\">[24391,1]</color>和<color=\"#28d37c\">[24392,1]</color>的所有特性。",
+   "sig": [
+    "[24391,1]",
+    "[24392,1]",
+    "[322170]"
+   ]
+  },
+  {
+   "idx": 43691,
+   "en": "Deals <color=\"#4A9DF2\">{skm2}%</color> P. DMG to <color=\"#4A9DF2\">{skm1}</color> enemy target(s) in range.",
+   "cn": "对范围内<color=\"#4A9DF2\">{skm1}</color>名敌人造成<color=\"#4A9DF2\">{skm2}%</color>物理伤害。",
+   "sig": []
+  },
+  {
+   "idx": 43692,
+   "en": "Hack and Slash",
+   "cn": "怒骨连斩",
+   "sig": []
+  },
+  {
+   "idx": 43693,
+   "en": "Performs <color=\"#4A9DF2\">{skm2}</color> consecutive slashes against <color=\"#4A9DF2\">{skm1}</color> random enemy target(s) in range, dealing <color=\"#4A9DF2\">{skm3}%</color> DMG with each slash.",
+   "cn": "对范围内随机<color=\"#4A9DF2\">{skm1}</color>名敌人连续进行<color=\"#4A9DF2\">{skm2}</color>次斩击，每次攻击造成<color=\"#4A9DF2\">{skm3}%</color>的伤害。",
+   "sig": []
+  },
+  {
+   "idx": 43694,
+   "en": "Skill Cost -{sk2}%",
+   "cn": "技能消耗-{sk2}",
+   "sig": []
+  },
+  {
+   "idx": 43695,
+   "en": "Bonk",
+   "cn": "当头一击",
+   "sig": []
+  },
+  {
+   "idx": 43696,
+   "en": "When dealing DMG with a Basic ATK, has a(n) <color=\"#4A9DF2\">{skm1}%</color> chance to inflict <color=\"#fd4540\">[200046,param1]</color> on the enemy.",
+   "cn": "普通攻击造成伤害时，有<color=\"#4A9DF2\">{skm1}%</color>概率对敌人附加<color=\"#fd4540\">[200046,param1]</color>。",
+   "sig": [
+    "[200046,param1]"
+   ]
+  },
+  {
+   "idx": 43697,
+   "en": "1（测试文本）",
+   "cn": "1（测试文本）",
+   "sig": []
+  },
+  {
+   "idx": 43698,
+   "en": "When dealing DMG with a Basic ATK, has a(n) <color=\"#4A9DF2\">{skm1}%</color> chance to inflict <color=\"#fd4540\">[200046,param1]</color> and <color=\"#fd4540\">[200022,param2]</color> on the target.",
+   "cn": "普通攻击造成伤害时，有<color=\"#4A9DF2\">{skm1}%</color>概率对敌人附加<color=\"#fd4540\">[200046,param1]</color>及<color=\"#fd4540\">[200022,param2]</color>。",
+   "sig": [
+    "[200022,param2]",
+    "[200046,param1]"
+   ]
+  },
+  {
+   "idx": 43699,
+   "en": "Upon taking fatal DMG, the hero gains <color=\"#28d37c\">[320250,param1]</color>. This effect can be triggered up to <color=\"#4A9DF2\">{skm1}</color> time(s) per deployment.",
+   "cn": "受到足以使自身被击败的伤害时，使自身获得<color=\"#28d37c\">[320250,param1]</color>。每次上阵最多触发<color=\"#4A9DF2\">{skm1}</color>次。",
+   "sig": [
+    "[320250,param1]"
+   ]
+  },
+  {
+   "idx": 43700,
+   "en": "天赋3（测试文本）",
+   "cn": "天赋3（测试文本）",
+   "sig": []
+  },
+  {
+   "idx": 43701,
+   "en": "Performs <color=\"#4A9DF2\">{skm2}</color> consecutive slashes against <color=\"#4A9DF2\">{skm1}</color> random enemy target(s) in range. Each slash deals <color=\"#4A9DF2\">{skm3}%</color> DMG and inflicts <color=\"#fd4540\">[200022,param3]</color>, and also deals <color=\"#4A9DF2\">{skm4}%</color> Splash DMG to up to <color=\"#4A9DF2\">5</color> enemies around the target.",
+   "cn": "对范围内随机<color=\"#4A9DF2\">{skm1}</color>名敌人连续进行<color=\"#4A9DF2\">{skm2}</color>次斩击，每次攻击造成<color=\"#4A9DF2\">{skm3}%</color>的伤害并附加<color=\"#fd4540\">[200022,param3]</color>，并对其周围最多<color=\"#4A9DF2\">5</color>名敌人造成<color=\"#4A9DF2\">{skm4}%</color>的溅射伤害。",
+   "sig": [
+    "[200022,param3]"
+   ]
+  },
+  {
+   "idx": 43702,
+   "en": "Big Bonk",
+   "cn": "当头一盾",
+   "sig": []
+  },
+  {
+   "idx": 43703,
+   "en": "When dealing DMG with a Basic ATK, there is a(n) <color=\"#4A9DF2\">{skm1}%</color> chance for the next Basic ATK to deal <color=\"#4A9DF2\">{skm2}%</color> DMG <color=\"#4A9DF2\">1</color> time and inflict <color=\"#fd4540\">[200046,param5]</color> and <color=\"#fd4540\">[200022,param6]</color> on the enemy.",
+   "cn": "普通攻击造成伤害时，有<color=\"#4A9DF2\">{skm1}%</color>概率使下一次普通攻击造成<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">{skm2}%</color>的伤害，并对敌人附加<color=\"#fd4540\">[200110,param5]</color>及<color=\"#fd4540\">[200022,param6]</color>。",
+   "sig": [
+    "[200022,param6]",
+    "[200046,param5]"
+   ]
+  },
+  {
+   "idx": 43704,
+   "en": "Will of the Forgotten",
+   "cn": "骨鼓擂阵",
+   "sig": []
+  },
+  {
+   "idx": 43705,
+   "en": "While on the field, grants <color=\"#28d37c\">[100087]</color> to all <color=\"#4A9DF2\">allied Fighters</color> adjacent to him.",
+   "cn": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100087]</color>。",
+   "sig": [
+    "[100087]"
+   ]
+  },
+  {
+   "idx": 43706,
+   "en": "While on the field, grants <color=\"#28d37c\">[100088]</color> to all <color=\"#4A9DF2\">allied Fighters</color> adjacent to him.",
+   "cn": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100088]</color>。",
+   "sig": [
+    "[100088]"
+   ]
+  },
+  {
+   "idx": 43707,
+   "en": "While on the field, grants <color=\"#28d37c\">[100089]</color> to all <color=\"#4A9DF2\">allied Fighters</color> adjacent to him.",
+   "cn": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100089]</color>。",
+   "sig": [
+    "[100089]"
+   ]
+  },
+  {
+   "idx": 43708,
+   "en": "While on the field, grants <color=\"#28d37c\">[100090]</color> to all <color=\"#4A9DF2\">allied Fighters</color> adjacent to him.",
+   "cn": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100090]</color>。",
+   "sig": [
+    "[100090]"
+   ]
+  },
+  {
+   "idx": 43709,
+   "en": "While on the field, grants <color=\"#28d37c\">[100091]</color> to all <color=\"#4A9DF2\">allied Fighters</color> adjacent to him.",
+   "cn": "在场时，使周围<color=\"#4A9DF2\">1</color>圈范围内所有<color=\"#4A9DF2\">友方战士英雄</color>获得<color=\"#28d37c\">[100091]</color>。",
+   "sig": [
+    "[100091]"
+   ]
+  },
+  {
+   "idx": 43710,
+   "en": "Upon taking fatal DMG, the hero gains <color=\"#28d37c\">[320250,param1]</color>. This effect can be triggered up to <color=\"#4A9DF2\">{skm1}</color> time(s) per deployment. Each time the hero deals or takes DMG, gains <color=\"#4A9DF2\">{skm2}%</color> DMG Increase, up to <color=\"#4A9DF2\">{skm3}%</color>. Trigger Interval: <color=\"#4A9DF2\">1</color> sec.",
+   "cn": "受到足以使自身被击败的伤害时，使自身获得<color=\"#28d37c\">[320250,param1]</color>。每次上阵最多触发<color=\"#4A9DF2\">{skm1}</color>次。每次造成伤害、受到伤害时，叠加<color=\"#4A9DF2\">{skm2}%</color>伤害增加，上限<color=\"#4A9DF2\">{skm3}%</color>。每秒最多触发<color=\"#4A9DF2\">1</color>次。",
+   "sig": [
+    "[320250,param1]"
+   ]
+  },
+  {
+   "idx": 43711,
+   "en": "After casting the Ultimate, grants <color=\"#28d37c\">[100118,param1]</color> and <color=\"#28d37c\">[100121,param1]</color> to the hero and allied heroes within 2 tiles.",
+   "cn": "终结技释放后，使自身及周围2格范围内的友方英雄获得<color=\"#28d37c\">[100118,param1]</color>和<color=\"#28d37c\">[100121,param1]</color>。",
+   "sig": [
+    "[100118,param1]",
+    "[100121,param1]"
+   ]
+  },
+  {
+   "idx": 43712,
+   "en": "Expands <color=\"#4A9DF2\">Will of the Forgotten</color>'s range to within <color=\"#4A9DF2\">2</color> tiles.",
+   "cn": "<color=\"#4A9DF2\">骨鼓擂阵</color>影响范围提升至周围<color=\"#4A9DF2\">2</color>格。",
+   "sig": []
+  },
+  {
+   "idx": 43713,
+   "en": "When triggering <color=\"#4A9DF2\">Big Bonk</color>, the hero additionally restores <color=\"#4A9DF2\">5%</color> Rage.",
+   "cn": "<color=\"#4A9DF2\">当头一盾</color>触发时，额外回复自身<color=\"#4A9DF2\">5%</color>怒气。",
+   "sig": []
+  },
+  {
+   "idx": 43714,
+   "en": "Increases faction team members' basic attributes by <color=\"#4A9DF2\">{skm1}%</color>.\nEach time a faction team member triggers a <color=\"#4A9DF2\">Sync</color>, increases all faction team members' <color=\"#4A9DF2\">Sync DMG</color> by <color=\"#4A9DF2\">{skm4}%</color> for <color=\"#4A9DF2\">{skm5}</color> sec, stacking up to <color=\"#4A9DF2\">{skm6}</color> times.\nDuring the Lord's Ultimate, when a faction team member uses a <color=\"#4A9DF2\">Sync</color>, reduces that Sync's Cooldown by <color=\"#4A9DF2\">{skm7}%</color>, or restores <color=\"#4A9DF2\">{skm2}%</color> Rage to them instead if the Sync they used is their Ultimate. Trigger Interval for each Sync or Ultimate: <color=\"#4A9DF2\">{skm3}</color> sec.",
+   "cn": "阵营小队成员基础属性提升<color=\"#4A9DF2\">{skm1}%</color>。\n阵营小队成员每次触发<color=\"#4A9DF2\">追击技能</color>时，提升所有小队成员<color=\"#4A9DF2\">{skm4}%</color>的<color=\"#4A9DF2\">追击伤害</color>，持续<color=\"#4A9DF2\">{skm5}</color>秒，最多叠加<color=\"#4A9DF2\">{skm6}</color>次。\n领主终结技持续期间，阵营小队成员释放<color=\"#4A9DF2\">追击技能</color>会减少对应技能<color=\"#4A9DF2\">{skm7}%</color>的冷却时间，如果是终结技则会回复<color=\"#4A9DF2\">{skm2}%</color>怒气。每个技能每<color=\"#4A9DF2\">{skm3}</color>秒最多触发<color=\"#4A9DF2\">1</color>次。",
+   "sig": []
+  }
+ ],
+ "2380": [
+  {
+   "idx": 43715,
+   "en": "Amelia Ainsworth",
+   "cn": "阿玫莉亚",
+   "sig": []
+  },
+  {
+   "idx": 43716,
+   "en": "The Sterling Hand",
+   "cn": "寒银绝手",
+   "sig": []
+  },
+  {
+   "idx": 43717,
+   "en": "The world is your oyster—provided you bring the knife.",
+   "cn": "“世界尽可为你所用——只要你手握利刃。”",
+   "sig": []
+  },
+  {
+   "idx": 43718,
+   "en": "The world pays in death and taxes. I collect both.",
+   "cn": "世人皆难逃死亡与赋税，而我，照单全收。",
+   "sig": []
+  },
+  {
+   "idx": 43719,
+   "en": "The Gallows Wing",
+   "cn": "追命苍翼",
+   "sig": []
+  },
+  {
+   "idx": 43720,
+   "en": "\"Job's a job, whether the mark's wearing a crown or a collar.\"",
+   "cn": "“拿人钱财，替人消灾。”",
+   "sig": []
+  },
+  {
+   "idx": 43721,
+   "en": "Rules run the world. We run the shadows.",
+   "cn": "规则写在明面上，结局握在我们手里。",
+   "sig": []
+  },
+  {
+   "idx": 43774,
+   "en": "Hero: Amelia Ainsworth",
+   "cn": "英雄：阿玫莉亚",
+   "sig": []
+  },
+  {
+   "idx": 43779,
+   "en": "Amelia Ainsworth Soulstone",
+   "cn": "阿玫莉亚魂石",
+   "sig": []
+  },
+  {
+   "idx": 43780,
+   "en": "With the power of Amelia Ainsworth infused within, the Soulstone can be used to aid in the hero's awakening.",
+   "cn": "蕴含英魂之力的石头，可以帮助阿玫莉亚进行觉醒。",
+   "sig": []
+  }
+ ],
+ "2377": [
+  {
+   "idx": 43736,
+   "en": "Rorkesh",
+   "cn": "洛克什",
+   "sig": []
+  },
+  {
+   "idx": 43737,
+   "en": "The Alley Drake",
+   "cn": "暗巷狡龙",
+   "sig": []
+  },
+  {
+   "idx": 43738,
+   "en": "\"What's the difference between man and beast? About three pints, by my reckoning.\"",
+   "cn": "“人跟野兽有啥区别？要我说，三杯黄汤下肚，都一个样。”",
+   "sig": []
+  },
+  {
+   "idx": 43739,
+   "en": "We'll do the thing, but it might not be pretty.",
+   "cn": "活儿咱包了，不过，场面估计不会太好看。",
+   "sig": []
+  },
+  {
+   "idx": 43740,
+   "en": "Good news: I am now harder to ignore.",
+   "cn": "喜讯！从今往后，谁也别想小瞧我了！",
+   "sig": []
+  },
+  {
+   "idx": 43741,
+   "en": "Built for agility, not tall shelves.",
+   "cn": "个子小，才够灵巧——这，就叫身高优势。",
+   "sig": []
+  },
+  {
+   "idx": 43742,
+   "en": "I believe I've become a problem. Not sure whose.",
+   "cn": "猜猜我成了谁的大麻烦？",
+   "sig": []
+  },
+  {
+   "idx": 43743,
+   "en": "He who strikes from below casts the longest shadow...",
+   "cn": "人不可貌相，海水不可斗量……",
+   "sig": []
+  },
+  {
+   "idx": 43744,
+   "en": "Smallest in stature, stoutest of heart!",
+   "cn": "小个头也有大心脏！",
+   "sig": []
+  },
+  {
+   "idx": 43745,
+   "en": "Dying was my first metamorphosis.",
+   "cn": "生前，我招募败军。",
+   "sig": []
+  },
+  {
+   "idx": 43746,
+   "en": "The world buried a warrior, and birthed a reaver.",
+   "cn": "死后，我征召英魂。",
+   "sig": []
+  },
+  {
+   "idx": 43747,
+   "en": "That which I was has become the weapon we need.",
+   "cn": "无路可退者，当拥抱阴影。",
+   "sig": []
+  },
+  {
+   "idx": 43748,
+   "en": "Let their heroes rise. I shall be there when they fall.",
+   "cn": "所谓忠诚，不过是恐惧被驯服后的名字。",
+   "sig": []
+  },
+  {
+   "idx": 43749,
+   "en": "Death is not my master. It is my dominion!",
+   "cn": "死在我矛下，将是另一种效忠。",
+   "sig": []
+  },
+  {
+   "idx": 43750,
+   "en": "Shadowflame Lance",
+   "cn": "龙炎枪",
+   "sig": []
+  },
+  {
+   "idx": 43751,
+   "en": "Deals {30,num}% AoE P. DMG 1 time to the target and their adjacent enemies, hitting up to 5 enemies, and inflicts {31,num}% Slow for 5 sec.",
+   "cn": "对目标及周围1圈范围内最多5名敌人造成1次{30,num}%的范围物理伤害，并施加{31,num}%减速，持续5秒。",
+   "sig": []
+  },
+  {
+   "idx": 43752,
+   "en": "强化火矛（测试文本）",
+   "cn": "强化火矛（测试文本）",
+   "sig": []
+  },
+  {
+   "idx": 43753,
+   "en": "对攻击范围内最多{29,num}名敌人造成1次{30,num}%的范围物理伤害，并施加{31,num}%减速及{32,num}%防御降低，持续5秒。（测试文本）",
+   "cn": "对攻击范围内最多{29,num}名敌人造成1次{30,num}%的范围物理伤害，并施加{31,num}%减速及{32,num}%防御降低，持续5秒。（测试文本）",
+   "sig": []
+  }
+ ],
+ "2422": [
+  {
+   "idx": 43775,
+   "en": "Galloway",
+   "cn": "加洛威",
+   "sig": []
+  },
+  {
+   "idx": 43776,
+   "en": "Hero: Galloway",
+   "cn": "英雄：加洛威",
+   "sig": []
+  },
+  {
+   "idx": 43777,
+   "en": "Veyrathia Soulstone",
+   "cn": "薇拉希娅魂石",
+   "sig": []
+  },
+  {
+   "idx": 43778,
+   "en": "With the power of Veyrathia infused within, the Soulstone can be used to aid in the hero's awakening.",
+   "cn": "蕴含英魂之力的石头，可以帮助薇拉希娅进行觉醒。",
+   "sig": []
+  },
+  {
+   "idx": 43779,
+   "en": "Amelia Ainsworth Soulstone",
+   "cn": "阿玫莉亚魂石",
+   "sig": []
+  },
+  {
+   "idx": 43780,
+   "en": "With the power of Amelia Ainsworth infused within, the Soulstone can be used to aid in the hero's awakening.",
+   "cn": "蕴含英魂之力的石头，可以帮助阿玫莉亚进行觉醒。",
+   "sig": []
+  },
+  {
+   "idx": 43781,
+   "en": "Galloway Soulstone",
+   "cn": "加洛威魂石",
+   "sig": []
+  },
+  {
+   "idx": 43782,
+   "en": "With the power of Galloway infused within, the Soulstone can be used to aid in the hero's awakening.",
+   "cn": "蕴含英魂之力的石头，可以帮助加洛威进行觉醒。",
+   "sig": []
+  },
+  {
+   "idx": 43783,
+   "en": "Deals <color=\"#4A9DF2\">{skm1}%</color> DMG to <color=\"#4A9DF2\">1</color> enemy in range.",
+   "cn": "对范围内<color=\"#4A9DF2\">1</color>名敌人造成<color=\"#4A9DF2\">{skm1}%</color>的伤害。",
+   "sig": []
+  },
+  {
+   "idx": 43784,
+   "en": "Umbral State",
+   "cn": "龙焰觉醒",
+   "sig": []
+  },
+  {
+   "idx": 43785,
+   "en": "Enters an enhanced state: Increases DMG by <color=\"#4A9DF2\">{skm1}%</color>, expands Basic ATK Range, and changes Basic ATK to deal <color=\"#4A9DF2\">{skm3}%</color> AoE DMG <color=\"#4A9DF2\">1</color> time to up to <color=\"#4A9DF2\">{skm4}</color> targets in range, inflicting <color=\"#fd4540\">[200034,param2]</color> and <color=\"#fd4540\">[200051,param2]</color>. The enhanced state lasts for <color=\"#4A9DF2\">{skm2}</color> sec.",
+   "cn": "进入强化状态：伤害提升<color=\"#4A9DF2\">{skm1}%</color>，普通攻击范围扩大且改为对攻击范围内最多<color=\"#4A9DF2\">{skm4}</color>个目标造成<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">{skm3}%</color>的范围伤害，并附加<color=\"#fd4540\">[200034,param2]</color>及<color=\"#fd4540\">[200051,param2]</color>。强化状态持续<color=\"#4A9DF2\">{skm2}</color>秒。",
+   "sig": [
+    "[200034,param2]",
+    "[200051,param2]"
+   ]
+  },
+  {
+   "idx": 43786,
+   "en": "Void Spark",
+   "cn": "灾炎余烬",
+   "sig": []
+  },
+  {
+   "idx": 43787,
+   "en": "During the Ultimate, each Basic ATK deals <color=\"#4A9DF2\">{skm2}%</color> DMG <color=\"#4A9DF2\">{skm1}</color> times to random enemies in range.",
+   "cn": "终结技期间，每次普通攻击会对攻击范围内随机敌人造成<color=\"#4A9DF2\">{skm1}</color>次<color=\"#4A9DF2\">{skm2}%</color>的伤害。",
+   "sig": []
+  },
+  {
+   "idx": 43788,
+   "en": "Each Basic ATK has a(n) <color=\"#4A9DF2\">{skm1}%</color> chance to throw 1 <color=\"#28d37c\">[323581]</color> at the target.",
+   "cn": "普通攻击时，有<color=\"#4A9DF2\">{skm1}%</color>概率对目标敌人投掷一根<color=\"#28d37c\">[323581]</color>。",
+   "sig": [
+    "[323581]"
+   ]
+  },
+  {
+   "idx": 43789,
+   "en": "Each Basic ATK has a(n) <color=\"#4A9DF2\">{skm1}%</color> chance to throw 1 <color=\"#28d37c\">[323581]</color> at the target. When there is only <color=\"#4A9DF2\">1</color> enemy in range, increases the DMG Multiplier of Basic ATK, <color=\"#28d37c\">[323581]</color>, and Ultimate ATK by <color=\"#4A9DF2\">{skm2}%</color>.",
+   "cn": "普通攻击时，有<color=\"#4A9DF2\">{skm1}%</color>概率对目标敌人投掷一根<color=\"#28d37c\">[323581]</color>。当攻击范围内只有<color=\"#4A9DF2\">1</color>名敌人时，普通攻击、<color=\"#28d37c\">[323581]</color>及终结技攻击造成的的伤害倍率提升<color=\"#4A9DF2\">{skm2}%</color>。",
+   "sig": [
+    "[323581]",
+    "[323581]"
+   ]
+  },
+  {
+   "idx": 43790,
+   "en": "When there is only <color=\"#4A9DF2\">1</color> enemy in range, increases the DMG Multiplier of Basic ATK, <color=\"#28d37c\">[323581]</color>, and Ultimate ATK by <color=\"#4A9DF2\">{skm1}%</color>.",
+   "cn": "当攻击范围内只有<color=\"#4A9DF2\">1</color>名敌人时，普通攻击、<color=\"#28d37c\">[323581]</color>及终结技攻击的伤害倍率提升<color=\"#4A9DF2\">{skm1}%</color>。",
+   "sig": [
+    "[323581]"
+   ]
+  },
+  {
+   "idx": 43791,
+   "en": "Increases faction team members' basic attributes by <color=\"#4A9DF2\">{skm7}%</color>.\nFor each faction team member deployed, increases the ATK Spd. of all faction team members on the field by <color=\"#4A9DF2\">{skm3}%</color>, <color=\"#4A9DF2\">{skm4}%</color>, <color=\"#4A9DF2\">{skm5}%</color>, or <color=\"#4A9DF2\">{skm6}%</color> respectively, up to an increase of <color=\"#4A9DF2\">{skm6}%</color>. However, their healing received is reduced by <color=\"#4A9DF2\">{skm8}%</color>.",
+   "cn": "阵营小队成员基础属性提升<color=\"#4A9DF2\">{skm7}%</color>。\n每名阵营小队成员上阵时，依次增加所有场上阵营小队成员<color=\"#4A9DF2\">{skm3}%</color>、<color=\"#4A9DF2\">{skm4}%</color>、<color=\"#4A9DF2\">{skm5}%</color>、<color=\"#4A9DF2\">{skm6}%</color>的攻速（最高<color=\"#4A9DF2\">{skm6}%</color>），但阵营小队成员受到的治疗效果降低<color=\"#4A9DF2\">{skm8}%</color>。",
+   "sig": []
+  },
+  {
+   "idx": 43792,
+   "en": "When <color=\"#28d37c\">[323581]</color> or an Ultimate ATK kills a target, restores <color=\"#4A9DF2\">{skm1}%</color> Rage to the hero.",
+   "cn": "<color=\"#28d37c\">[323581]</color>及终结技攻击造成击杀时，回复自身<color=\"#4A9DF2\">{skm1}%</color>怒气。",
+   "sig": [
+    "[323581]"
+   ]
+  },
+  {
+   "idx": 43793,
+   "en": "Heroic Shot",
+   "cn": "鹰眼狙杀",
+   "sig": []
+  },
+  {
+   "idx": 43794,
+   "en": "When activated, inflicts <color=\"#fd4540\">[323800,param2]</color> on <color=\"#4A9DF2\">{skm1}</color> target(s) in range. For the duration, the hero ignores <color=\"#4A9DF2\">{skm2}%</color> DEF, and his Basic ATK instead deals <color=\"#4A9DF2\">{skm4}%</color> DMG to <color=\"#4A9DF2\">{skm3}</color> target(s) in range. His Talent's Sync fires <color=\"#4A9DF2\">{skm5}</color> extra arrow(s), each dealing <color=\"#4A9DF2\">{skm6}%</color> DMG <color=\"#4A9DF2\">1</color> time and inflicting <color=\"#fd4540\">[200022,param16]</color>.",
+   "cn": "开启后，对攻击范围内<color=\"#4A9DF2\">{skm1}</color>个目标附加<color=\"#fd4540\">[323800,param2]</color>，之后持续期间无视<color=\"#4A9DF2\">{skm2}%</color>防御，普攻改为对攻击范围<color=\"#4A9DF2\">{skm3}</color>个目标造成<color=\"#4A9DF2\">{skm4}%</color>的伤害。天赋追击会额外发射<color=\"#4A9DF2\">{skm5}</color>枚箭，每箭造成<color=\"#4A9DF2\">1</color>次<color=\"#4A9DF2\">{skm6}%</color>的伤害并附加<color=\"#fd4540\">[200022,param16]</color>。",
+   "sig": [
+    "[200022,param16]",
+    "[323800,param2]"
+   ]
+  },
+  {
+   "idx": 43795,
+   "en": "Small Victories",
+   "cn": "致命破绽",
+   "sig": []
+  },
+  {
+   "idx": 43796,
+   "en": "For every <color=\"#4A9DF2\">{skm1}</color> debuff(s) on the target, increases DMG dealt to them by <color=\"#4A9DF2\">{skm2}%</color>, stacking up to <color=\"#4A9DF2\">{skm3}</color> times.",
+   "cn": "目标身上每有<color=\"#4A9DF2\">{skm1}</color>个减益效果，对其造成伤害增加<color=\"#4A9DF2\">{skm2}%</color>，最多叠加<color=\"#4A9DF2\">{skm3}</color>次。",
+   "sig": []
+  },
+  {
+   "idx": 43797,
+   "en": "Launches 1 Sync regardless of distance at up to <color=\"#4A9DF2\">{skm1}</color> target(s) on the field with <color=\"#fd4540\">[323800]</color>, dealing <color=\"#4A9DF2\">{skm2}%</color> DMG. Cooldown: <color=\"#4A9DF2\">{skm3}</color> sec. When another ally on the field triggers a Sync, reduces the Cooldown of his Sync by <color=\"#4A9DF2\">{skm4}</color> sec.",
+   "cn": "对场上被附加<color=\"#fd4540\">[323800]</color>的最多<color=\"#4A9DF2\">{skm1}</color>个目标进行1次无视距离的追击造成<color=\"#4A9DF2\">{skm2}%</color>的伤害，<color=\"#4A9DF2\">{skm3}</color>秒冷却。场上其他友方触发追击，则减少<color=\"#4A9DF2\">{skm4}</color>秒自身追击的冷却时间。",
+   "sig": [
+    "[323800]"
+   ]
+  },
+  {
+   "idx": 43798,
+   "en": "Launches 1 Sync regardless of distance at up to <color=\"#4A9DF2\">{skm1}</color> target(s) on the field with <color=\"#fd4540\">[323800]</color>, dealing <color=\"#4A9DF2\">{skm2}%</color> DMG and inflicting <color=\"#fd4540\">[200047,param15]</color>. Cooldown: <color=\"#4A9DF2\">{skm3}</color> sec. When another ally on the field triggers a Sync, reduces the Cooldown of his Sync by <color=\"#4A9DF2\">{skm4}</color> sec.",
+   "cn": "对场上被附加<color=\"#fd4540\">[323800]</color>的最多<color=\"#4A9DF2\">{skm1}</color>个目标进行1次无视距离的追击造成<color=\"#4A9DF2\">{skm2}%</color>的伤害并附加<color=\"#fd4540\">[200047,param15]</color>，<color=\"#4A9DF2\">{skm3}</color>秒冷却。场上其他友方触发追击，则减少<color=\"#4A9DF2\">{skm4}</color>秒自身追击的冷却时间。",
+   "sig": [
+    "[200047,param15]",
+    "[323800]"
+   ]
+  },
+  {
+   "idx": 43799,
+   "en": "Targets hit by the arrow of his Sync take <color=\"#4A9DF2\">{skm1}%</color> more DMG from him for <color=\"#4A9DF2\">{skm2}</color> sec, stacking up to <color=\"#4A9DF2\">{skm3}</color> times.",
+   "cn": "追击箭命中的目标受到自身的伤害增加<color=\"#4A9DF2\">{skm1}%</color>，持续<color=\"#4A9DF2\">{skm2}</color>秒，最多叠加<color=\"#4A9DF2\">{skm3}</color>次",
+   "sig": []
+  },
+  {
+   "idx": 43800,
+   "en": "Every <color=\"#4A9DF2\">{skm1}</color> time(s) the hero triggers his Talent's Sync, his next Sync fires <color=\"#4A9DF2\">{skm2}</color> time(s) in succession.",
+   "cn": "天赋追击每触发<color=\"#4A9DF2\">{skm1}</color>次，下次追击改为连续发射<color=\"#4A9DF2\">{skm2}</color>次",
+   "sig": []
+  },
+  {
+   "idx": 43801,
+   "en": "During the Ultimate, the hero's Basic ATK can hit <color=\"#4A9DF2\">{skm1}</color> more target(s).",
+   "cn": "终结技持续期间的普攻目标数量增加<color=\"#4A9DF2\">{skm1}</color>",
+   "sig": []
+  }
+ ]
+}

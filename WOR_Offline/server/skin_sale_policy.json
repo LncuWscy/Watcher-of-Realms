@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "preview_all": false,
+  "early_source_ids": [2610111020],
+  "activation_source_id": 2610111020,
+  "instance_offset": 50000,
+  "reason": "User requested theme 14 be included immediately for testing on 2026-11-09. Original official payloads are unchanged."
+}

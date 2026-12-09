@@ -1,0 +1,190 @@
+{
+  "ActClientPassmLevelCfg": [
+    {
+      "name": "iExp",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "vNormalReward",
+      "tag": 1,
+      "tc": "vec:CmdIDNum"
+    },
+    {
+      "name": "vPlusReward",
+      "tag": 2,
+      "tc": "vec:CmdIDNum"
+    },
+    {
+      "name": "bBigReward",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "vSuperPlusReward",
+      "tag": 4,
+      "tc": "vec:CmdIDNum"
+    }
+  ],
+  "ActCommonCfgPass": [
+    {
+      "name": "mLevelCfg",
+      "tag": 0,
+      "tc": "map:8,ActClientPassmLevelCfg"
+    },
+    {
+      "name": "iOverLevelAddExp",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "vOverLevelReward",
+      "tag": 2,
+      "tc": "vec:CmdIDNum"
+    },
+    {
+      "name": "iDailyRandomQuestCount",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "vDailyRandomQuests",
+      "tag": 4,
+      "tc": "vec:8"
+    },
+    {
+      "name": "vDailyQuests",
+      "tag": 5,
+      "tc": "vec:8"
+    },
+    {
+      "name": "iSevenRandomQuestCount",
+      "tag": 6,
+      "tc": "8"
+    },
+    {
+      "name": "vSevenRandomQuests",
+      "tag": 7,
+      "tc": "vec:8"
+    },
+    {
+      "name": "vSevenDayQuests",
+      "tag": 8,
+      "tc": "vec:8"
+    },
+    {
+      "name": "vLevelCost",
+      "tag": 9,
+      "tc": "vec:CmdIDNum"
+    },
+    {
+      "name": "vProductIds",
+      "tag": 10,
+      "tc": "vec:8"
+    },
+    {
+      "name": "vChanllengeQuests",
+      "tag": 11,
+      "tc": "vec:8"
+    },
+    {
+      "name": "bIsComebackAct",
+      "tag": 12,
+      "tc": "8"
+    },
+    {
+      "name": "vDiscountProductIds",
+      "tag": 13,
+      "tc": "vec:8"
+    },
+    {
+      "name": "bIsEquipmentAct",
+      "tag": 14,
+      "tc": "8"
+    }
+  ],
+  "ActClientCfgPass": [
+    {
+      "name": "sRewardBackgroundPicCDN",
+      "tag": 0,
+      "tc": "13"
+    },
+    {
+      "name": "sNormalRewardIconCDN",
+      "tag": 1,
+      "tc": "13"
+    },
+    {
+      "name": "sPlusRewardIconCDN",
+      "tag": 2,
+      "tc": "13"
+    },
+    {
+      "name": "iBackground",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "sSkinName",
+      "tag": 4,
+      "tc": "13"
+    },
+    {
+      "name": "iBuyNoticeDayLimit",
+      "tag": 5,
+      "tc": "8"
+    }
+  ],
+  "CmdActPass_Status": [
+    {
+      "name": "iLevel",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iExp",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iPlusType",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "iRewardLevel",
+      "tag": 3,
+      "tc": "8"
+    },
+    {
+      "name": "iRewardPlusLevel",
+      "tag": 4,
+      "tc": "8"
+    },
+    {
+      "name": "vBoughtProducts",
+      "tag": 5,
+      "tc": "vec:8"
+    },
+    {
+      "name": "iComebackStartTime",
+      "tag": 6,
+      "tc": "8"
+    },
+    {
+      "name": "bHasFirstTimeDiscount",
+      "tag": 7,
+      "tc": "1"
+    },
+    {
+      "name": "bCurActUseFirstTimeDiscount",
+      "tag": 8,
+      "tc": "1"
+    },
+    {
+      "name": "iRewardSuperPlusLevel",
+      "tag": 9,
+      "tc": "8"
+    }
+  ]
+}

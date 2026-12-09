@@ -1,0 +1,1165 @@
+{
+ "10602": {
+  "name": "Cmd_Stage_GetList_SC",
+  "count": 6,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vStageList",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "iChallengeChapterFreshTime",
+    "tag": 1,
+    "type": "8"
+   },
+   {
+    "index": 3,
+    "name": "mChapterTotalScoreRewardRecord",
+    "tag": 2,
+    "type": "TB"
+   },
+   {
+    "index": 4,
+    "name": "mChapterTeamIds",
+    "tag": 3,
+    "type": "TB"
+   },
+   {
+    "index": 5,
+    "name": "mChapterTypeTotalScoreRewardRecord",
+    "tag": 4,
+    "type": "TB"
+   },
+   {
+    "index": 6,
+    "name": "uiMainStoryExtendUnlockTs",
+    "tag": 5,
+    "type": "8"
+   }
+  ]
+ },
+ "11002": {
+  "name": "Cmd_Chat_GetInit_SC",
+  "count": 6,
+  "fields": [
+   {
+    "index": 1,
+    "name": "mChatTime",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "vChatInfo",
+    "tag": 2,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "vChatGroup",
+    "tag": 3,
+    "type": "TB"
+   },
+   {
+    "index": 4,
+    "name": "bShowCrossChat",
+    "tag": 4,
+    "type": "1"
+   },
+   {
+    "index": 5,
+    "name": "vPersonalChat",
+    "tag": 5,
+    "type": "TB"
+   },
+   {
+    "index": 6,
+    "name": "vShieldRole",
+    "tag": 6,
+    "type": "TB"
+   }
+  ]
+ },
+ "11058": {
+  "name": "Cmd_Chat_GetLanguageInit_SC",
+  "count": 4,
+  "fields": [
+   {
+    "index": 1,
+    "name": "iLanguageId",
+    "tag": 0,
+    "type": "8"
+   },
+   {
+    "index": 2,
+    "name": "iLangGroupId",
+    "tag": 1,
+    "type": "10"
+   },
+   {
+    "index": 3,
+    "name": "iLangEnterTime",
+    "tag": 2,
+    "type": "8"
+   },
+   {
+    "index": 4,
+    "name": "vLangDescInfo",
+    "tag": 3,
+    "type": "TB"
+   }
+  ]
+ },
+ "10402": {
+  "name": "Cmd_Hero_GetList_SC",
+  "count": 12,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vHeroList",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "vHeroTeam",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "iHeroListLimit",
+    "tag": 2,
+    "type": "8"
+   },
+   {
+    "index": 4,
+    "name": "iPickOneInThreeFlag",
+    "tag": 3,
+    "type": "8"
+   },
+   {
+    "index": 5,
+    "name": "mBaseIdHero",
+    "tag": 4,
+    "type": "TB"
+   },
+   {
+    "index": 6,
+    "name": "mHeroLock",
+    "tag": 5,
+    "type": "TB"
+   },
+   {
+    "index": 7,
+    "name": "vOwnHeroBaseId",
+    "tag": 6,
+    "type": "TB"
+   },
+   {
+    "index": 8,
+    "name": "vHeroStoryGetReward",
+    "tag": 7,
+    "type": "TB"
+   },
+   {
+    "index": 9,
+    "name": "mHeroTeamName",
+    "tag": 8,
+    "type": "TB"
+   },
+   {
+    "index": 10,
+    "name": "vCampHeroPerfectReward",
+    "tag": 9,
+    "type": "TB"
+   },
+   {
+    "index": 11,
+    "name": "vSetShowHeroId",
+    "tag": 10,
+    "type": "TB"
+   },
+   {
+    "index": 12,
+    "name": "iHeroHistoryMaxNum",
+    "tag": 11,
+    "type": "8"
+   }
+  ]
+ },
+ "22302": {
+  "name": "Cmd_Skin_GetList_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "mAllSkinData",
+    "tag": 0,
+    "type": "TB"
+   }
+  ]
+ },
+ "50002": {
+  "name": "Cmd_Act_GetList_SC",
+  "count": 7,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vActivity",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "iPushVersion",
+    "tag": 1,
+    "type": "8"
+   },
+   {
+    "index": 3,
+    "name": "sNewChecksum",
+    "tag": 2,
+    "type": "13"
+   },
+   {
+    "index": 4,
+    "name": "bOnlyStatusData",
+    "tag": 3,
+    "type": "1"
+   },
+   {
+    "index": 5,
+    "name": "vStatusData",
+    "tag": 4,
+    "type": "TB"
+   },
+   {
+    "index": 6,
+    "name": "mNewChecksum",
+    "tag": 5,
+    "type": "TB"
+   },
+   {
+    "index": 7,
+    "name": "uiLanguageId",
+    "tag": 6,
+    "type": "8"
+   }
+  ]
+ },
+ "10502": {
+  "name": "Cmd_Quest_GetList_SC",
+  "count": 8,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vQuest",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "vFortuneGroupList",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "iUnionCooperateQuestRewardFlag",
+    "tag": 2,
+    "type": "8"
+   },
+   {
+    "index": 4,
+    "name": "vAchievementList",
+    "tag": 3,
+    "type": "TB"
+   },
+   {
+    "index": 5,
+    "name": "mHeroBranchRewardRecord",
+    "tag": 4,
+    "type": "TB"
+   },
+   {
+    "index": 6,
+    "name": "iCurFortuneRewardedIndex",
+    "tag": 5,
+    "type": "8"
+   },
+   {
+    "index": 7,
+    "name": "vAdvanceDestinyRewardedIds",
+    "tag": 6,
+    "type": "TB"
+   },
+   {
+    "index": 8,
+    "name": "vPeriodQuestInfo",
+    "tag": 7,
+    "type": "TB"
+   }
+  ]
+ },
+ "10302": {
+  "name": "Cmd_Item_GetList_SC",
+  "count": 3,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vItemList",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "iBagLimit",
+    "tag": 1,
+    "type": "8"
+   },
+   {
+    "index": 3,
+    "name": "vTimeItemList",
+    "tag": 2,
+    "type": "TB"
+   }
+  ]
+ },
+ "21322": {
+  "name": "Cmd_Equip_GetList_SC",
+  "count": 8,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vEquipList",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "stReforgeEquip",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "vEquipScheme",
+    "tag": 2,
+    "type": "TB"
+   },
+   {
+    "index": 4,
+    "name": "stLastGemChangeViceAttr",
+    "tag": 3,
+    "type": "TB"
+   },
+   {
+    "index": 5,
+    "name": "stIntensifySetting",
+    "tag": 4,
+    "type": "TB"
+   },
+   {
+    "index": 6,
+    "name": "mEquipSchemeGroupName",
+    "tag": 5,
+    "type": "TB"
+   },
+   {
+    "index": 7,
+    "name": "stCommonTmpBuildEquip",
+    "tag": 6,
+    "type": "TB"
+   },
+   {
+    "index": 8,
+    "name": "uiTmpBuildEquipSource",
+    "tag": 7,
+    "type": "8"
+   }
+  ]
+ },
+ "21384": {
+  "name": "Cmd_Equip_ListThumb_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "mEquipThumbDatas",
+    "tag": 0,
+    "type": "TB"
+   }
+  ]
+ },
+ "21852": {
+  "name": "Cmd_Artifact_GetList_SC",
+  "count": 4,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vArtifacts",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "mBasicArtifacts",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "vLockedArtifactIds",
+    "tag": 2,
+    "type": "TB"
+   },
+   {
+    "index": 4,
+    "name": "uiCapacity",
+    "tag": 3,
+    "type": "8"
+   }
+  ]
+ },
+ "21352": {
+  "name": "Cmd_FriendInvite_GetInit_SC",
+  "count": 8,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vSlotInfo",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "iSuperRewardFlag",
+    "tag": 1,
+    "type": "8"
+   },
+   {
+    "index": 3,
+    "name": "vSelfReward",
+    "tag": 2,
+    "type": "TB"
+   },
+   {
+    "index": 4,
+    "name": "sSelfInviteCode",
+    "tag": 3,
+    "type": "13"
+   },
+   {
+    "index": 5,
+    "name": "sBindedInviteCode",
+    "tag": 4,
+    "type": "13"
+   },
+   {
+    "index": 6,
+    "name": "stInviter",
+    "tag": 5,
+    "type": "TB"
+   },
+   {
+    "index": 7,
+    "name": "vCumulativeReward",
+    "tag": 6,
+    "type": "TB"
+   },
+   {
+    "index": 8,
+    "name": "iTotalInviteNum",
+    "tag": 7,
+    "type": "8"
+   }
+  ]
+ },
+ "21502": {
+  "name": "Cmd_BlackMarket_Open_SC",
+  "count": 3,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vBlackMarketItemData",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "stRefreshData",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "vBlackMarketEquipData",
+    "tag": 2,
+    "type": "TB"
+   }
+  ]
+ },
+ "21512": {
+  "name": "Cmd_BlackMarket_ListPresetPlan_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vPresetPlanGoodIds",
+    "tag": 0,
+    "type": "TB"
+   }
+  ]
+ },
+ "21552": {
+  "name": "Cmd_Championship_BaseInfoInit_SC",
+  "count": 3,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vChampionshipUnit",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "vGlobalChampionshipRewardRecord",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "vGlobalChampionshipTeamRewardRecord",
+    "tag": 2,
+    "type": "TB"
+   }
+  ]
+ },
+ "30202": {
+  "name": "Cmd_Expedition_GetList_SC",
+  "count": 3,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vKeyList",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "uiChallengeTimes",
+    "tag": 1,
+    "type": "8"
+   },
+   {
+    "index": 3,
+    "name": "uiNextResetTime",
+    "tag": 2,
+    "type": "8"
+   }
+  ]
+ },
+ "10190": {
+  "name": "Cmd_Role_GetUserToken_SC",
+  "count": 3,
+  "fields": [
+   {
+    "index": 1,
+    "name": "iTokenType",
+    "tag": 0,
+    "type": "8"
+   },
+   {
+    "index": 2,
+    "name": "sModule",
+    "tag": 1,
+    "type": "13"
+   },
+   {
+    "index": 3,
+    "name": "sUserToken",
+    "tag": 2,
+    "type": "13"
+   }
+  ]
+ },
+ "21712": {
+  "name": "Cmd_BasicPvp_Init_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "uiRankTopPlayerNum",
+    "tag": 1,
+    "type": "8"
+   }
+  ]
+ },
+ "21722": {
+  "name": "Cmd_BasicPvp_RefreshStageId_SC",
+  "count": 0,
+  "fields": []
+ },
+ "30001": {
+  "name": "Cmd_RTA_GetInit_SC",
+  "count": 2,
+  "fields": [
+   {
+    "index": 1,
+    "name": "stBattleInfo",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "stSysInfo",
+    "tag": 1,
+    "type": "TB"
+   }
+  ]
+ },
+ "30102": {
+  "name": "Cmd_CTD_GetInit_SC",
+  "count": 2,
+  "fields": [
+   {
+    "index": 1,
+    "name": "stSysInfo",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "stBattleInfo",
+    "tag": 1,
+    "type": "TB"
+   }
+  ]
+ },
+ "31202": {
+  "name": "Cmd_RealtimeBattle_GetStatus_SC",
+  "count": 11,
+  "fields": [
+   {
+    "index": 1,
+    "name": "uiBattleType",
+    "tag": 0,
+    "type": "8"
+   },
+   {
+    "index": 2,
+    "name": "uiSubMode",
+    "tag": 1,
+    "type": "8"
+   },
+   {
+    "index": 3,
+    "name": "ulBattleId",
+    "tag": 2,
+    "type": "10"
+   },
+   {
+    "index": 4,
+    "name": "uiMatchStartTs",
+    "tag": 3,
+    "type": "8"
+   },
+   {
+    "index": 5,
+    "name": "uiBattleStartTs",
+    "tag": 4,
+    "type": "8"
+   },
+   {
+    "index": 6,
+    "name": "uiMatchTimeOut",
+    "tag": 5,
+    "type": "8"
+   },
+   {
+    "index": 7,
+    "name": "uiBattleSvrId",
+    "tag": 6,
+    "type": "8"
+   },
+   {
+    "index": 8,
+    "name": "sBattleSessionKey",
+    "tag": 7,
+    "type": "13"
+   },
+   {
+    "index": 9,
+    "name": "sIPPort",
+    "tag": 8,
+    "type": "13"
+   },
+   {
+    "index": 10,
+    "name": "vIPPort",
+    "tag": 9,
+    "type": "TB"
+   },
+   {
+    "index": 11,
+    "name": "stCoopBossPart",
+    "tag": 10,
+    "type": "TB"
+   }
+  ]
+ },
+ "21802": {
+  "name": "Cmd_TowerClimb_GetInit_SC",
+  "count": 12,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vTowerClimbPlace",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "vTowerClimbTalent",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "iLastRewardTime",
+    "tag": 2,
+    "type": "8"
+   },
+   {
+    "index": 4,
+    "name": "iMaxStageLevel",
+    "tag": 3,
+    "type": "8"
+   },
+   {
+    "index": 5,
+    "name": "iFinishTotalTime",
+    "tag": 4,
+    "type": "8"
+   },
+   {
+    "index": 6,
+    "name": "iCompleteTime",
+    "tag": 5,
+    "type": "8"
+   },
+   {
+    "index": 7,
+    "name": "iChallengeNum",
+    "tag": 6,
+    "type": "8"
+   },
+   {
+    "index": 8,
+    "name": "iLastRefreshTime",
+    "tag": 7,
+    "type": "8"
+   },
+   {
+    "index": 9,
+    "name": "iResetNum",
+    "tag": 8,
+    "type": "8"
+   },
+   {
+    "index": 10,
+    "name": "mTimeMaxStageLevel",
+    "tag": 9,
+    "type": "TB"
+   },
+   {
+    "index": 11,
+    "name": "iLastRewardStageLevel",
+    "tag": 10,
+    "type": "8"
+   },
+   {
+    "index": 12,
+    "name": "iTotalGetTowerClimbTalent",
+    "tag": 11,
+    "type": "8"
+   }
+  ]
+ },
+ "22602": {
+  "name": "Cmd_BossRush_GetInit_SC",
+  "count": 2,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vBossRushUnit",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "bOpenHardMode",
+    "tag": 1,
+    "type": "1"
+   }
+  ]
+ },
+ "31303": {
+  "name": "Cmd_GalleryOfWar_GetInit_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "stStatus",
+    "tag": 0,
+    "type": "TB"
+   }
+  ]
+ },
+ "30902": {
+  "name": "Cmd_DLC_GetInit_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "stDLC",
+    "tag": 0,
+    "type": "TB"
+   }
+  ]
+ },
+ "10802": {
+  "name": "Cmd_Mail_GetMail_SC",
+  "count": 6,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vMail",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "iPageNum",
+    "tag": 1,
+    "type": "8"
+   },
+   {
+    "index": 3,
+    "name": "iTotalNum",
+    "tag": 2,
+    "type": "8"
+   },
+   {
+    "index": 4,
+    "name": "mNewMailNum",
+    "tag": 3,
+    "type": "TB"
+   },
+   {
+    "index": 5,
+    "name": "iDisplayType",
+    "tag": 4,
+    "type": "8"
+   },
+   {
+    "index": 6,
+    "name": "iHasAttachMailNum",
+    "tag": 5,
+    "type": "8"
+   }
+  ]
+ },
+ "21402": {
+  "name": "Cmd_Union_GetInit_SC",
+  "count": 14,
+  "fields": [
+   {
+    "index": 1,
+    "name": "stUnionInfo",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "vMembers",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "stSelfUnionInfo",
+    "tag": 2,
+    "type": "TB"
+   },
+   {
+    "index": 4,
+    "name": "vApplyerList",
+    "tag": 3,
+    "type": "TB"
+   },
+   {
+    "index": 5,
+    "name": "vInviteList",
+    "tag": 4,
+    "type": "TB"
+   },
+   {
+    "index": 6,
+    "name": "vBeInviteList",
+    "tag": 5,
+    "type": "TB"
+   },
+   {
+    "index": 7,
+    "name": "mBossInfo",
+    "tag": 6,
+    "type": "TB"
+   },
+   {
+    "index": 8,
+    "name": "vItem",
+    "tag": 7,
+    "type": "TB"
+   },
+   {
+    "index": 9,
+    "name": "vRaiseField",
+    "tag": 8,
+    "type": "TB"
+   },
+   {
+    "index": 10,
+    "name": "mWeekBossInfo",
+    "tag": 9,
+    "type": "TB"
+   },
+   {
+    "index": 11,
+    "name": "iLastWeekActive",
+    "tag": 10,
+    "type": "8"
+   },
+   {
+    "index": 12,
+    "name": "iUnionWelfareFlag",
+    "tag": 11,
+    "type": "8"
+   },
+   {
+    "index": 13,
+    "name": "mBossFirstPass",
+    "tag": 12,
+    "type": "TB"
+   },
+   {
+    "index": 14,
+    "name": "mTwoHeadsBossData",
+    "tag": 13,
+    "type": "TB"
+   }
+  ]
+ },
+ "11302": {
+  "name": "Cmd_Friend_GetInit_SC",
+  "count": 9,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vFriend",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "vRecommandFriend",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "vFriendRequest",
+    "tag": 4,
+    "type": "TB"
+   },
+   {
+    "index": 4,
+    "name": "iDailyTakeHeartNum",
+    "tag": 6,
+    "type": "8"
+   },
+   {
+    "index": 5,
+    "name": "vFriendHeartSend",
+    "tag": 7,
+    "type": "TB"
+   },
+   {
+    "index": 6,
+    "name": "vFriendHeartRecieveUntake",
+    "tag": 9,
+    "type": "TB"
+   },
+   {
+    "index": 7,
+    "name": "vFriendHeartRecieveTake",
+    "tag": 10,
+    "type": "TB"
+   },
+   {
+    "index": 8,
+    "name": "vFriendBrief",
+    "tag": 11,
+    "type": "TB"
+   },
+   {
+    "index": 9,
+    "name": "vFriendRequestBrief",
+    "tag": 12,
+    "type": "TB"
+   }
+  ]
+ },
+ "11412": {
+  "name": "Cmd_FriendHire_HireDataInit_SC",
+  "count": 4,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vShareHeros",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "iHireFreshTime",
+    "tag": 1,
+    "type": "8"
+   },
+   {
+    "index": 3,
+    "name": "iAssistedRewardTimes",
+    "tag": 2,
+    "type": "8"
+   },
+   {
+    "index": 4,
+    "name": "iDrawAssistedRewardTimes",
+    "tag": 3,
+    "type": "8"
+   }
+  ]
+ },
+ "10140": {
+  "name": "Cmd_Role_GetNotice_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vNoticeData",
+    "tag": 0,
+    "type": "TB"
+   }
+  ]
+ },
+ "11056": {
+  "name": "Cmd_Chat_GetShieldList_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vShieldRole",
+    "tag": 0,
+    "type": "TB"
+   }
+  ]
+ },
+ "10202": {
+  "name": "Cmd_Role_GetEnvUrl_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "sXiaoMiGetAppNotify",
+    "tag": 0,
+    "type": "13"
+   }
+  ]
+ },
+ "22004": {
+  "name": "Cmd_CampBuilding_GetInit_SC",
+  "count": 7,
+  "fields": [
+   {
+    "index": 1,
+    "name": "stCampBase",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "stFarmLand",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "stLumberyard",
+    "tag": 2,
+    "type": "TB"
+   },
+   {
+    "index": 4,
+    "name": "stRestaurant",
+    "tag": 3,
+    "type": "TB"
+   },
+   {
+    "index": 5,
+    "name": "stGoldMine",
+    "tag": 4,
+    "type": "TB"
+   },
+   {
+    "index": 6,
+    "name": "stHarbor",
+    "tag": 5,
+    "type": "TB"
+   },
+   {
+    "index": 7,
+    "name": "stExchange",
+    "tag": 6,
+    "type": "TB"
+   }
+  ]
+ },
+ "10228": {
+  "name": "Cmd_Role_FriendGiftListBag_SC",
+  "count": 3,
+  "fields": [
+   {
+    "index": 1,
+    "name": "mTempSkinStoreBag",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "vGiftRecords",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "iLastUpdateTime",
+    "tag": 2,
+    "type": "8"
+   }
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+{
+  "script": "wor_migrated.py",
+  "autostart": true
+}

@@ -1,0 +1,2408 @@
+{
+  "sc": {
+    "20267": {
+      "name": "Cmd_Push_BigMap_CopyAdd",
+      "fields": [
+        {
+          "name": "stCopy",
+          "tag": 0,
+          "tc": "T:CmdBigMapCopy",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20258": {
+      "name": "Cmd_Push_BigMap_ActorDelete",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vActor",
+          "tag": 1,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20259": {
+      "name": "Cmd_Push_BigMap_ActorUpdate",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vActor",
+          "tag": 1,
+          "tc": "vec:CmdBigMapActor",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20260": {
+      "name": "Cmd_Push_BigMap_EventUpdate",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vEvent",
+          "tag": 1,
+          "tc": "vec:CmdBigMapEventData",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20261": {
+      "name": "Cmd_Push_BigMap_EventDelete",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vEvent",
+          "tag": 1,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20263": {
+      "name": "Cmd_Push_BigMap_BuffUpdate",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiContainerId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "mBuff",
+          "tag": 2,
+          "tc": "map:8,8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20262": {
+      "name": "Cmd_Push_BigMap_SetPosition",
+      "fields": [
+        {
+          "name": "stPosition",
+          "tag": 0,
+          "tc": "T:CmdBigMapPosition",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "uiCopyId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "20264": {
+      "name": "Cmd_Push_BigMap_KickOut",
+      "fields": []
+    },
+    "20272": {
+      "name": "Cmd_Push_BigMap_ShelterUpdate",
+      "fields": [
+        {
+          "name": "stShelter",
+          "tag": 0,
+          "tc": "T:CmdBigMapShelter",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "uiCopyId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "20273": {
+      "name": "Cmd_Push_BigMap_LogUpdate",
+      "fields": [
+        {
+          "name": "stNewLog",
+          "tag": 0,
+          "tc": "T:CmdBigMapLog",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "uiCopyId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30601": {
+      "name": "Cmd_BigMap_GetInit_CS",
+      "fields": []
+    },
+    "30602": {
+      "name": "Cmd_BigMap_GetInit_SC",
+      "fields": [
+        {
+          "name": "stBigMap",
+          "tag": 0,
+          "tc": "T:CmdBigMap",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30603": {
+      "name": "Cmd_BigMap_TriggerEvent_CS",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiCopyUid",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiEventId",
+          "tag": 3,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vParam",
+          "tag": 4,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "30604": {
+      "name": "Cmd_BigMap_TriggerEvent_SC",
+      "fields": [
+        {
+          "name": "uiEventId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "iErrorRet",
+          "tag": 1,
+          "tc": "7",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30605": {
+      "name": "Cmd_BigMap_SetPosition_CS",
+      "fields": [
+        {
+          "name": "stPosition",
+          "tag": 0,
+          "tc": "T:CmdBigMapPosition",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "uiCopyId",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiCopyUid",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30606": {
+      "name": "Cmd_BigMap_SetPosition_SC",
+      "fields": [
+        {
+          "name": "iRet",
+          "tag": 0,
+          "tc": "7",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30607": {
+      "name": "Cmd_BigMap_HarvestResource_CS",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiCopyUid",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30608": {
+      "name": "Cmd_BigMap_HarvestResource_SC",
+      "fields": []
+    },
+    "30609": {
+      "name": "Cmd_BigMap_BoostResource_CS",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiCopyUid",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiId",
+          "tag": 2,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30610": {
+      "name": "Cmd_BigMap_BoostResource_SC",
+      "fields": []
+    },
+    "30611": {
+      "name": "Cmd_BigMap_Refresh_CS",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "uiCopyUid",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30612": {
+      "name": "Cmd_BigMap_Refresh_SC",
+      "fields": []
+    },
+    "30613": {
+      "name": "Cmd_BigMap_GetRoleActionList_CS",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "30614": {
+      "name": "Cmd_BigMap_GetRoleActionList_SC",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vInfo",
+          "tag": 1,
+          "tc": "vec:CmdBigMapRoleActionInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31501": {
+      "name": "Cmd_LittleSkeletonExplore_GetInfo_CS",
+      "fields": []
+    },
+    "31502": {
+      "name": "Cmd_LittleSkeletonExplore_GetInfo_SC",
+      "fields": [
+        {
+          "name": "stDeadAltar",
+          "tag": 0,
+          "tc": "T:CmdDeadAltarInfo",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "stHeroHall",
+          "tag": 1,
+          "tc": "T:CmdHeroHallInfo",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "stUnderworldBook",
+          "tag": 2,
+          "tc": "T:CmdUnderworldBookInfo",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "stMemoryGallery",
+          "tag": 3,
+          "tc": "T:CmdMemoryGalleryInfo",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "stGodBlessing",
+          "tag": 4,
+          "tc": "T:CmdGodBlessingInfo",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "uiStageTeamMaxHeroNum",
+          "tag": 5,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vTeamHeroId",
+          "tag": 6,
+          "tc": "vec:CmdLittleSkeletonTeamHero",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "stMountInfo",
+          "tag": 7,
+          "tc": "T:CmdLittleSkeletonMountInfo",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "stMasterInfo",
+          "tag": 8,
+          "tc": "T:CmdLittleSkeletonMaster",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31503": {
+      "name": "Cmd_LittleSkeletonExplore_UnlockDeadAltar_CS",
+      "fields": []
+    },
+    "31504": {
+      "name": "Cmd_LittleSkeletonExplore_UnlockDeadAltar_SC",
+      "fields": [
+        {
+          "name": "stDeadAltar",
+          "tag": 0,
+          "tc": "T:CmdDeadAltarInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31505": {
+      "name": "Cmd_LittleSkeletonExplore_UpgradeDeadAltar_CS",
+      "fields": []
+    },
+    "31506": {
+      "name": "Cmd_LittleSkeletonExplore_UpgradeDeadAltar_SC",
+      "fields": [
+        {
+          "name": "stDeadAltar",
+          "tag": 0,
+          "tc": "T:CmdDeadAltarInfo",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "vCollectItem",
+          "tag": 1,
+          "tc": "vec:CmdIDNum",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31507": {
+      "name": "Cmd_LittleSkeletonExplore_CollectSoulPoints_CS",
+      "fields": []
+    },
+    "31508": {
+      "name": "Cmd_LittleSkeletonExplore_CollectSoulPoints_SC",
+      "fields": [
+        {
+          "name": "stDeadAltar",
+          "tag": 0,
+          "tc": "T:CmdDeadAltarInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31509": {
+      "name": "Cmd_LittleSkeletonExplore_AccelerateProduction_CS",
+      "fields": [
+        {
+          "name": "uiAccelerateTime",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "31510": {
+      "name": "Cmd_LittleSkeletonExplore_AccelerateProduction_SC",
+      "fields": [
+        {
+          "name": "stDeadAltar",
+          "tag": 0,
+          "tc": "T:CmdDeadAltarInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31511": {
+      "name": "Cmd_LittleSkeletonExplore_UnlockHeroHall_CS",
+      "fields": []
+    },
+    "31512": {
+      "name": "Cmd_LittleSkeletonExplore_UnlockHeroHall_SC",
+      "fields": [
+        {
+          "name": "stHeroHall",
+          "tag": 0,
+          "tc": "T:CmdHeroHallInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31513": {
+      "name": "Cmd_LittleSkeletonExplore_UpgradeHeroHall_CS",
+      "fields": []
+    },
+    "31514": {
+      "name": "Cmd_LittleSkeletonExplore_UpgradeHeroHall_SC",
+      "fields": [
+        {
+          "name": "stHeroHall",
+          "tag": 0,
+          "tc": "T:CmdHeroHallInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31515": {
+      "name": "Cmd_LittleSkeletonExplore_SetPlaceHero_CS",
+      "fields": [
+        {
+          "name": "vHero",
+          "tag": 0,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31516": {
+      "name": "Cmd_LittleSkeletonExplore_SetPlaceHero_SC",
+      "fields": [
+        {
+          "name": "stHeroHall",
+          "tag": 0,
+          "tc": "T:CmdHeroHallInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31517": {
+      "name": "Cmd_LittleSkeletonExplore_UpgradeBookAttr_CS",
+      "fields": [
+        {
+          "name": "uiAttrId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "31518": {
+      "name": "Cmd_LittleSkeletonExplore_UpgradeBookAttr_SC",
+      "fields": [
+        {
+          "name": "stUnderworldBook",
+          "tag": 0,
+          "tc": "T:CmdUnderworldBookInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31519": {
+      "name": "Cmd_LittleSkeletonExplore_ResetBook_CS",
+      "fields": []
+    },
+    "31520": {
+      "name": "Cmd_LittleSkeletonExplore_ResetBook_SC",
+      "fields": [
+        {
+          "name": "stUnderworldBook",
+          "tag": 0,
+          "tc": "T:CmdUnderworldBookInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31521": {
+      "name": "Cmd_LittleSkeletonExplore_WatchMemoryNode_CS",
+      "fields": [
+        {
+          "name": "uiNodeId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "31522": {
+      "name": "Cmd_LittleSkeletonExplore_WatchMemoryNode_SC",
+      "fields": [
+        {
+          "name": "stMemoryGallery",
+          "tag": 0,
+          "tc": "T:CmdMemoryGalleryInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31523": {
+      "name": "Cmd_LittleSkeletonExplore_UnlockGodBlessingReward_CS",
+      "fields": [
+        {
+          "name": "uiRewardId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "31524": {
+      "name": "Cmd_LittleSkeletonExplore_UnlockGodBlessingReward_SC",
+      "fields": [
+        {
+          "name": "stGodBlessing",
+          "tag": 0,
+          "tc": "T:CmdGodBlessingInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31525": {
+      "name": "Cmd_LittleSkeletonExplore_SelectMount_CS",
+      "fields": [
+        {
+          "name": "uiMountId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "31526": {
+      "name": "Cmd_LittleSkeletonExplore_SelectMount_SC",
+      "fields": [
+        {
+          "name": "uiMountId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "31527": {
+      "name": "Cmd_LittleSkeletonExplore_LevelUpMaster_CS",
+      "fields": []
+    },
+    "31528": {
+      "name": "Cmd_LittleSkeletonExplore_LevelUpMaster_SC",
+      "fields": []
+    },
+    "31529": {
+      "name": "Cmd_LittleSkeletonExplore_RefreshHero_CS",
+      "fields": []
+    },
+    "31530": {
+      "name": "Cmd_LittleSkeletonExplore_RefreshHero_SC",
+      "fields": [
+        {
+          "name": "vEmployableHero",
+          "tag": 0,
+          "tc": "vec:CmdLittleSkeletonHeroHallInfo",
+          "req": 0,
+          "default": null
+        },
+        {
+          "name": "uiDayRefreshNum",
+          "tag": 1,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "31531": {
+      "name": "Cmd_LittleSkeletonExplore_HireHero_CS",
+      "fields": [
+        {
+          "name": "uiId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "bInheritFlashBuff",
+          "tag": 1,
+          "tc": "1",
+          "req": 0,
+          "default": false
+        }
+      ]
+    },
+    "31532": {
+      "name": "Cmd_LittleSkeletonExplore_HireHero_SC",
+      "fields": [
+        {
+          "name": "uiId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "vOwnHero",
+          "tag": 1,
+          "tc": "vec:CmdLittleSkeletonHeroHallInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31533": {
+      "name": "Cmd_LittleSkeletonExplore_EditTeam_CS",
+      "fields": [
+        {
+          "name": "vTeamHeroId",
+          "tag": 0,
+          "tc": "vec:CmdLittleSkeletonTeamHero",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31534": {
+      "name": "Cmd_LittleSkeletonExplore_EditTeam_SC",
+      "fields": [
+        {
+          "name": "vTeamHeroId",
+          "tag": 0,
+          "tc": "vec:CmdLittleSkeletonTeamHero",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31535": {
+      "name": "Cmd_LittleSkeletonExplore_RideMount_CS",
+      "fields": [
+        {
+          "name": "bCancel",
+          "tag": 0,
+          "tc": "1",
+          "req": 0,
+          "default": false
+        }
+      ]
+    },
+    "31536": {
+      "name": "Cmd_LittleSkeletonExplore_RideMount_SC",
+      "fields": [
+        {
+          "name": "stMountInfo",
+          "tag": 0,
+          "tc": "T:CmdLittleSkeletonMountInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "31537": {
+      "name": "Cmd_LittleSkeletonExplore_ChangeHero_CS",
+      "fields": [
+        {
+          "name": "uiHeroBaseId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "31538": {
+      "name": "Cmd_LittleSkeletonExplore_ChangeHero_SC",
+      "fields": []
+    },
+    "20375": {
+      "name": "Cmd_Push_LittleSkeletonExplore_StageTeamMaxHeroNum",
+      "fields": [
+        {
+          "name": "uiStageTeamMaxHeroNum",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "20376": {
+      "name": "Cmd_Push_LittleSkeletonExplore_MasterInfo",
+      "fields": [
+        {
+          "name": "stMasterInfo",
+          "tag": 0,
+          "tc": "T:CmdLittleSkeletonMaster",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20377": {
+      "name": "Cmd_Push_LittleSkeletonExplore_HeroHallInfo",
+      "fields": [
+        {
+          "name": "stInfo",
+          "tag": 0,
+          "tc": "T:CmdHeroHallInfo",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20378": {
+      "name": "Cmd_Push_BigMap_ActorRefreshInfo",
+      "fields": [
+        {
+          "name": "uiCopyId",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        },
+        {
+          "name": "mActorRefreshTime",
+          "tag": 1,
+          "tc": "map:8,8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    },
+    "20379": {
+      "name": "Cmd_Push_LittleSkeletonExplore_GodBlessingPoint",
+      "fields": [
+        {
+          "name": "uiNum",
+          "tag": 0,
+          "tc": "8",
+          "req": 0,
+          "default": 0
+        }
+      ]
+    },
+    "20380": {
+      "name": "Cmd_Push_LittleSkeleton_UnlockMountIdUpdate",
+      "fields": [
+        {
+          "name": "vOwnMount",
+          "tag": 0,
+          "tc": "vec:8",
+          "req": 0,
+          "default": null
+        }
+      ]
+    }
+  },
+  "struct": {
+    "CmdBigMapPosition": [
+      {
+        "name": "dPositionX",
+        "tag": 0,
+        "tc": "11",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "dPositionY",
+        "tag": 1,
+        "tc": "11",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "dPositionZ",
+        "tag": 2,
+        "tc": "11",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "dRotation",
+        "tag": 3,
+        "tc": "11",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiContainerId",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdBigMapEventData": [
+      {
+        "name": "uiEventType",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventStatus",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "sExtData",
+        "tag": 2,
+        "tc": "13",
+        "req": 0,
+        "default": ""
+      },
+      {
+        "name": "uiActorId",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdBigMapActor": [
+      {
+        "name": "uiActorId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiActorType",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "stPosition",
+        "tag": 4,
+        "tc": "T:CmdBigMapPosition",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vEvent",
+        "tag": 5,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdBigMapContainer": [
+      {
+        "name": "uiContainerId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vActor",
+        "tag": 1,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "bReached",
+        "tag": 2,
+        "tc": "1",
+        "req": 0,
+        "default": false
+      }
+    ],
+    "CmdBigMapLog": [
+      {
+        "name": "uiTime",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiParam1",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdBigMapResource": [
+      {
+        "name": "uiResourceItemId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiBeginTime",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEndTime",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiHarvestIntervalTime",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiResourceNum",
+        "tag": 5,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiResourceAddNum",
+        "tag": 6,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdBigMapShelter": [
+      {
+        "name": "vResource",
+        "tag": 0,
+        "tc": "vec:CmdBigMapResource",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mResourceAddPercent",
+        "tag": 1,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdBigMapCopy": [
+      {
+        "name": "uiCopyType",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiCopyId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "stPlayerPosition",
+        "tag": 2,
+        "tc": "T:CmdBigMapPosition",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vContainers",
+        "tag": 3,
+        "tc": "vec:CmdBigMapContainer",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vGetItem",
+        "tag": 4,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mActor",
+        "tag": 5,
+        "tc": "map:8,CmdBigMapActor",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mEventData",
+        "tag": 6,
+        "tc": "map:8,CmdBigMapEventData",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiCopyUid",
+        "tag": 7,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "mBuff",
+        "tag": 8,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vLogs",
+        "tag": 9,
+        "tc": "vec:CmdBigMapLog",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mActorRefreshTime",
+        "tag": 11,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdBigMap": [
+      {
+        "name": "vCopies",
+        "tag": 0,
+        "tc": "vec:CmdBigMapCopy",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "mResourceGroup",
+        "tag": 1,
+        "tc": "map:8,CmdBigMapShelter",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdBigMapOnceReward": [
+      {
+        "name": "bReward",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdBigMapDailyReward": [
+      {
+        "name": "uiOccupyTime",
+        "tag": 5,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiLastRewardTime",
+        "tag": 6,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdBigMapFastPass": [
+      {
+        "name": "bReward",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdBigMapGetBuff": [
+      {
+        "name": "vBuff",
+        "tag": 3,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiSelectBuff",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiSelectTime",
+        "tag": 5,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdBigMapShopBuy": [
+      {
+        "name": "mBuyRecord",
+        "tag": 5,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiLastRefreshTime",
+        "tag": 6,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdBigMapTeleportPoint": [
+      {
+        "name": "stPosition",
+        "tag": 1,
+        "tc": "T:CmdBigMapPosition",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_BigMap_CopyAdd": [
+      {
+        "name": "stCopy",
+        "tag": 0,
+        "tc": "T:CmdBigMapCopy",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_BigMap_ActorDelete": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vActor",
+        "tag": 1,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_BigMap_ActorUpdate": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vActor",
+        "tag": 1,
+        "tc": "vec:CmdBigMapActor",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_BigMap_EventUpdate": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vEvent",
+        "tag": 1,
+        "tc": "vec:CmdBigMapEventData",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_BigMap_EventDelete": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vEvent",
+        "tag": 1,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_BigMap_BuffUpdate": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiContainerId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "mBuff",
+        "tag": 2,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_BigMap_SetPosition": [
+      {
+        "name": "stPosition",
+        "tag": 0,
+        "tc": "T:CmdBigMapPosition",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiCopyId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_Push_BigMap_KickOut": [],
+    "Cmd_Push_BigMap_ShelterUpdate": [
+      {
+        "name": "stShelter",
+        "tag": 0,
+        "tc": "T:CmdBigMapShelter",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiCopyId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_Push_BigMap_LogUpdate": [
+      {
+        "name": "stNewLog",
+        "tag": 0,
+        "tc": "T:CmdBigMapLog",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiCopyId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_BigMap_GetInit_CS": [],
+    "Cmd_BigMap_GetInit_SC": [
+      {
+        "name": "stBigMap",
+        "tag": 0,
+        "tc": "T:CmdBigMap",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_BigMap_TriggerEvent_CS": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiCopyUid",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiEventId",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vParam",
+        "tag": 4,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_BigMap_TriggerEvent_SC": [
+      {
+        "name": "uiEventId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "iErrorRet",
+        "tag": 1,
+        "tc": "7",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_BigMap_SetPosition_CS": [
+      {
+        "name": "stPosition",
+        "tag": 0,
+        "tc": "T:CmdBigMapPosition",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiCopyId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiCopyUid",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_BigMap_SetPosition_SC": [
+      {
+        "name": "iRet",
+        "tag": 0,
+        "tc": "7",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_BigMap_HarvestResource_CS": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiCopyUid",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_BigMap_HarvestResource_SC": [],
+    "Cmd_BigMap_BoostResource_CS": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiCopyUid",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_BigMap_BoostResource_SC": [],
+    "Cmd_BigMap_Refresh_CS": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiCopyUid",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_BigMap_Refresh_SC": [],
+    "CmdBigMapRoleActionInfo": [
+      {
+        "name": "stRole",
+        "tag": 0,
+        "tc": "T:PlayerIDType",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "sRoleName",
+        "tag": 1,
+        "tc": "13",
+        "req": 0,
+        "default": ""
+      },
+      {
+        "name": "uiHeroBaseId",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiMountId",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiType",
+        "tag": 4,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "stPosition",
+        "tag": 5,
+        "tc": "T:CmdBigMapPosition",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_BigMap_GetRoleActionList_CS": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_BigMap_GetRoleActionList_SC": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vInfo",
+        "tag": 1,
+        "tc": "vec:CmdBigMapRoleActionInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdIDNum": [
+      {
+        "name": "iID",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "iNum",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "iParam",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "PlayerIDType": [
+      {
+        "name": "iZoneId",
+        "tag": 0,
+        "tc": "8",
+        "req": 1,
+        "default": 0
+      },
+      {
+        "name": "iUid",
+        "tag": 1,
+        "tc": "10",
+        "req": 1,
+        "default": "0"
+      }
+    ],
+    "CmdLittleSkeletonTeamHero": [
+      {
+        "name": "uiId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiSquadId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiLordPosition",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdDeadAltarInfo": [
+      {
+        "name": "uiLevel",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiSoulPoints",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiLastCollectTime",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdMemoryNodeInfo": [
+      {
+        "name": "uiNodeId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "bUnlocked",
+        "tag": 1,
+        "tc": "1",
+        "req": 0,
+        "default": false
+      },
+      {
+        "name": "bWatched",
+        "tag": 2,
+        "tc": "1",
+        "req": 0,
+        "default": false
+      }
+    ],
+    "CmdMemoryGalleryInfo": [
+      {
+        "name": "vNodes",
+        "tag": 0,
+        "tc": "vec:CmdMemoryNodeInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdGodBlessingInfo": [
+      {
+        "name": "vUnlockedRewards",
+        "tag": 0,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiPoints",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdLittleSkeletonMountInfo": [
+      {
+        "name": "uiSelectMount",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "bRide",
+        "tag": 1,
+        "tc": "1",
+        "req": 0,
+        "default": false
+      },
+      {
+        "name": "vOwnMount",
+        "tag": 2,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_GetInfo_CS": [],
+    "Cmd_LittleSkeletonExplore_GetInfo_SC": [
+      {
+        "name": "stDeadAltar",
+        "tag": 0,
+        "tc": "T:CmdDeadAltarInfo",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stHeroHall",
+        "tag": 1,
+        "tc": "T:CmdHeroHallInfo",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stUnderworldBook",
+        "tag": 2,
+        "tc": "T:CmdUnderworldBookInfo",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stMemoryGallery",
+        "tag": 3,
+        "tc": "T:CmdMemoryGalleryInfo",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stGodBlessing",
+        "tag": 4,
+        "tc": "T:CmdGodBlessingInfo",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiStageTeamMaxHeroNum",
+        "tag": 5,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vTeamHeroId",
+        "tag": 6,
+        "tc": "vec:CmdLittleSkeletonTeamHero",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stMountInfo",
+        "tag": 7,
+        "tc": "T:CmdLittleSkeletonMountInfo",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "stMasterInfo",
+        "tag": 8,
+        "tc": "T:CmdLittleSkeletonMaster",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_UnlockDeadAltar_CS": [],
+    "Cmd_LittleSkeletonExplore_UnlockDeadAltar_SC": [
+      {
+        "name": "stDeadAltar",
+        "tag": 0,
+        "tc": "T:CmdDeadAltarInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_UpgradeDeadAltar_CS": [],
+    "Cmd_LittleSkeletonExplore_UpgradeDeadAltar_SC": [
+      {
+        "name": "stDeadAltar",
+        "tag": 0,
+        "tc": "T:CmdDeadAltarInfo",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vCollectItem",
+        "tag": 1,
+        "tc": "vec:CmdIDNum",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_CollectSoulPoints_CS": [],
+    "Cmd_LittleSkeletonExplore_CollectSoulPoints_SC": [
+      {
+        "name": "stDeadAltar",
+        "tag": 0,
+        "tc": "T:CmdDeadAltarInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_AccelerateProduction_CS": [
+      {
+        "name": "uiAccelerateTime",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_AccelerateProduction_SC": [
+      {
+        "name": "stDeadAltar",
+        "tag": 0,
+        "tc": "T:CmdDeadAltarInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_UnlockHeroHall_CS": [],
+    "Cmd_LittleSkeletonExplore_UnlockHeroHall_SC": [
+      {
+        "name": "stHeroHall",
+        "tag": 0,
+        "tc": "T:CmdHeroHallInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_UpgradeHeroHall_CS": [],
+    "Cmd_LittleSkeletonExplore_UpgradeHeroHall_SC": [
+      {
+        "name": "stHeroHall",
+        "tag": 0,
+        "tc": "T:CmdHeroHallInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_SetPlaceHero_CS": [
+      {
+        "name": "vHero",
+        "tag": 0,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_SetPlaceHero_SC": [
+      {
+        "name": "stHeroHall",
+        "tag": 0,
+        "tc": "T:CmdHeroHallInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_UpgradeBookAttr_CS": [
+      {
+        "name": "uiAttrId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_UpgradeBookAttr_SC": [
+      {
+        "name": "stUnderworldBook",
+        "tag": 0,
+        "tc": "T:CmdUnderworldBookInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_ResetBook_CS": [],
+    "Cmd_LittleSkeletonExplore_ResetBook_SC": [
+      {
+        "name": "stUnderworldBook",
+        "tag": 0,
+        "tc": "T:CmdUnderworldBookInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_WatchMemoryNode_CS": [
+      {
+        "name": "uiNodeId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_WatchMemoryNode_SC": [
+      {
+        "name": "stMemoryGallery",
+        "tag": 0,
+        "tc": "T:CmdMemoryGalleryInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_UnlockGodBlessingReward_CS": [
+      {
+        "name": "uiRewardId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_UnlockGodBlessingReward_SC": [
+      {
+        "name": "stGodBlessing",
+        "tag": 0,
+        "tc": "T:CmdGodBlessingInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_SelectMount_CS": [
+      {
+        "name": "uiMountId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_SelectMount_SC": [
+      {
+        "name": "uiMountId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_LevelUpMaster_CS": [],
+    "Cmd_LittleSkeletonExplore_LevelUpMaster_SC": [],
+    "Cmd_LittleSkeletonExplore_RefreshHero_CS": [],
+    "Cmd_LittleSkeletonExplore_RefreshHero_SC": [
+      {
+        "name": "vEmployableHero",
+        "tag": 0,
+        "tc": "vec:CmdLittleSkeletonHeroHallInfo",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiDayRefreshNum",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_HireHero_CS": [
+      {
+        "name": "uiId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "bInheritFlashBuff",
+        "tag": 1,
+        "tc": "1",
+        "req": 0,
+        "default": false
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_HireHero_SC": [
+      {
+        "name": "uiId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vOwnHero",
+        "tag": 1,
+        "tc": "vec:CmdLittleSkeletonHeroHallInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_EditTeam_CS": [
+      {
+        "name": "vTeamHeroId",
+        "tag": 0,
+        "tc": "vec:CmdLittleSkeletonTeamHero",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_EditTeam_SC": [
+      {
+        "name": "vTeamHeroId",
+        "tag": 0,
+        "tc": "vec:CmdLittleSkeletonTeamHero",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_RideMount_CS": [
+      {
+        "name": "bCancel",
+        "tag": 0,
+        "tc": "1",
+        "req": 0,
+        "default": false
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_RideMount_SC": [
+      {
+        "name": "stMountInfo",
+        "tag": 0,
+        "tc": "T:CmdLittleSkeletonMountInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_ChangeHero_CS": [
+      {
+        "name": "uiHeroBaseId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_LittleSkeletonExplore_ChangeHero_SC": [],
+    "CmdHeroHallInfo": [
+      {
+        "name": "uiLevel",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "vOwnHero",
+        "tag": 1,
+        "tc": "vec:CmdLittleSkeletonHeroHallInfo",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "vEmployableHero",
+        "tag": 2,
+        "tc": "vec:CmdLittleSkeletonHeroHallInfo",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiDayRefreshNum",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdUnderworldBookInfo": [
+      {
+        "name": "mAttrLevels",
+        "tag": 0,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "CmdLittleSkeletonMaster": [
+      {
+        "name": "uiHeroBaseId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiLevel",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiStarLevel",
+        "tag": 2,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiSublimLevel",
+        "tag": 3,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "mSkillLevel",
+        "tag": 4,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      },
+      {
+        "name": "uiHeroUid",
+        "tag": 5,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "CmdLittleSkeletonHeroHallInfo": [
+      {
+        "name": "uiCfgId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "uiBuffSkillId",
+        "tag": 1,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_Push_LittleSkeletonExplore_Energy": [
+      {
+        "name": "uiEnergy",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_Push_LittleSkeletonExplore_StageTeamMaxHeroNum": [
+      {
+        "name": "uiStageTeamMaxHeroNum",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_Push_LittleSkeletonExplore_MasterInfo": [
+      {
+        "name": "stMasterInfo",
+        "tag": 0,
+        "tc": "T:CmdLittleSkeletonMaster",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_LittleSkeletonExplore_HeroHallInfo": [
+      {
+        "name": "stInfo",
+        "tag": 0,
+        "tc": "T:CmdHeroHallInfo",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_BigMap_ActorRefreshInfo": [
+      {
+        "name": "uiCopyId",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      },
+      {
+        "name": "mActorRefreshTime",
+        "tag": 1,
+        "tc": "map:8,8",
+        "req": 0,
+        "default": null
+      }
+    ],
+    "Cmd_Push_LittleSkeletonExplore_GodBlessingPoint": [
+      {
+        "name": "uiNum",
+        "tag": 0,
+        "tc": "8",
+        "req": 0,
+        "default": 0
+      }
+    ],
+    "Cmd_Push_LittleSkeleton_UnlockMountIdUpdate": [
+      {
+        "name": "vOwnMount",
+        "tag": 0,
+        "tc": "vec:8",
+        "req": 0,
+        "default": null
+      }
+    ]
+  },
+  "constants": {
+    "CmdId_BigMap_GetInit_CS": 30601,
+    "CmdId_BigMap_GetInit_SC": 30602,
+    "CmdId_BigMap_TriggerEvent_CS": 30603,
+    "CmdId_BigMap_TriggerEvent_SC": 30604,
+    "CmdId_BigMap_SetPosition_CS": 30605,
+    "CmdId_BigMap_SetPosition_SC": 30606,
+    "CmdId_BigMap_HarvestResource_CS": 30607,
+    "CmdId_BigMap_HarvestResource_SC": 30608,
+    "CmdId_BigMap_BoostResource_CS": 30609,
+    "CmdId_BigMap_BoostResource_SC": 30610,
+    "CmdId_BigMap_Refresh_CS": 30611,
+    "CmdId_BigMap_Refresh_SC": 30612,
+    "CmdId_BigMap_GetRoleActionList_CS": 30613,
+    "CmdId_BigMap_GetRoleActionList_SC": 30614,
+    "RoleActionType_EnterMap": 0,
+    "RoleActionType_Mining": 1,
+    "CmdId_LittleSkeletonExplore_GetInfo_CS": 31501,
+    "CmdId_LittleSkeletonExplore_GetInfo_SC": 31502,
+    "CmdId_LittleSkeletonExplore_UnlockDeadAltar_CS": 31503,
+    "CmdId_LittleSkeletonExplore_UnlockDeadAltar_SC": 31504,
+    "CmdId_LittleSkeletonExplore_UpgradeDeadAltar_CS": 31505,
+    "CmdId_LittleSkeletonExplore_UpgradeDeadAltar_SC": 31506,
+    "CmdId_LittleSkeletonExplore_CollectSoulPoints_CS": 31507,
+    "CmdId_LittleSkeletonExplore_CollectSoulPoints_SC": 31508,
+    "CmdId_LittleSkeletonExplore_AccelerateProduction_CS": 31509,
+    "CmdId_LittleSkeletonExplore_AccelerateProduction_SC": 31510,
+    "CmdId_LittleSkeletonExplore_UnlockHeroHall_CS": 31511,
+    "CmdId_LittleSkeletonExplore_UnlockHeroHall_SC": 31512,
+    "CmdId_LittleSkeletonExplore_UpgradeHeroHall_CS": 31513,
+    "CmdId_LittleSkeletonExplore_UpgradeHeroHall_SC": 31514,
+    "CmdId_LittleSkeletonExplore_SetPlaceHero_CS": 31515,
+    "CmdId_LittleSkeletonExplore_SetPlaceHero_SC": 31516,
+    "CmdId_LittleSkeletonExplore_UpgradeBookAttr_CS": 31517,
+    "CmdId_LittleSkeletonExplore_UpgradeBookAttr_SC": 31518,
+    "CmdId_LittleSkeletonExplore_ResetBook_CS": 31519,
+    "CmdId_LittleSkeletonExplore_ResetBook_SC": 31520,
+    "CmdId_LittleSkeletonExplore_WatchMemoryNode_CS": 31521,
+    "CmdId_LittleSkeletonExplore_WatchMemoryNode_SC": 31522,
+    "CmdId_LittleSkeletonExplore_UnlockGodBlessingReward_CS": 31523,
+    "CmdId_LittleSkeletonExplore_UnlockGodBlessingReward_SC": 31524,
+    "CmdId_LittleSkeletonExplore_SelectMount_CS": 31525,
+    "CmdId_LittleSkeletonExplore_SelectMount_SC": 31526,
+    "CmdId_LittleSkeletonExplore_LevelUpMaster_CS": 31527,
+    "CmdId_LittleSkeletonExplore_LevelUpMaster_SC": 31528,
+    "CmdId_LittleSkeletonExplore_RefreshHero_CS": 31529,
+    "CmdId_LittleSkeletonExplore_RefreshHero_SC": 31530,
+    "CmdId_LittleSkeletonExplore_HireHero_CS": 31531,
+    "CmdId_LittleSkeletonExplore_HireHero_SC": 31532,
+    "CmdId_LittleSkeletonExplore_EditTeam_CS": 31533,
+    "CmdId_LittleSkeletonExplore_EditTeam_SC": 31534,
+    "CmdId_LittleSkeletonExplore_RideMount_CS": 31535,
+    "CmdId_LittleSkeletonExplore_RideMount_SC": 31536,
+    "CmdId_LittleSkeletonExplore_ChangeHero_CS": 31537,
+    "CmdId_LittleSkeletonExplore_ChangeHero_SC": 31538,
+    "LittleSkeletonExploreRedPointType_None": 0,
+    "LittleSkeletonExploreRedPointType_Energy": 1,
+    "LittleSkeletonExploreRedPointType_DeadAltarCollect": 2,
+    "LittleSkeletonExploreRedPointType_DeadAltarLevelUp": 3,
+    "LittleSkeletonExploreRedPointType_HeroHallLevelUp": 4,
+    "LittleSkeletonExploreRedPointType_DeadAltarAccelerate": 5,
+    "LittleSkeletonExploreRedPointType_MapResourceCollect": 6,
+    "LittleSkeletonExploreRedPointType_MapResourceAccelerate": 7,
+    "LittleSkeletonExploreRedPointType_BookLevelUp": 8,
+    "LittleSkeletonExploreRedPointType_GodBlessingQuestComplete": 9,
+    "LittleSkeletonExploreRedPointType_GodBlessingAward": 10,
+    "CmdId_Push_LittleSkeletonExplore_StageTeamMaxHeroNum": 20375,
+    "CmdId_Push_LittleSkeletonExplore_MasterInfo": 20376,
+    "CmdId_Push_LittleSkeletonExplore_HeroHallInfo": 20377,
+    "CmdId_Push_BigMap_ActorRefreshInfo": 20378,
+    "CmdId_Push_LittleSkeletonExplore_GodBlessingPoint": 20379,
+    "CmdId_Push_LittleSkeleton_UnlockMountIdUpdate": 20380
+  }
+}

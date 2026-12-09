@@ -1,0 +1,188 @@
+{
+ "11010": {
+  "name": "Cmd_Chat_GetChat_SC",
+  "count": 9,
+  "fields": [
+   {
+    "index": 1,
+    "name": "iChannel",
+    "tag": 0,
+    "type": "8"
+   },
+   {
+    "index": 2,
+    "name": "vChatInfo",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "bRequestAllianceGiftPack",
+    "tag": 2,
+    "type": "1"
+   },
+   {
+    "index": 4,
+    "name": "iGroupId",
+    "tag": 3,
+    "type": "10"
+   },
+   {
+    "index": 5,
+    "name": "iRoomId",
+    "tag": 4,
+    "type": "10"
+   },
+   {
+    "index": 6,
+    "name": "vCrossChatInfo",
+    "tag": 5,
+    "type": "TB"
+   },
+   {
+    "index": 7,
+    "name": "stToRoleId",
+    "tag": 6,
+    "type": "TB"
+   },
+   {
+    "index": 8,
+    "name": "iChatType",
+    "tag": 7,
+    "type": "8"
+   },
+   {
+    "index": 9,
+    "name": "iBattleSquadType",
+    "tag": 8,
+    "type": "8"
+   }
+  ],
+  "empty_hex": "7076000001008080"
+ },
+ "22614": {
+  "name": "Cmd_BossRush_GetShopList_SC",
+  "count": 2,
+  "fields": [
+   {
+    "index": 1,
+    "name": "iIssueId",
+    "tag": 0,
+    "type": "8"
+   },
+   {
+    "index": 2,
+    "name": "vShopLimit",
+    "tag": 1,
+    "type": "TB"
+   }
+  ],
+  "empty_hex": "7080"
+ },
+ "22618": {
+  "name": "Cmd_BossRush_BookRecord_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "mBossRushBook",
+    "tag": 0,
+    "type": "TB"
+   }
+  ],
+  "empty_hex": "7080"
+ },
+ "22528": {
+  "name": "Cmd_GVG_GetGlobalGVGInfo_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "stGVGGlobalData",
+    "tag": 0,
+    "type": "TB"
+   }
+  ],
+  "empty_hex": "7080"
+ },
+ "22502": {
+  "name": "Cmd_GVG_GetBarracksInfo_SC",
+  "count": 10,
+  "fields": [
+   {
+    "index": 1,
+    "name": "mSoldiers",
+    "tag": 0,
+    "type": "TB"
+   },
+   {
+    "index": 2,
+    "name": "vHeroTeams",
+    "tag": 1,
+    "type": "TB"
+   },
+   {
+    "index": 3,
+    "name": "vNewSoldierTeams",
+    "tag": 2,
+    "type": "TB"
+   },
+   {
+    "index": 4,
+    "name": "mHeroTeams",
+    "tag": 3,
+    "type": "TB"
+   },
+   {
+    "index": 5,
+    "name": "mGVGSoldierFightTime",
+    "tag": 4,
+    "type": "TB"
+   },
+   {
+    "index": 6,
+    "name": "iGVGSoldierFightTimeVersion",
+    "tag": 5,
+    "type": "8"
+   },
+   {
+    "index": 7,
+    "name": "mGVGTopSoldierFightTime",
+    "tag": 6,
+    "type": "TB"
+   },
+   {
+    "index": 8,
+    "name": "iGVGTopSoldierFightTimeVersion",
+    "tag": 7,
+    "type": "8"
+   },
+   {
+    "index": 9,
+    "name": "stSoldierLottery",
+    "tag": 8,
+    "type": "TB"
+   },
+   {
+    "index": 10,
+    "name": "vRecordHeroData",
+    "tag": 9,
+    "type": "TB"
+   }
+  ],
+  "empty_hex": "7080"
+ },
+ "10132": {
+  "name": "Cmd_Role_GetRoleInfoBatch_SC",
+  "count": 1,
+  "fields": [
+   {
+    "index": 1,
+    "name": "vRoleSimpleInfo",
+    "tag": 0,
+    "type": "TB"
+   }
+  ],
+  "empty_hex": "7080"
+ }
+}

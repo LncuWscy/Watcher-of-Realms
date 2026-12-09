@@ -1,0 +1,176 @@
+{
+  "ActClientCfgLoginTrailing": [],
+  "ActClientCfgPhaseQuest": [],
+  "ActClientLoginTrailingmSignConfig": [
+    {
+      "name": "iRewardId",
+      "tag": 0,
+      "tc": "vec:CmdIDNum"
+    }
+  ],
+  "ActClientPhaseQuestmDayConfig": [
+    {
+      "name": "uiNeedQuestNum",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "vPhaseReward",
+      "tag": 1,
+      "tc": "vec:CmdIDNum"
+    },
+    {
+      "name": "vQuestIds",
+      "tag": 2,
+      "tc": "vec:8"
+    }
+  ],
+  "ActCommonCfgLoginTrailing": [
+    {
+      "name": "iMailTemplateId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "mSignConfig",
+      "tag": 1,
+      "tc": "map:8,T:ActClientLoginTrailingmSignConfig"
+    }
+  ],
+  "ActCommonCfgPhaseQuest": [
+    {
+      "name": "iPassStage",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "vBigReward",
+      "tag": 1,
+      "tc": "vec:CmdIDNum"
+    },
+    {
+      "name": "mDayConfig",
+      "tag": 2,
+      "tc": "map:8,T:ActClientPhaseQuestmDayConfig"
+    }
+  ],
+  "CmdActLoginTrailing_Status": [
+    {
+      "name": "vDrawReward",
+      "tag": 1,
+      "tc": "vec:8"
+    },
+    {
+      "name": "vLoginTime",
+      "tag": 2,
+      "tc": "vec:8"
+    },
+    {
+      "name": "iSupRewardFlag",
+      "tag": 3,
+      "tc": "8"
+    }
+  ],
+  "CmdActPhaseQuest_Status": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "mvDayQuest",
+      "tag": 1,
+      "tc": "map:8,vec:8"
+    },
+    {
+      "name": "mDrawPhaseReward",
+      "tag": 2,
+      "tc": "map:8,1"
+    },
+    {
+      "name": "bDrawBigReward",
+      "tag": 3,
+      "tc": "1"
+    }
+  ],
+  "CmdIDNum": [
+    {
+      "name": "iID",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iNum",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iParam",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_LoginTrailing_DrawReward_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iId",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_LoginTrailing_DrawReward_SC": [
+    {
+      "name": "vHasDrawRewardIds",
+      "tag": 0,
+      "tc": "vec:8"
+    },
+    {
+      "name": "vReward",
+      "tag": 1,
+      "tc": "vec:CmdIDNum"
+    }
+  ],
+  "Cmd_Act_PhaseQuest_Draw_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiDrawType",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "uiPhaseDay",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_PhaseQuest_Draw_SC": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiDrawType",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "uiPhaseDay",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "vReward",
+      "tag": 3,
+      "tc": "vec:CmdIDNum"
+    }
+  ]
+}

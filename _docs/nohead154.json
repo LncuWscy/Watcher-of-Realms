@@ -1,0 +1,42 @@
+{
+ "no_head": [
+  2336,
+  2337,
+  2338,
+  2339,
+  2340,
+  2341
+ ],
+ "detail": {
+  "2336": {
+   "sprite": "HeroHead_233611",
+   "how": "m_HeroAllSkin",
+   "in_atlas": false
+  },
+  "2337": {
+   "sprite": "HeroHead_233711",
+   "how": "m_HeroAllSkin",
+   "in_atlas": false
+  },
+  "2338": {
+   "sprite": "HeroHead_2338",
+   "how": "skin*1000",
+   "in_atlas": false
+  },
+  "2339": {
+   "sprite": "HeroHead_2339",
+   "how": "skin*1000",
+   "in_atlas": false
+  },
+  "2340": {
+   "sprite": "HeroHead_2340",
+   "how": "skin*1000",
+   "in_atlas": false
+  },
+  "2341": {
+   "sprite": "HeroHead_234111",
+   "how": "m_HeroAllSkin",
+   "in_atlas": false
+  }
+ }
+}

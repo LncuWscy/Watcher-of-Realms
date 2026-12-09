@@ -1,0 +1,1426 @@
+{
+ "_source": "客户端 CData_Stage.GetAll() 全表扫描（阶段477），2353 行",
+ "_note": "m_PreStageId / m_StoryStageId 是 int[]（原导出被摊平成标量）；m_StoryAffiliateStageId 原导出整列缺失",
+ "elem_count": 2353,
+ "main": {
+  "1001001": {
+   "m_StageId": 1001001,
+   "m_ChapterId": 1001,
+   "m_mStageIdDesc": "N1-1",
+   "m_StageTypeId": 1,
+   "m_PreStageId": []
+  },
+  "1001002": {
+   "m_StageId": 1001002,
+   "m_ChapterId": 1001,
+   "m_mStageIdDesc": "N1-2",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1001001
+   ]
+  },
+  "1001003": {
+   "m_StageId": 1001003,
+   "m_ChapterId": 1001,
+   "m_mStageIdDesc": "N1-3",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1001002
+   ]
+  },
+  "1001004": {
+   "m_StageId": 1001004,
+   "m_ChapterId": 1001,
+   "m_mStageIdDesc": "N1-4",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1001003
+   ]
+  },
+  "1001005": {
+   "m_StageId": 1001005,
+   "m_ChapterId": 1001,
+   "m_mStageIdDesc": "N1-5",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1001004
+   ]
+  },
+  "1001006": {
+   "m_StageId": 1001006,
+   "m_ChapterId": 1001,
+   "m_mStageIdDesc": "N1-6",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1001005
+   ]
+  },
+  "1001007": {
+   "m_StageId": 1001007,
+   "m_ChapterId": 1001,
+   "m_mStageIdDesc": "N1-7",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1001006
+   ]
+  },
+  "1001008": {
+   "m_StageId": 1001008,
+   "m_ChapterId": 1001,
+   "m_mStageIdDesc": "N1-8",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1001007
+   ]
+  },
+  "1001009": {
+   "m_StageId": 1001009,
+   "m_ChapterId": 1001,
+   "m_mStageIdDesc": "N1-9",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1001008
+   ]
+  },
+  "1002001": {
+   "m_StageId": 1002001,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-1",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1001009
+   ]
+  },
+  "1002002": {
+   "m_StageId": 1002002,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-2",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1002001
+   ]
+  },
+  "1002003": {
+   "m_StageId": 1002003,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-3",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1002002
+   ]
+  },
+  "1002004": {
+   "m_StageId": 1002004,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-4",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1002003
+   ]
+  },
+  "1002005": {
+   "m_StageId": 1002005,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-5",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1002004
+   ]
+  },
+  "1002006": {
+   "m_StageId": 1002006,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-6",
+   "m_StageTypeId": 10,
+   "m_PreStageId": [
+    1002005
+   ]
+  },
+  "1002007": {
+   "m_StageId": 1002007,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-7",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1002006
+   ]
+  },
+  "1002008": {
+   "m_StageId": 1002008,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-8",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1002007
+   ]
+  },
+  "1002009": {
+   "m_StageId": 1002009,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-9",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1002008
+   ]
+  },
+  "1002010": {
+   "m_StageId": 1002010,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-10",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1002009
+   ]
+  },
+  "1002011": {
+   "m_StageId": 1002011,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-11",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1002010
+   ]
+  },
+  "1002012": {
+   "m_StageId": 1002012,
+   "m_ChapterId": 1002,
+   "m_mStageIdDesc": "N2-12",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1002011
+   ]
+  },
+  "1003001": {
+   "m_StageId": 1003001,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-1",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1002012
+   ]
+  },
+  "1003002": {
+   "m_StageId": 1003002,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-2",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1003001
+   ]
+  },
+  "1003003": {
+   "m_StageId": 1003003,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-3",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1003002
+   ]
+  },
+  "1003004": {
+   "m_StageId": 1003004,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-4",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1003003
+   ]
+  },
+  "1003005": {
+   "m_StageId": 1003005,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-5",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1003004
+   ]
+  },
+  "1003006": {
+   "m_StageId": 1003006,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-6",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1003005
+   ]
+  },
+  "1003007": {
+   "m_StageId": 1003007,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-7",
+   "m_StageTypeId": 10,
+   "m_PreStageId": [
+    1003006
+   ]
+  },
+  "1003008": {
+   "m_StageId": 1003008,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-8",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1003007
+   ]
+  },
+  "1003009": {
+   "m_StageId": 1003009,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-9",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1003008
+   ]
+  },
+  "1003010": {
+   "m_StageId": 1003010,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-10",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1003009
+   ]
+  },
+  "1003011": {
+   "m_StageId": 1003011,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-11",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1003010
+   ]
+  },
+  "1003012": {
+   "m_StageId": 1003012,
+   "m_ChapterId": 1003,
+   "m_mStageIdDesc": "N3-12",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1003011
+   ]
+  },
+  "1004001": {
+   "m_StageId": 1004001,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-1",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1003012
+   ]
+  },
+  "1004002": {
+   "m_StageId": 1004002,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-2",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1004001
+   ]
+  },
+  "1004003": {
+   "m_StageId": 1004003,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-3",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1004002
+   ]
+  },
+  "1004004": {
+   "m_StageId": 1004004,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-4",
+   "m_StageTypeId": 10,
+   "m_PreStageId": [
+    1004003
+   ]
+  },
+  "1004005": {
+   "m_StageId": 1004005,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-5",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1004004
+   ]
+  },
+  "1004006": {
+   "m_StageId": 1004006,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-6",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1004005
+   ]
+  },
+  "1004007": {
+   "m_StageId": 1004007,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-7",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1004006
+   ]
+  },
+  "1004008": {
+   "m_StageId": 1004008,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-8",
+   "m_StageTypeId": 4,
+   "m_PreStageId": [
+    1004007
+   ]
+  },
+  "1004009": {
+   "m_StageId": 1004009,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-9",
+   "m_StageTypeId": 2,
+   "m_PreStageId": [
+    1004008
+   ]
+  },
+  "1004010": {
+   "m_StageId": 1004010,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-10",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1004009
+   ]
+  },
+  "1004011": {
+   "m_StageId": 1004011,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-11",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1004010
+   ]
+  },
+  "1004012": {
+   "m_StageId": 1004012,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-12",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1004011
+   ]
+  },
+  "1004013": {
+   "m_StageId": 1004013,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-13",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1004012
+   ]
+  },
+  "1004014": {
+   "m_StageId": 1004014,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-14",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1004013
+   ]
+  },
+  "1004015": {
+   "m_StageId": 1004015,
+   "m_ChapterId": 1004,
+   "m_mStageIdDesc": "N4-15",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1004014
+   ]
+  },
+  "1005001": {
+   "m_StageId": 1005001,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-1",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1004015
+   ]
+  },
+  "1005002": {
+   "m_StageId": 1005002,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-2",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005001
+   ]
+  },
+  "1005003": {
+   "m_StageId": 1005003,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-3",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005002
+   ]
+  },
+  "1005004": {
+   "m_StageId": 1005004,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-4",
+   "m_StageTypeId": 10,
+   "m_PreStageId": [
+    1005003
+   ]
+  },
+  "1005005": {
+   "m_StageId": 1005005,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-5",
+   "m_StageTypeId": 2,
+   "m_PreStageId": [
+    1005004
+   ]
+  },
+  "1005006": {
+   "m_StageId": 1005006,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-6",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005005
+   ]
+  },
+  "1005007": {
+   "m_StageId": 1005007,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-7",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005006
+   ]
+  },
+  "1005008": {
+   "m_StageId": 1005008,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-8",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1005007
+   ]
+  },
+  "1005009": {
+   "m_StageId": 1005009,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-9",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005008
+   ]
+  },
+  "1005010": {
+   "m_StageId": 1005010,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-10",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005009
+   ]
+  },
+  "1005011": {
+   "m_StageId": 1005011,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-11",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005010
+   ]
+  },
+  "1005012": {
+   "m_StageId": 1005012,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-12",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005011
+   ]
+  },
+  "1005013": {
+   "m_StageId": 1005013,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-13",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005012
+   ]
+  },
+  "1005014": {
+   "m_StageId": 1005014,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-14",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005013
+   ]
+  },
+  "1005015": {
+   "m_StageId": 1005015,
+   "m_ChapterId": 1005,
+   "m_mStageIdDesc": "N5-15",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1005014
+   ]
+  },
+  "1006001": {
+   "m_StageId": 1006001,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-1",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1005015
+   ]
+  },
+  "1006002": {
+   "m_StageId": 1006002,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-2",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006001
+   ]
+  },
+  "1006003": {
+   "m_StageId": 1006003,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-3",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006002
+   ]
+  },
+  "1006004": {
+   "m_StageId": 1006004,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-4",
+   "m_StageTypeId": 10,
+   "m_PreStageId": [
+    1006003
+   ]
+  },
+  "1006005": {
+   "m_StageId": 1006005,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-5",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006004
+   ]
+  },
+  "1006006": {
+   "m_StageId": 1006006,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-6",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006005
+   ]
+  },
+  "1006007": {
+   "m_StageId": 1006007,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-7",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006006
+   ]
+  },
+  "1006008": {
+   "m_StageId": 1006008,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-8",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1006007
+   ]
+  },
+  "1006009": {
+   "m_StageId": 1006009,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-9",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006008
+   ]
+  },
+  "1006010": {
+   "m_StageId": 1006010,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-10",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006009
+   ]
+  },
+  "1006011": {
+   "m_StageId": 1006011,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-11",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006010
+   ]
+  },
+  "1006012": {
+   "m_StageId": 1006012,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-12",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1006011
+   ]
+  },
+  "1006013": {
+   "m_StageId": 1006013,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-13",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006012
+   ]
+  },
+  "1006014": {
+   "m_StageId": 1006014,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-14",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006013
+   ]
+  },
+  "1006015": {
+   "m_StageId": 1006015,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-15",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006014
+   ]
+  },
+  "1006016": {
+   "m_StageId": 1006016,
+   "m_ChapterId": 1006,
+   "m_mStageIdDesc": "N6-16",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1006015
+   ]
+  },
+  "1007001": {
+   "m_StageId": 1007001,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-1",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1006016
+   ]
+  },
+  "1007002": {
+   "m_StageId": 1007002,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-2",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007001
+   ]
+  },
+  "1007003": {
+   "m_StageId": 1007003,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-3",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007002
+   ]
+  },
+  "1007004": {
+   "m_StageId": 1007004,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-4",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007003
+   ]
+  },
+  "1007005": {
+   "m_StageId": 1007005,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-5",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007004
+   ]
+  },
+  "1007006": {
+   "m_StageId": 1007006,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-6",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007005
+   ]
+  },
+  "1007007": {
+   "m_StageId": 1007007,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-7",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1007006
+   ]
+  },
+  "1007008": {
+   "m_StageId": 1007008,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-8",
+   "m_StageTypeId": 10,
+   "m_PreStageId": [
+    1007007
+   ]
+  },
+  "1007009": {
+   "m_StageId": 1007009,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-9",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007008
+   ]
+  },
+  "1007010": {
+   "m_StageId": 1007010,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-10",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007009
+   ]
+  },
+  "1007011": {
+   "m_StageId": 1007011,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-11",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007010
+   ]
+  },
+  "1007012": {
+   "m_StageId": 1007012,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-12",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007011
+   ]
+  },
+  "1007013": {
+   "m_StageId": 1007013,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-13",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007012
+   ]
+  },
+  "1007014": {
+   "m_StageId": 1007014,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-14",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1007013
+   ]
+  },
+  "1007015": {
+   "m_StageId": 1007015,
+   "m_ChapterId": 1007,
+   "m_mStageIdDesc": "N7-15",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1007014
+   ]
+  },
+  "1008001": {
+   "m_StageId": 1008001,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-1",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1007015
+   ]
+  },
+  "1008002": {
+   "m_StageId": 1008002,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-2",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1008001
+   ]
+  },
+  "1008003": {
+   "m_StageId": 1008003,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-3",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1008002
+   ]
+  },
+  "1008004": {
+   "m_StageId": 1008004,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-4",
+   "m_StageTypeId": 10,
+   "m_PreStageId": [
+    1008003
+   ]
+  },
+  "1008005": {
+   "m_StageId": 1008005,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-5",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1008004
+   ]
+  },
+  "1008006": {
+   "m_StageId": 1008006,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-6",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1008005
+   ]
+  },
+  "1008007": {
+   "m_StageId": 1008007,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-7",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1008006
+   ]
+  },
+  "1008008": {
+   "m_StageId": 1008008,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-8",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1008007
+   ]
+  },
+  "1008009": {
+   "m_StageId": 1008009,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-9",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1008008
+   ]
+  },
+  "1008010": {
+   "m_StageId": 1008010,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-10",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1008009
+   ]
+  },
+  "1008011": {
+   "m_StageId": 1008011,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-11",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1008010
+   ]
+  },
+  "1008012": {
+   "m_StageId": 1008012,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-12",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1008011
+   ]
+  },
+  "1008013": {
+   "m_StageId": 1008013,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-13",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1008012
+   ]
+  },
+  "1008014": {
+   "m_StageId": 1008014,
+   "m_ChapterId": 1008,
+   "m_mStageIdDesc": "N8-14",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1008013
+   ]
+  },
+  "1009001": {
+   "m_StageId": 1009001,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-1",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1008014
+   ]
+  },
+  "1009002": {
+   "m_StageId": 1009002,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-2",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009001
+   ]
+  },
+  "1009003": {
+   "m_StageId": 1009003,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-3",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009002
+   ]
+  },
+  "1009004": {
+   "m_StageId": 1009004,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-4",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009003
+   ]
+  },
+  "1009005": {
+   "m_StageId": 1009005,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-5",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009004
+   ]
+  },
+  "1009006": {
+   "m_StageId": 1009006,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-6",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009005
+   ]
+  },
+  "1009007": {
+   "m_StageId": 1009007,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-7",
+   "m_StageTypeId": 4,
+   "m_PreStageId": [
+    1009006
+   ]
+  },
+  "1009008": {
+   "m_StageId": 1009008,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-9",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009017
+   ]
+  },
+  "1009009": {
+   "m_StageId": 1009009,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-10",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009008
+   ]
+  },
+  "1009010": {
+   "m_StageId": 1009010,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-11",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009009
+   ]
+  },
+  "1009011": {
+   "m_StageId": 1009011,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-12",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009010
+   ]
+  },
+  "1009012": {
+   "m_StageId": 1009012,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-13",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009011
+   ]
+  },
+  "1009013": {
+   "m_StageId": 1009013,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-14",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009012
+   ]
+  },
+  "1009014": {
+   "m_StageId": 1009014,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-15",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1009013
+   ]
+  },
+  "1009015": {
+   "m_StageId": 1009015,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-16",
+   "m_StageTypeId": 4,
+   "m_PreStageId": [
+    1009014
+   ]
+  },
+  "1009016": {
+   "m_StageId": 1009016,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-17",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1009015
+   ]
+  },
+  "1009017": {
+   "m_StageId": 1009017,
+   "m_ChapterId": 1009,
+   "m_mStageIdDesc": "N9-8",
+   "m_StageTypeId": 10,
+   "m_PreStageId": [
+    1009007
+   ]
+  },
+  "1010001": {
+   "m_StageId": 1010001,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-18",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1009016
+   ]
+  },
+  "1010002": {
+   "m_StageId": 1010002,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-19",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1010001
+   ]
+  },
+  "1010003": {
+   "m_StageId": 1010003,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-20",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1010002
+   ]
+  },
+  "1010004": {
+   "m_StageId": 1010004,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-21",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1010003
+   ]
+  },
+  "1010005": {
+   "m_StageId": 1010005,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-22",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1010004
+   ]
+  },
+  "1010006": {
+   "m_StageId": 1010006,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-23",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1010005
+   ]
+  },
+  "1010007": {
+   "m_StageId": 1010007,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-24",
+   "m_StageTypeId": 4,
+   "m_PreStageId": [
+    1010006
+   ]
+  },
+  "1010008": {
+   "m_StageId": 1010008,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-25",
+   "m_StageTypeId": 10,
+   "m_PreStageId": [
+    1010007
+   ]
+  },
+  "1010009": {
+   "m_StageId": 1010009,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-26",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1010008
+   ]
+  },
+  "1010010": {
+   "m_StageId": 1010010,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-27",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1010009
+   ]
+  },
+  "1010011": {
+   "m_StageId": 1010011,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-28",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1010010
+   ]
+  },
+  "1010012": {
+   "m_StageId": 1010012,
+   "m_ChapterId": 1010,
+   "m_mStageIdDesc": "N9-29",
+   "m_StageTypeId": 5,
+   "m_PreStageId": [
+    1010011
+   ]
+  },
+  "1011001": {
+   "m_StageId": 1011001,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-1",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1010012
+   ]
+  },
+  "1011002": {
+   "m_StageId": 1011002,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-2",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1011001
+   ]
+  },
+  "1011003": {
+   "m_StageId": 1011003,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-3",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1011002
+   ]
+  },
+  "1011004": {
+   "m_StageId": 1011004,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-4",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1011003
+   ]
+  },
+  "1011005": {
+   "m_StageId": 1011005,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-5",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1011004
+   ]
+  },
+  "1011006": {
+   "m_StageId": 1011006,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-6",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1011005
+   ]
+  },
+  "1011007": {
+   "m_StageId": 1011007,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-7",
+   "m_StageTypeId": 4,
+   "m_PreStageId": [
+    1011006
+   ]
+  },
+  "1011008": {
+   "m_StageId": 1011008,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-8",
+   "m_StageTypeId": 10,
+   "m_PreStageId": [
+    1011007
+   ]
+  },
+  "1011009": {
+   "m_StageId": 1011009,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-9",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1011008
+   ]
+  },
+  "1011010": {
+   "m_StageId": 1011010,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-10",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1011009
+   ]
+  },
+  "1011011": {
+   "m_StageId": 1011011,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-11",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1011010
+   ]
+  },
+  "1011012": {
+   "m_StageId": 1011012,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-12",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1011011
+   ]
+  },
+  "1011013": {
+   "m_StageId": 1011013,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-13",
+   "m_StageTypeId": 1,
+   "m_PreStageId": [
+    1011012
+   ]
+  },
+  "1011014": {
+   "m_StageId": 1011014,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-14",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1011013
+   ]
+  },
+  "1011015": {
+   "m_StageId": 1011015,
+   "m_ChapterId": 1011,
+   "m_mStageIdDesc": "N10-15",
+   "m_StageTypeId": 3,
+   "m_PreStageId": [
+    1011014
+   ]
+  }
+ },
+ "story_affiliate": {
+  "1001061": {
+   "m_StageId": 1001061,
+   "m_ChapterId": 9999,
+   "m_mStageIdDesc": "N1-6",
+   "m_StageTypeId": 16,
+   "m_StoryAffiliateStageId": 1001006,
+   "m_PreStageId": [
+    1001005
+   ]
+  },
+  "1001062": {
+   "m_StageId": 1001062,
+   "m_ChapterId": 9999,
+   "m_mStageIdDesc": "N1-6",
+   "m_StageTypeId": 16,
+   "m_StoryAffiliateStageId": 1001006,
+   "m_PreStageId": [
+    1001061
+   ]
+  },
+  "1001091": {
+   "m_StageId": 1001091,
+   "m_ChapterId": 9999,
+   "m_mStageIdDesc": "N1-9",
+   "m_StageTypeId": 16,
+   "m_StoryAffiliateStageId": 1001009,
+   "m_PreStageId": [
+    1001008
+   ]
+  },
+  "1001092": {
+   "m_StageId": 1001092,
+   "m_ChapterId": 9999,
+   "m_mStageIdDesc": "N1-9",
+   "m_StageTypeId": 16,
+   "m_StoryAffiliateStageId": 1001009,
+   "m_PreStageId": [
+    1001008
+   ]
+  }
+ },
+ "story_of_main": {
+  "1001006": {
+   "m_StageId": 1001006,
+   "m_ChapterId": 1001,
+   "m_mStageIdDesc": "N1-6",
+   "m_StageTypeId": 5,
+   "m_StoryStageId": [
+    1001061
+   ]
+  }
+ }
+}

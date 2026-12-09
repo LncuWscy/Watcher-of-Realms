@@ -1,0 +1,258 @@
+{
+ "ActClientLotteryPoolmModuleCfg": {
+  "iType": {
+   "tag": 0,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "sTitle": {
+   "tag": 1,
+   "flag": 0,
+   "type": 13,
+   "default": ""
+  },
+  "sContent": {
+   "tag": 2,
+   "flag": 0,
+   "type": 13,
+   "default": ""
+  }
+ },
+ "ActClientLotteryPoolmGruaranteeModuleCfg": {
+  "sTitle": {
+   "tag": 0,
+   "flag": 0,
+   "type": 13,
+   "default": ""
+  },
+  "sContent": {
+   "tag": 1,
+   "flag": 0,
+   "type": 13,
+   "default": ""
+  }
+ },
+ "ActClientCfgLotteryPool": {
+  "sGruaranteeDetail": {
+   "tag": 0,
+   "flag": 0,
+   "type": 13,
+   "default": ""
+  },
+  "iSoftId": {
+   "tag": 1,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "mModuleCfg": {
+   "tag": 2,
+   "flag": 0,
+   "type": "SdpMap(ActClientLotteryPoolmModuleCfg)",
+   "default": null
+  },
+  "LotteryBG": {
+   "tag": 3,
+   "flag": 0,
+   "type": 13,
+   "default": ""
+  },
+  "FactionHeroShow": {
+   "tag": 4,
+   "flag": 0,
+   "type": "SdpVector()",
+   "default": null
+  },
+  "LimitedQualityPool": {
+   "tag": 5,
+   "flag": 0,
+   "type": 13,
+   "default": ""
+  },
+  "LimitedHeroPool": {
+   "tag": 6,
+   "flag": 0,
+   "type": 13,
+   "default": ""
+  },
+  "LimitedSpecialPool": {
+   "tag": 7,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "HeroTag": {
+   "tag": 8,
+   "flag": 0,
+   "type": "SdpVector()",
+   "default": null
+  },
+  "iShowLord": {
+   "tag": 9,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "mGruaranteeModuleCfg": {
+   "tag": 10,
+   "flag": 0,
+   "type": "SdpMap(ActClientLotteryPoolmGruaranteeModuleCfg)",
+   "default": null
+  },
+  "sCollaborationCDN": {
+   "tag": 11,
+   "flag": 0,
+   "type": 13,
+   "default": ""
+  }
+ },
+ "ActCommonCfgLotteryPool": {
+  "iPoolId": {
+   "tag": 0,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "isShow": {
+   "tag": 1,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "iLimitNum": {
+   "tag": 2,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "iDecideType": {
+   "tag": 3,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "vOrderIds": {
+   "tag": 4,
+   "flag": 0,
+   "type": "SdpVector()",
+   "default": null
+  },
+  "iLinkRandomPoolId": {
+   "tag": 5,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "vLimitOrderIds": {
+   "tag": 6,
+   "flag": 0,
+   "type": "SdpVector()",
+   "default": null
+  },
+  "iDefaultRandom": {
+   "tag": 7,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "iLimitRandom": {
+   "tag": 8,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "iRandomStartTime": {
+   "tag": 9,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "iRandomEndTime": {
+   "tag": 10,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "isShowFiveStar": {
+   "tag": 11,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "iGruaranteeCount": {
+   "tag": 12,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "iOptionalUpWeight": {
+   "tag": 13,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "bIsComebackAct": {
+   "tag": 14,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "uiSpecialPoolUpType": {
+   "tag": 15,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "vFactionHeroShow": {
+   "tag": 16,
+   "flag": 0,
+   "type": "SdpVector()",
+   "default": null
+  },
+  "vLimitChooseHeroList": {
+   "tag": 17,
+   "flag": 0,
+   "type": "SdpVector()",
+   "default": null
+  },
+  "vLimitChooseGroupIds": {
+   "tag": 18,
+   "flag": 0,
+   "type": "SdpVector()",
+   "default": null
+  },
+  "sChooseHeroResource": {
+   "tag": 19,
+   "flag": 0,
+   "type": 13,
+   "default": ""
+  },
+  "uiCampLordChoose": {
+   "tag": 20,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "bCollaboration": {
+   "tag": 21,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  },
+  "vCollaborationHeroes": {
+   "tag": 22,
+   "flag": 0,
+   "type": "SdpVector(CmdIDNum)",
+   "default": null
+  }
+ },
+ "CmdActLotteryPool_Status": {
+  "uiPoolRedfractionWeight": {
+   "tag": 0,
+   "flag": 0,
+   "type": 8,
+   "default": 0
+  }
+ }
+}

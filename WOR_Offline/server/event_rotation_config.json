@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "reset_hour_china": 5,
+  "history_limit": 12,
+  "integral": {
+    "2610101009": {"interval_days": 14, "offset_days": 0},
+    "2610101012": {"interval_days": 14, "offset_days": 0},
+    "2610101004": {"interval_days": 7, "offset_days": 0}
+  },
+  "championship": {
+    "1": {"interval_days": 14, "offset_days": 0},
+    "303": {"interval_days": 14, "offset_days": 0},
+    "306": {"interval_days": 14, "offset_days": 1},
+    "301": {"interval_days": 14, "offset_days": 2},
+    "302": {"interval_days": 14, "offset_days": 3},
+    "304": {"interval_days": 14, "offset_days": 4},
+    "305": {"interval_days": 14, "offset_days": 5}
+  }
+}

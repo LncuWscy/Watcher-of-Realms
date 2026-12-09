@@ -1,0 +1,1055 @@
+{
+  "tables": {
+    "DLCStory": {
+      "accepted_source_rows": 264,
+      "skipped_source_rows": [],
+      "merged_rows": 277,
+      "sha256": "867b2154d58210e46f9415f9f5b1243b40b677ec7944699eb616fbdfc1387fb0",
+      "scope": "paired_runtime_adapter"
+    },
+    "BigMapEvent": {
+      "accepted_source_rows": 1011,
+      "skipped_source_rows": [
+        {
+          "key": [
+            110005
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            110011
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            110402
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            110501
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            110502
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            110701
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            111201
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            111202
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            113301
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            120501
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            120502
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            120503
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            120701
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            123001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            121201
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            121202
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            121203
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            121204
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            121205
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            128301
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            128302
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            128303
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            128305
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            128306
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            128307
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            128308
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            128310
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            128311
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300004
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300005
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300006
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300007
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300008
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300009
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300010
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300011
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300012
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300013
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300014
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300015
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300016
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300017
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300018
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300019
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300020
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300021
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300022
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300023
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300024
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1300025
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1301001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1301002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1301003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1320001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1320002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1320003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1320005
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1320006
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1320007
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1331001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1340001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1340002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1370001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1370002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1371002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1399998
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1399999
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400004
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400005
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400006
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400007
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400008
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400009
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400010
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400012
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400013
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400015
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400016
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400017
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400018
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400019
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400021
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400022
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400023
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400024
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400025
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400026
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400029
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400030
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400031
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400032
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400033
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400034
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400038
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400039
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400040
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400041
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400042
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400043
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1400044
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1401001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1401002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1401003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1401004
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1401005
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1401006
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1420001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1420002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1420004
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1420005
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1420006
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1420007
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1420008
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1420009
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1420010
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1420011
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1431001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1431002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1431003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1431004
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1431052
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1431054
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1431062
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1431071
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1440001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1440002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1440003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1440004
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1440005
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1470001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1470002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1470003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1470004
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1480001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1480002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1480003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1480004
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1480005
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1480006
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1531001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1531002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1531003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1531004
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1531005
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1531006
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1531007
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540001
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540004
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540005
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540006
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540007
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540008
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540009
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540010
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540011
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540012
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540013
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540014
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1540015
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1580002
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        },
+        {
+          "key": [
+            1580003
+          ],
+          "reason": "Conditional or composite presentation requires a client adapter"
+        }
+      ],
+      "merged_rows": 1039,
+      "sha256": "9a23e8c4110d29c62cc486d44eda545030f3f6fb0cf37cb73c4316862ab4fdef",
+      "previous_sha256": "3e89fdb60076f2f405cc5e9dc0d4c84e70cd457fd6da2dde0f22f01f580adb5f",
+      "source_sha256": "398451ea7f1360e272db292df9ee8a32ea8deb9fa66c3b2a7a7626ab393e9402",
+      "scope": "partial_semantic_adapter"
+    },
+    "DLC404EventChoose": {
+      "accepted_source_rows": 4,
+      "skipped_source_rows": [],
+      "merged_rows": 5,
+      "sha256": "1b6d4dcdc08b3662cf01ed8e0e965b548c2e369ffb83f55de6417605037b6ec8",
+      "scope": "paired_runtime_adapter"
+    },
+    "DLC103TowerStage": {
+      "accepted_source_rows": 64,
+      "skipped_source_rows": [],
+      "merged_rows": 64,
+      "sha256": "353dd4301b0ee58d6c4c78772f28ef008c4c35403aac71a757997b86f816723c",
+      "scope": "paired_runtime_adapter"
+    },
+    "DLC106FinalBossDifficulty": {
+      "accepted_source_rows": 21,
+      "skipped_source_rows": [],
+      "merged_rows": 22,
+      "sha256": "c049eae1dd1edc962bb738b227be547b5336b8dee0060152775e37fc565ff7fe",
+      "scope": "paired_runtime_adapter"
+    }
+  },
+  "document_sha256": "d5977f7e695cddac91559456923580080664491bbc442253a78fc8dc6ea52ba1",
+  "previous_document_sha256": "17ce5b0d2b8809e088486c50aaf85ed08bd4c15994b3f2c468732ac9542b79bb",
+  "status": "paired_dlc_delivery_installed",
+  "full_table_migration": false,
+  "native_verified_at": "2026-11-09T10:47:14.038994+08:00"
+}

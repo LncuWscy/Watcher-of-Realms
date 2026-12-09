@@ -1,0 +1,370 @@
+{
+  "source": "official_activitylocalNew_20261102.temp / ActivityType 52",
+  "funds": [
+    {
+      "shelf": 820,
+      "product": 820005,
+      "record": {
+        "iActivityId": 2023120121,
+        "iActivityType": 52,
+        "sTitle": "zgame/activity/GrowthFund/shop_growthfund_banner1_new_title.png",
+        "sIcon": "zgame/activity/GrowthFund/shop_growthfund_bg_new_all.png",
+        "bShowInList": 1,
+        "sCommParamLua": "{mFreeReward={[\"12\"]={item={{4,30,0}}},[\"20\"]={item={{4,30,0}}},[\"8\"]={item={{4,30,0}}}},mLevelReward={[\"10\"]={item={{4,58,0}}},[\"12\"]={item={{4,88,0}}},[\"14\"]={item={{4,58,0}}},[\"16\"]={item={{4,58,0}}},[\"20\"]={item={{31,1,0}}},[\"6\"]={item={{4,58,0}}},[\"8\"]={item={{31,1,0}}}}}",
+        "sClientParamLua": "{iShelfId=820,vItems={{31,4,0}}}",
+        "mDownloadPicture": {
+          "zgame/activity/GrowthFund/shop_growthfund_banner1_new_title.png": "101;102;103;104;105;106;107;109;113;114;116"
+        },
+        "mDownloadPictureCDN": {
+          "zgame/activity/GrowthFund/shop_growthfund_banner1_new_title.png": "101;102;103;104;105;106;107;109;113;114;116"
+        }
+      },
+      "common": {
+        "mLevelReward": {
+          "8": {
+            "item": [
+              [
+                31,
+                1,
+                0
+              ]
+            ]
+          },
+          "6": {
+            "item": [
+              [
+                4,
+                58,
+                0
+              ]
+            ]
+          },
+          "16": {
+            "item": [
+              [
+                4,
+                58,
+                0
+              ]
+            ]
+          },
+          "14": {
+            "item": [
+              [
+                4,
+                58,
+                0
+              ]
+            ]
+          },
+          "20": {
+            "item": [
+              [
+                31,
+                1,
+                0
+              ]
+            ]
+          },
+          "12": {
+            "item": [
+              [
+                4,
+                88,
+                0
+              ]
+            ]
+          },
+          "10": {
+            "item": [
+              [
+                4,
+                58,
+                0
+              ]
+            ]
+          }
+        },
+        "mFreeReward": {
+          "8": {
+            "item": [
+              [
+                4,
+                30,
+                0
+              ]
+            ]
+          },
+          "12": {
+            "item": [
+              [
+                4,
+                30,
+                0
+              ]
+            ]
+          },
+          "20": {
+            "item": [
+              [
+                4,
+                30,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "client": {
+        "vItems": [
+          [
+            31,
+            4,
+            0
+          ]
+        ],
+        "iShelfId": 820
+      }
+    },
+    {
+      "shelf": 821,
+      "product": 821001,
+      "record": {
+        "iActivityId": 240626001,
+        "iActivityType": 52,
+        "sTitle": "zgame/activity/GrowthFund/shop_growthfund_banner2_new_title.png",
+        "sIcon": "zgame/activity/GrowthFund/shop_growthfund_bg_2_all.png",
+        "iMinLevel": 20,
+        "iMaxLevel": 100,
+        "bShowInList": 1,
+        "sCommParamLua": "{mFreeReward={[\"22\"]={item={{8,1,0}}},[\"27\"]={item={{8,2,0}}},[\"32\"]={item={{8,2,0}}}},mLevelReward={[\"20\"]={item={{8,8,0}}},[\"22\"]={item={{22,2,0}}},[\"25\"]={item={{4,200,0}}},[\"27\"]={item={{22,2,0}}},[\"30\"]={item={{4,200,0}}},[\"32\"]={item={{4,200,0}}},[\"35\"]={item={{22,3,0}}}}}",
+        "sClientParamLua": "{iShelfId=821}",
+        "mDownloadPicture": {
+          "zgame/activity/GrowthFund/shop_growthfund_banner2_new_title.png": "101;102;103;104;105;106;107;109;113;114;116"
+        },
+        "mDownloadPictureCDN": {
+          "zgame/activity/GrowthFund/shop_growthfund_banner2_new_title.png": "101;102;103;104;105;106;107;109;113;114;116"
+        }
+      },
+      "common": {
+        "mLevelReward": {
+          "32": {
+            "item": [
+              [
+                4,
+                200,
+                0
+              ]
+            ]
+          },
+          "22": {
+            "item": [
+              [
+                22,
+                2,
+                0
+              ]
+            ]
+          },
+          "25": {
+            "item": [
+              [
+                4,
+                200,
+                0
+              ]
+            ]
+          },
+          "35": {
+            "item": [
+              [
+                22,
+                3,
+                0
+              ]
+            ]
+          },
+          "30": {
+            "item": [
+              [
+                4,
+                200,
+                0
+              ]
+            ]
+          },
+          "20": {
+            "item": [
+              [
+                8,
+                8,
+                0
+              ]
+            ]
+          },
+          "27": {
+            "item": [
+              [
+                22,
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        "mFreeReward": {
+          "32": {
+            "item": [
+              [
+                8,
+                2,
+                0
+              ]
+            ]
+          },
+          "22": {
+            "item": [
+              [
+                8,
+                1,
+                0
+              ]
+            ]
+          },
+          "27": {
+            "item": [
+              [
+                8,
+                2,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "client": {
+        "iShelfId": 821
+      }
+    },
+    {
+      "shelf": 822,
+      "product": 822001,
+      "record": {
+        "iActivityId": 240626002,
+        "iActivityType": 52,
+        "sTitle": "zgame/activity/GrowthFund/shop_growthfund_banner3_new_title.png",
+        "sIcon": "zgame/activity/GrowthFund/shop_growthfund_bg_3_all.png",
+        "iMinLevel": 35,
+        "iMaxLevel": 100,
+        "bShowInList": 1,
+        "sCommParamLua": "{mFreeReward={[\"38\"]={item={{8,2,0}}},[\"44\"]={item={{8,3,0}}},[\"51\"]={item={{8,3,0}}}},mLevelReward={[\"35\"]={item={{37,3,0}}},[\"38\"]={item={{22,3,0}}},[\"41\"]={item={{4,300,0}}},[\"44\"]={item={{37,7,0}}},[\"47\"]={item={{4,300,0}}},[\"51\"]={item={{4,300,0}}},[\"55\"]={item={{22,4,0}}}}}",
+        "sClientParamLua": "{iShelfId=822}",
+        "mDownloadPicture": {
+          "zgame/activity/GrowthFund/shop_growthfund_banner3_new_title.png": "101;102;103;104;105;106;107;109;113;114;116"
+        },
+        "mDownloadPictureCDN": {
+          "zgame/activity/GrowthFund/shop_growthfund_banner3_new_title.png": "101;102;103;104;105;106;107;109;113;114;116"
+        }
+      },
+      "common": {
+        "mLevelReward": {
+          "44": {
+            "item": [
+              [
+                37,
+                7,
+                0
+              ]
+            ]
+          },
+          "41": {
+            "item": [
+              [
+                4,
+                300,
+                0
+              ]
+            ]
+          },
+          "51": {
+            "item": [
+              [
+                4,
+                300,
+                0
+              ]
+            ]
+          },
+          "35": {
+            "item": [
+              [
+                37,
+                3,
+                0
+              ]
+            ]
+          },
+          "47": {
+            "item": [
+              [
+                4,
+                300,
+                0
+              ]
+            ]
+          },
+          "55": {
+            "item": [
+              [
+                22,
+                4,
+                0
+              ]
+            ]
+          },
+          "38": {
+            "item": [
+              [
+                22,
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        "mFreeReward": {
+          "44": {
+            "item": [
+              [
+                8,
+                3,
+                0
+              ]
+            ]
+          },
+          "51": {
+            "item": [
+              [
+                8,
+                3,
+                0
+              ]
+            ]
+          },
+          "38": {
+            "item": [
+              [
+                8,
+                2,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "client": {
+        "iShelfId": 822
+      }
+    }
+  ]
+}

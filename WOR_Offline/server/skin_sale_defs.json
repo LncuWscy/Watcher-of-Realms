@@ -1,0 +1,162 @@
+{
+  "ActCommonCfgSkinDiscount": [
+    {
+      "name": "uiPassStage",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "mProducts",
+      "tag": 1,
+      "tc": "map:8,T:ActClientSkinDiscountmProducts"
+    },
+    {
+      "name": "vDiscountCost",
+      "tag": 2,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "vQuests",
+      "tag": 3,
+      "tc": "vec:8"
+    }
+  ],
+  "ActClientSkinDiscountmProducts": [
+    {
+      "name": "vProductItemList",
+      "tag": 0,
+      "tc": "vec:T:CmdIDNum"
+    },
+    {
+      "name": "vDefaultItemList",
+      "tag": 1,
+      "tc": "vec:T:CmdIDNum"
+    }
+  ],
+  "CmdIDNum": [
+    {
+      "name": "iID",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "iNum",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "iParam",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "ActClientCfgSkinDiscount": [
+    {
+      "name": "sPrefabName",
+      "tag": 0,
+      "tc": "13"
+    },
+    {
+      "name": "mItemVideoList",
+      "tag": 1,
+      "tc": "map:8,13"
+    },
+    {
+      "name": "mItemCDNList",
+      "tag": 2,
+      "tc": "map:8,13"
+    }
+  ],
+  "CmdActSkinDiscount_Status": [
+    {
+      "name": "vProduct",
+      "tag": 0,
+      "tc": "vec:T:CmdActSkinDiscountProduct"
+    },
+    {
+      "name": "uiTokenNum",
+      "tag": 1,
+      "tc": "8"
+    }
+  ],
+  "CmdActSkinDiscountProduct": [
+    {
+      "name": "uiProductId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiDiscountNum",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "uiBoughtNum",
+      "tag": 2,
+      "tc": "8"
+    },
+    {
+      "name": "stSelectItem",
+      "tag": 3,
+      "tc": "T:CmdIDNum"
+    }
+  ],
+  "Cmd_Act_SkinDiscount_Discount_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_SkinDiscount_Discount_SC": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiProductId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "uiDiscountNum",
+      "tag": 2,
+      "tc": "8"
+    }
+  ],
+  "Cmd_Act_SkinDiscount_SelectItem_CS": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiProductId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "stSelectItem",
+      "tag": 2,
+      "tc": "T:CmdIDNum"
+    }
+  ],
+  "Cmd_Act_SkinDiscount_SelectItem_SC": [
+    {
+      "name": "iActivityId",
+      "tag": 0,
+      "tc": "8"
+    },
+    {
+      "name": "uiProductId",
+      "tag": 1,
+      "tc": "8"
+    },
+    {
+      "name": "stSelectItem",
+      "tag": 2,
+      "tc": "T:CmdIDNum"
+    }
+  ]
+}

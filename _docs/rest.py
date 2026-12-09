@@ -1,0 +1,24 @@
+import os
+from PIL import Image
+SRC = r'D:\Yx\WOR\_docs\allbg'
+seen = set('''BG_BaiTa BG_BugHole BG_Chapter8 BG_DesertMap_Loading BG_DesertMap_Loading_01 BG_DragonBoss
+BG_EquipSecretRealm BG_EquipStageBg BG_EvilFarm BG_Guardingtaya_loading_01 BG_MoChao BG_OneYearLoginLoading
+BG_TowerClimb BG_VillageStage BG_ZhiXuZhenYing_Loading BG_arcadia_loading_01 BG_arcadia_loading_02
+BG_downloadaddres BG_downloadaddres_N BG_ingame BG_relesase BG_startfight BG_tower Bg_YiJi
+Loading3rd_game_01 Loading_ActivityMonkey_01 Loading_Bg_ActivityBoss Loading_Bg_Main_1011
+Loading_Bg_WeekBoss_1 Loading_Bg_WeekBoss_2 Loading_Bg_WeekBoss_3 Loading_MultiPlayerBoss_01
+Loading_SRPGEndGame_01 Loading_Twoheadsboss Loading_arcadia_spring_01 Loading_easter_01 Loading_easter_02
+Loading_cooperation_matching_01 Loading_anniversary3rd_01 Loading_anniversary3rd_02 Loading_anniversary3rd_03
+Loading_anniversary3rd_04 Loading_anniversary3rd_PicStory_1 Loading_anniversary3rd_PicStory_2
+Loading_anniversary3rd_PicStory_3 Loading_anniversary3rd_PicStory_4 Loading_anniversary3rd_PicStory_5
+Loading_anniversary3rd_PicStory_6 Loading_anniversary3rd_PicStory_7 Loading_anniversary_01 Loading_anniversary_02
+Loading_anniversary_03 Loading_anniversary_04 Loading_anniversary_05 activity_guilddragon_bg_01 activity_guilddragon_bg_02
+dlc_game_loading_bg_00 dlc_game_loading_bg_01 dlc_game_loading_bg_02 dlc_game_loading_bg_03 dlc_game_loading_bg_04
+dlc_game_loading_bg_05 dlc_game_loading_bg_06 Loading_titan_01 Loading_titan_02 Loading_titan_03 Loading_titan_04
+Loading_Qinming_01 Loading_Qinming_02 Loading_Qinming_03 Loading_LittleSkeleton_01 Loading_LittleSkeleton_02
+Loading_CulturalTravel_01 Loading_CulturalTravel_02 Loading_CulturalTravel_03 Loading_CulturalTravel_04
+Loading_CulturalTravel_05 Loading_Dracula_01 Loading_Dracula_02 Loading_Dracula_03 Loading_Dracula_04'''.split())
+files = sorted(f[:-4] for f in os.listdir(SRC) if f.endswith('.png'))
+rest = [f for f in files if f not in seen and (f.startswith('Loading') or f.startswith('BG_'))]
+print('unseen loading', len(rest))
+for f in rest: print(f)

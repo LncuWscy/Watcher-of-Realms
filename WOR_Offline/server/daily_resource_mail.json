@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "rule_id": "daily_resources_v1",
+  "start_date": "2026-11-10",
+  "utc_offset_hours": 8,
+  "title": "每日资源",
+  "content": "每日资源已送达，请领取附件。",
+  "items": [[37, 2500], [8, 2000], [22, 200], [47, 1000], [3, 50000], [10016, 300]]
+}

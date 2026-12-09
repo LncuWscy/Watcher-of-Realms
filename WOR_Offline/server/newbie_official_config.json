@@ -1,0 +1,324 @@
+{
+  "activities": {
+    "2512221006": {
+      "record": {
+        "iActivityId": 2512221006,
+        "iActivityType": 57,
+        "sTitle": "\u4e03\u65e5\u5bfb\u8bbf",
+        "sBriefDesc": "\u7d2f\u8ba1\u767b\u5f557\u5929\uff0c\u514d\u8d39\u83b7\u5f974\u661f\u9886\u4e3b\u82f1\u96c4\u827e\u56e0\uff01",
+        "iBeginTime": 1793762743,
+        "iEndTime": 1796284799,
+        "iShowTimeBegin": 1793762743,
+        "iShowTimeEnd": 1796284799,
+        "bShowInList": true,
+        "sActBanner": "zgame/activity/EventCalendar/activity_btn_lookfor_01_all.png",
+        "iRegTimeBegin": 1768982400,
+        "iRegTimeEnd": 4101695999,
+        "iRegDayBegin": 1,
+        "iRegDayEnd": 30,
+        "iActivityShowOrder": 10003,
+        "iShowActivityControl": true,
+        "sRewardView": "20026;20096|zgame/activity/activity_btn_calendartips_all.png"
+      },
+      "common": {
+        "iMailTemplateId": 10201,
+        "mSignConfig": {
+          "1": {
+            "iRewardId": [
+              {
+                "iID": 14002,
+                "iNum": 2
+              }
+            ]
+          },
+          "2": {
+            "iRewardId": [
+              {
+                "iID": 20096,
+                "iNum": 1
+              }
+            ]
+          },
+          "3": {
+            "iRewardId": [
+              {
+                "iID": 20006,
+                "iNum": 1
+              }
+            ]
+          },
+          "4": {
+            "iRewardId": [
+              {
+                "iID": 8,
+                "iNum": 5
+              }
+            ]
+          },
+          "5": {
+            "iRewardId": [
+              {
+                "iID": 15002,
+                "iNum": 1
+              }
+            ]
+          },
+          "6": {
+            "iRewardId": [
+              {
+                "iID": 8,
+                "iNum": 5
+              }
+            ]
+          },
+          "7": {
+            "iRewardId": [
+              {
+                "iID": 20026,
+                "iNum": 1
+              }
+            ]
+          }
+        }
+      },
+      "client": {},
+      "common_struct": "ActCommonCfgLoginTrailing",
+      "client_struct": "ActClientCfgLoginTrailing"
+    },
+    "2603021001": {
+      "record": {
+        "iActivityId": 2603021001,
+        "iActivityType": 186,
+        "sTitle": "\u542f\u7a0b\u8bd5\u70bc",
+        "sBriefDesc": "\u5b8c\u6210\u6d3b\u52a8\u6240\u6709\u4efb\u52a1\u9886\u53d6\u201c\u4f20\u8bf4\u82f1\u96c4\u5951\u7ea6\u201d\u793c\u5305\u5927\u5956\uff01",
+        "sDetailDesc": "1.\u9886\u53d6\u6240\u6709\u6bcf\u65e5\u4efb\u52a1\u5956\u52b1\u540e\u53ef\u83b7\u5f97\u9636\u6bb5\u5927\u5956\n2.\u9886\u53d6\u5b8c\u6d3b\u52a8\u6240\u6709\u4efb\u52a1\u5956\u52b1\u540e\u53ef\u83b7\u5f97\u6700\u7ec8\u5927\u5956\n3.\u9886\u53d6\u524d\u65e5\u6240\u6709\u4efb\u52a1\u5956\u52b1\uff0c\u4e14\u670d\u52a1\u5668\u65f6\u95f4\u8de8\u96f6\u70b9\u540e\u53ef\u7ee7\u7eed\u5b8c\u6210\u6b21\u65e5\u4efb\u52a1\n4.\u672a\u9886\u53d6\u7684\u9636\u6bb5\u5956\u52b1\u548c\u6700\u7ec8\u5927\u5956\u5c06\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u901a\u8fc7\u90ae\u4ef6\u4e0b\u53d1\uff0c\u672a\u9886\u53d6\u7684\u4efb\u52a1\u5956\u52b1\u5c06\u4e0d\u4f1a\u5728\u6d3b\u52a8\u7ed3\u675f\u540e\u8865\u53d1",
+        "iBeginTime": 1793762743,
+        "iEndTime": 1794902399,
+        "iShowTimeBegin": 1793762743,
+        "iShowTimeEnd": 1794902399,
+        "bShowInList": true,
+        "sActivityPic": "zgame2048/activity/activity_NewcomerWeek_bg01_all.png",
+        "sActBanner": "zgame/activity/EventCalendar/activity_btn_NewcomerWeek_all.png",
+        "iRegTimeBegin": 1774684800,
+        "iRegTimeEnd": 1891843200,
+        "iRegDayBegin": 1,
+        "iRegDayEnd": 14,
+        "iActivityShowOrder": 10000,
+        "iShowActivityControl": true,
+        "sRewardView": "36211;8|zgame/activity/activity_btn_calendartips_all.png"
+      },
+      "common": {
+        "iPassStage": 1002002,
+        "vBigReward": [
+          {
+            "iID": 36211,
+            "iNum": 1
+          }
+        ],
+        "mDayConfig": {
+          "1": {
+            "uiNeedQuestNum": 5,
+            "vPhaseReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              },
+              {
+                "iID": 47,
+                "iNum": 10
+              },
+              {
+                "iID": 8,
+                "iNum": 3
+              },
+              {
+                "iID": 13005,
+                "iNum": 30
+              }
+            ],
+            "vQuestIds": [
+              1320001,
+              1320002,
+              1320003,
+              1320004,
+              1320005
+            ]
+          },
+          "2": {
+            "uiNeedQuestNum": 5,
+            "vPhaseReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              },
+              {
+                "iID": 47,
+                "iNum": 10
+              },
+              {
+                "iID": 8,
+                "iNum": 3
+              },
+              {
+                "iID": 13005,
+                "iNum": 30
+              }
+            ],
+            "vQuestIds": [
+              1320006,
+              1320007,
+              1320008,
+              1320009,
+              1320010
+            ]
+          },
+          "3": {
+            "uiNeedQuestNum": 5,
+            "vPhaseReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              },
+              {
+                "iID": 47,
+                "iNum": 10
+              },
+              {
+                "iID": 8,
+                "iNum": 3
+              },
+              {
+                "iID": 13005,
+                "iNum": 30
+              }
+            ],
+            "vQuestIds": [
+              1320011,
+              1320012,
+              1320013,
+              1320014,
+              1320015
+            ]
+          },
+          "4": {
+            "uiNeedQuestNum": 5,
+            "vPhaseReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              },
+              {
+                "iID": 47,
+                "iNum": 10
+              },
+              {
+                "iID": 8,
+                "iNum": 3
+              },
+              {
+                "iID": 13005,
+                "iNum": 30
+              }
+            ],
+            "vQuestIds": [
+              1320016,
+              1320017,
+              1320018,
+              1320019,
+              1320020
+            ]
+          },
+          "5": {
+            "uiNeedQuestNum": 5,
+            "vPhaseReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              },
+              {
+                "iID": 47,
+                "iNum": 10
+              },
+              {
+                "iID": 8,
+                "iNum": 3
+              },
+              {
+                "iID": 13005,
+                "iNum": 30
+              }
+            ],
+            "vQuestIds": [
+              1320021,
+              1320022,
+              1320023,
+              1320024,
+              1320025
+            ]
+          },
+          "6": {
+            "uiNeedQuestNum": 5,
+            "vPhaseReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              },
+              {
+                "iID": 47,
+                "iNum": 10
+              },
+              {
+                "iID": 8,
+                "iNum": 3
+              },
+              {
+                "iID": 13005,
+                "iNum": 30
+              }
+            ],
+            "vQuestIds": [
+              1320026,
+              1320027,
+              1320028,
+              1320029,
+              1320030
+            ]
+          },
+          "7": {
+            "uiNeedQuestNum": 5,
+            "vPhaseReward": [
+              {
+                "iID": 4,
+                "iNum": 60
+              },
+              {
+                "iID": 47,
+                "iNum": 10
+              },
+              {
+                "iID": 8,
+                "iNum": 3
+              },
+              {
+                "iID": 13005,
+                "iNum": 30
+              }
+            ],
+            "vQuestIds": [
+              1320031,
+              1320032,
+              1320033,
+              1320034,
+              1320035
+            ]
+          }
+        }
+      },
+      "client": {},
+      "common_struct": "ActCommonCfgPhaseQuest",
+      "client_struct": "ActClientCfgPhaseQuest"
+    }
+  },
+  "source": "C:\\Users\\28748\\Documents\\Codex\\2026-11-08\\bug-d-baidunetdiskdownload-cxswz-d-baidunetdiskdownload-2\\work\\official-newbie-source-20261108-191119\\activitylocalNew.temp",
+  "client_version": "1.6.46.841.1"
+}

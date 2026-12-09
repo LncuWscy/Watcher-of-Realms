@@ -1,0 +1,47 @@
+{
+  "revision": 1,
+  "started_at": 1796748040.6615665,
+  "events": [
+    {
+      "phase": "preflight_started",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "phase": "preflight_done",
+      "elapsed_seconds": 19.516
+    },
+    {
+      "phase": "optional_launcher_upgrade_done",
+      "elapsed_seconds": 24.938
+    },
+    {
+      "phase": "environment_done",
+      "elapsed_seconds": 29.203
+    },
+    {
+      "phase": "imports_done",
+      "elapsed_seconds": 32.734
+    },
+    {
+      "phase": "game_spawned",
+      "elapsed_seconds": 33.922
+    },
+    {
+      "phase": "role_init_received",
+      "elapsed_seconds": 37.594
+    },
+    {
+      "phase": "runtime_source_ready",
+      "elapsed_seconds": 37.703
+    },
+    {
+      "phase": "runtime_installed",
+      "elapsed_seconds": 55.391
+    },
+    {
+      "phase": "post_patches_done",
+      "elapsed_seconds": 60.563
+    }
+  ],
+  "native_script": {}
+}

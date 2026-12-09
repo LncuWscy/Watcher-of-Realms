@@ -1,0 +1,546 @@
+{
+  "activities": {
+    "2026110701": {
+      "record": {
+        "iActivityId": 2026110701,
+        "iActivityType": 69,
+        "sTitle": "\u4e03\u65e5\u5bfb\u8bbf",
+        "bShowInList": true,
+        "iShowActivityControl": true,
+        "iRegDayBegin": 0,
+        "iRegDayEnd": 0,
+        "sActBanner": "zgame/activity/SevenDaySign/activity_btn_sevendays_06_all.png",
+        "sIcon": "zgame/activity/SevenDaySign/sevendays_content_bg_08_all.png",
+        "sActivityPic": "zgame/activity/SevenDaySign/activity_sevendays_title_116.png",
+        "sBriefDescImg": "zgame/activity/SevenDaySign/activity_btn_sevendays_06_all.png"
+      },
+      "common": {
+        "mWeekSignRewardConfig": {
+          "1": {
+            "vReward": [
+              {
+                "iID": 1,
+                "iNum": 20000,
+                "iParam": 0
+              }
+            ],
+            "iShowSpecial": 0
+          },
+          "2": {
+            "vReward": [
+              {
+                "iID": 3,
+                "iNum": 100,
+                "iParam": 0
+              }
+            ],
+            "iShowSpecial": 0
+          },
+          "3": {
+            "vReward": [
+              {
+                "iID": 8,
+                "iNum": 1,
+                "iParam": 0
+              }
+            ],
+            "iShowSpecial": 0
+          },
+          "4": {
+            "vReward": [
+              {
+                "iID": 13001,
+                "iNum": 1,
+                "iParam": 0
+              }
+            ],
+            "iShowSpecial": 0
+          },
+          "5": {
+            "vReward": [
+              {
+                "iID": 13002,
+                "iNum": 1,
+                "iParam": 0
+              }
+            ],
+            "iShowSpecial": 0
+          },
+          "6": {
+            "vReward": [
+              {
+                "iID": 4,
+                "iNum": 50,
+                "iParam": 0
+              }
+            ],
+            "iShowSpecial": 0
+          },
+          "7": {
+            "vReward": [
+              {
+                "iID": 8,
+                "iNum": 2,
+                "iParam": 0
+              }
+            ],
+            "iShowSpecial": 1
+          }
+        }
+      },
+      "client": {
+        "iBeginTime": 0,
+        "iEndTime": 0,
+        "iThemeType": 0,
+        "iShowStage": 1001009
+      }
+    },
+    "2026110702": {
+      "record": {
+        "iActivityId": 2026110702,
+        "iActivityType": 1001,
+        "sTitle": "\u542f\u7a0b\u8bd5\u70bc",
+        "bShowInList": true,
+        "iShowActivityControl": true,
+        "iRegDayBegin": 0,
+        "iRegDayEnd": 0,
+        "sActBanner": "activity_pic_NewbieTask_03",
+        "sActivityPic": "activity_pic_NewbieTask_03",
+        "sIcon": "",
+        "sBriefDescImg": "activity_pic_NewbieTask_03"
+      },
+      "common": {
+        "iCanSkipQuest": 1,
+        "mDayConfig": {
+          "1": {
+            "mQuest": {
+              "mQuestConfig": {
+                "40001": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 1
+                },
+                "40002": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 2
+                },
+                "40003": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 3
+                }
+              }
+            }
+          },
+          "2": {
+            "mQuest": {
+              "mQuestConfig": {
+                "40005": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 1
+                },
+                "40006": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 2
+                },
+                "40007": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 3
+                },
+                "40008": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 4
+                }
+              }
+            }
+          },
+          "3": {
+            "mQuest": {
+              "mQuestConfig": {
+                "49000": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 2
+                },
+                "40011": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 3
+                },
+                "40012": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 4
+                }
+              }
+            }
+          },
+          "4": {
+            "mQuest": {
+              "mQuestConfig": {
+                "40013": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 1
+                },
+                "40014": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 2
+                },
+                "40015": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 3
+                },
+                "40016": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 4
+                }
+              }
+            }
+          },
+          "5": {
+            "mQuest": {
+              "mQuestConfig": {
+                "40017": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 1
+                },
+                "40018": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 2
+                },
+                "40020": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 4
+                }
+              }
+            }
+          },
+          "6": {
+            "mQuest": {
+              "mQuestConfig": {
+                "40021": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 1
+                },
+                "40022": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 2
+                },
+                "40023": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 3
+                },
+                "40024": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 4
+                }
+              }
+            }
+          },
+          "7": {
+            "mQuest": {
+              "mQuestConfig": {
+                "40025": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 1
+                },
+                "40026": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 2
+                },
+                "40027": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 3
+                },
+                "40028": {
+                  "iScore": 10,
+                  "bIsGoldenQuest": 0,
+                  "iSort": 4
+                }
+              }
+            }
+          }
+        },
+        "mWeekConfig": {
+          "1": {
+            "mReward": {
+              "mRewardConfig": {
+                "40": {
+                  "vReward": [
+                    {
+                      "iID": 1,
+                      "iNum": 20000,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "100": {
+                  "vReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 1,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "180": {
+                  "vReward": [
+                    {
+                      "iID": 4,
+                      "iNum": 50,
+                      "iParam": 0
+                    }
+                  ]
+                },
+                "250": {
+                  "vReward": [
+                    {
+                      "iID": 8,
+                      "iNum": 2,
+                      "iParam": 0
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "client": {
+        "iOpenStageId": 1001009,
+        "sRewardPreview": [
+          {
+            "iID": 8,
+            "iNum": 2,
+            "iParam": 0
+          }
+        ],
+        "mWeekShowConfig": {
+          "1": {
+            "sBannerPic": "Atlas_NoviceQuest/NewbieTask_icn_tab_week1",
+            "sBigRewardPic": "",
+            "sRewardShow": [
+              {
+                "iID": 8,
+                "iNum": 2,
+                "iParam": 0
+              }
+            ],
+            "vMultiRewardShowCfg": {
+              "vMultiRewardShow": {
+                "8": ""
+              }
+            }
+          }
+        }
+      }
+    },
+    "2026110703": {
+      "record": {
+        "iActivityId": 2026110703,
+        "iActivityType": 92,
+        "sTitle": "\u65b0\u624b\u6d3b\u52a8",
+        "bShowInList": true,
+        "iShowActivityControl": true,
+        "iRegDayBegin": 0,
+        "iRegDayEnd": 0,
+        "sActBanner": "",
+        "sIcon": "",
+        "sBriefDescImg": ""
+      },
+      "common": {},
+      "client": {
+        "mSubActCfg": {
+          "1": {
+            "sSubActName": "\u4e03\u65e5\u5bfb\u8bbf",
+            "sPicture": "Atlas_NoviceOverView/novice_guide_button_entry_0",
+            "iJumpType": 2,
+            "sAdditionContent": "2026110701",
+            "iOpenServer": 0,
+            "iShowCountdown": 0
+          },
+          "2": {
+            "sSubActName": "\u542f\u7a0b\u8bd5\u70bc",
+            "sPicture": "Atlas_NoviceOverView/novice_guide_button_entry_5",
+            "iJumpType": 2,
+            "sAdditionContent": "2026110702",
+            "iOpenServer": 0,
+            "iShowCountdown": 0
+          }
+        }
+      }
+    },
+    "2023120122": {
+      "record": {
+        "iActivityCategory": 0,
+        "mDownloadPictureCDN": {
+          "zgame/activity/EventCalendar/activity_Event-Calendar_pic_word_new.png": "101;102;103;104;105;106;107;109;113;114;116"
+        },
+        "stMainCityIcon": {
+          "iPrior": 0,
+          "sIcon": "",
+          "sName": "",
+          "iDisplayType": 0,
+          "bEffect": false,
+          "iPosType": 0
+        },
+        "iActivityPicPos": 0,
+        "bIsRecommend": false,
+        "sRewardView": "",
+        "iJumpType": 0,
+        "iActivityPriority": 0,
+        "stMarkTypeData": {
+          "iMarkTypeNewBeginTime": 0,
+          "iMarkTypeNewEndTime": 0,
+          "sMarkTypeNewPic": "",
+          "sMarkTypeHotPic": "",
+          "iMarkTypeHotEndTime": 0,
+          "iMarkTypeHotBeginTime": 0
+        },
+        "iRegTimeEnd": 0,
+        "iActivityShowOrder": 99999,
+        "sJumpURL": "",
+        "mDownloadPicture": {
+          "zgame/activity/EventCalendar/activity_Event-Calendar_pic_word_new.png": "101;102;103;104;105;106;107;109;113;114;116"
+        },
+        "bShowOnLogin": false,
+        "sTitle": "\u6d3b\u52a8\u65e5\u5386",
+        "iMaxLevel": 0,
+        "iRegDayEnd": 0,
+        "iRegDayBegin": 0,
+        "bShowReddot": false,
+        "iShowActivityControl": true,
+        "iRegTimeBegin": 0,
+        "iActivitySpecialPriority": 0,
+        "iCornerMarkType": 0,
+        "iBeginTime": 1651392000,
+        "sBriefDescImgLua": "",
+        "sActBanner": "zgame/activity/EventCalendar/activity_btn_calendar_01_all.png",
+        "mSubTitle": {},
+        "sLoginAdvertisementParamLua": "",
+        "sIcon": "zgame/activity/EventCalendar/main_btn_Activity1_all.png",
+        "sDetailPic": "",
+        "sBriefDescImg": "zgame/activity/EventCalendar/activity_Event-Calendar_pic_word_new.png",
+        "bShowTimer": false,
+        "stShopParam": {
+          "bShowInShop": false,
+          "sDesc": "",
+          "sPic": ""
+        },
+        "iRecommendDays": 0,
+        "iEntry": 0,
+        "sTabDesc": "",
+        "sActivityPic": "",
+        "sClientParamLua": "",
+        "sJumpUI": "",
+        "bIsTop": false,
+        "iActivityId": 2023120122,
+        "bShowInList": true,
+        "sCDNCountry": "",
+        "iShowTimeBegin": 1651392000,
+        "mMultiLanguage": {
+          "LANG_STRID_Calendar_Name01": "\u6d3b\u52a8",
+          "LANG_STRID_Calendar_Name02": "\u5361\u6c60"
+        },
+        "iActivityType": 76,
+        "bHideJumpButton": false,
+        "iMinLevel": 0,
+        "iMarkType": 0,
+        "sBriefDesc": "",
+        "mRelativeActivityId": {},
+        "sDetailDesc": "",
+        "iEndTime": 1975996799,
+        "iClientShowOpenStage": 0,
+        "iShowTimeEnd": 1975996799,
+        "sCommParamLua": "",
+        "bIsMajor": false
+      },
+      "common": {},
+      "client": {
+        "vConfig": [
+          {
+            "iFuncType": 1,
+            "iTypeValue": 1001,
+            "iPoiority": 30,
+            "iColor": "2"
+          },
+          {
+            "iFuncType": 2,
+            "iTypeValue": 0,
+            "iPoiority": 49,
+            "iColor": "1"
+          },
+          {
+            "iFuncType": 1,
+            "iTypeValue": 62,
+            "iPoiority": 35,
+            "iColor": "2"
+          },
+          {
+            "iFuncType": 1,
+            "iTypeValue": 54,
+            "iPoiority": 60,
+            "iColor": "1"
+          },
+          {
+            "iFuncType": 1,
+            "iTypeValue": 69,
+            "iPoiority": 30,
+            "iColor": "2"
+          }
+        ],
+        "sColumnShow": "",
+        "sTabStr1": "LANG_STRID_Calendar_Name01",
+        "sTabStr2": "LANG_STRID_Calendar_Name02",
+        "sBgPic": "zgame2048/activity/EventClander/activity_bg_calendar_redesign_all.png"
+      }
+    }
+  },
+  "task_days": {
+    "40001": 1,
+    "40002": 1,
+    "40003": 1,
+    "40005": 2,
+    "40006": 2,
+    "40007": 2,
+    "40008": 2,
+    "49000": 3,
+    "40011": 3,
+    "40012": 3,
+    "40013": 4,
+    "40014": 4,
+    "40015": 4,
+    "40016": 4,
+    "40017": 5,
+    "40018": 5,
+    "40020": 5,
+    "40021": 6,
+    "40022": 6,
+    "40023": 6,
+    "40024": 6,
+    "40025": 7,
+    "40026": 7,
+    "40027": 7,
+    "40028": 7
+  },
+  "source_note": "Seven-day rewards reuse EveryDaySign days 1-7; trial tasks reuse supported type-4 MultiDayQuest rows only. Unimplemented friend support/book tasks are excluded. Offline milestone rewards are explicitly configured, not an official novice reward export."
+}

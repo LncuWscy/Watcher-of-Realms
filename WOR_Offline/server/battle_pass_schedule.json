@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "enabled": true,
+  "timezone": "Asia/Shanghai",
+  "reset_hour": 5,
+  "anchor_month": "2026-11",
+  "history_limit": 12,
+  "tracks": {
+    "main": [2609281001],
+    "equipment": [2610181001]
+  },
+  "excluded": {
+    "comeback": "Requires its own return eligibility; never substitute for a regular season.",
+    "dlc": "Owned by DLCSeason and passPeriod; never decouple from its gameplay season.",
+    "cn": "Regional catalogs must not enter the global-client rotation."
+  }
+}
